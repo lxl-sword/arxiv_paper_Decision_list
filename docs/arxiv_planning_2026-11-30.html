@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>planning - 2026-11-30</title>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css' rel='stylesheet'>
+<link href='https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap' rel='stylesheet'>
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'>
+<style>
+body {
+font-family: 'Roboto', sans-serif;
+background-color: #f5f7fa;
+padding: 20px;
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.card-title {
+    font-weight: 700;
+}
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease-in-out;
+}
+</style>
+</head>
+<body>
+<div class='container'>
+<h1 class='text-center my-4'><i class='fas fa-book'></i>planning - 2026-11-30</h1>
+<div class='row'>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37941v1' target='_blank'>COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Xiaoshen Han, Jiahang Cao, Xinghang Li, Tao Kong, Hang Lai, Weinan Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 18:58:09</h6>
+<p class='card-text'>Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37901v1' target='_blank'>Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chou Mo, Yunzheng Zhu, Luoting Zhuang, William Hsu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 18:45:16</h6>
+<p class='card-text'>Deformable registration of longitudinal chest CT is essential for tracking pulmonary nodules and assessing disease progression, where the pulmonary vessels provide a dense, physiologically meaningful set of correspondences for recovering respiratory motion. Optimal transport (OT) frames deformable registration as a distribution-matching problem, establishing correspondence between two point sets through a transport plan, and thus offers an alternative to intensity- and learning-based registration. We adopt a training-free Iterative OT formulation that aligns vessel centerline point clouds through a smooth polynomial warp, alternating between an OT correspondence step and a warp-fitting step. However, when different vascular structures, such as pulmonary arteries and veins, are registered as a single combined point cloud, the OT plan suffers from anatomically invalid cross-structure correspondence that degrades the fitted deformation. To address this, we propose a structure-constrained correspondence approach. At each iteration, we solve a separate OT within each anatomical structure, while fitting a single shared deformation jointly to all structures. On 308 intra-patient pairs from 207 National Lung Screening Trial subjects, the method significantly reduces nodule target registration error (TRE) at both point budgets (p<0.001). At a budget of 1000 points, it lowers nodule TRE from 2.73 to 2.49 mm (8.8%), raises lung Dice from 0.9516 to 0.9537 and vessel Dice from 0.7426 to 0.7497, and converges in fewer iterations (42.2 to 27.9) while reducing fit time from 1.46 to 0.93 seconds. By restricting the transport to anatomically valid, smaller subproblems, the method is more accurate and faster than the combined baseline at equal point budget.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37845v1' target='_blank'>DPMPC: Learning Diffusion Priors for Model Predictive Control</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Minghui Ye, Ahmed H. Elsheikh</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 18:07:01</h6>
+<p class='card-text'>Model predictive control (MPC) has achieved notable success in continuous control. MPC often uses a policy prior to propose candidate trajectories and to learn the value function. When the prior differs from the executed planner, this actor divergence biases the value estimates of candidate trajectories. The commonly used Gaussian prior cannot represent the non-Gaussian action distributions induced by stochastic planning, leaving a residual divergence. To address this, we propose DPMPC (Diffusion Priors for Model Predictive Control), which trains an expressive diffusion prior to match the planner's action distribution. Generalized lazy reanalyze estimates this distribution from multiple recent MPC realizations stored per replay state, without rerunning MPC at every policy update. An advantage-weighted score-matching objective then fits the prior to this estimate while emphasizing high-value actions. DPMPC achieves state-of-the-art asymptotic performance and sample efficiency across 14 continuous-control tasks from DMControl, MyoSuite, and HumanoidBench. Further analysis shows that DPMPC yields more accurate value estimates than Gaussian-prior baselines. Code is available at https://github.com/yeminghui/dpmpc.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37844v1' target='_blank'>AMBI: Anytime Model-Based $π$-Improvement</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Richard Gao, Shane Parr, George Konidaris</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 18:05:17</h6>
+<p class='card-text'>Model-based reinforcement learning (RL) enables additional computation at decision time to improve policies before executing them. Traditionally, this policy improvement is facilitated by an online planning algorithm that interacts with the model. Using the learned policy as a prior, the planning algorithm specializes it to the decision at the current state. In continuous control, this pattern has demonstrated the potential for improved sample efficiency and better performance that scales with compute. At the same time, this model that enables online planning can also generate simulated experience for updating the agent's policy or value function via model-free RL. To this end, we introduce Anytime Model-Based $π$-Improvement (AMBI), a model-based RL algorithm for continuous control that uses model-free RL for policy improvement at decision time. Specifically, AMBI treats each decision as a reinforcement learning problem rooted at the current state. At each decision, AMBI initializes a local actor and critic from policy and value function priors, updates both on imagined experience from the current state using actor-critic updates, and selects an action with the refined actor. Using actor-critic refinement in place of trajectory optimization, AMBI is competitive with TD-MPC2 on several high-dimensional continuous-control tasks. We also show that AMBI's performance increases smoothly as a function of compute spent during decision time.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37830v1' target='_blank'>Metric-VLA: Closing the Loop Between 3D Object Pose and Action</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Weihang Li, Junwen Huang, Muayad Chalabi, Yuan Feng, Yuming Li, Junsheng Ding, Yuan Tian, Can Lin, Slobodan Ilic, Benjamin Busam</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 17:53:15</h6>
+<p class='card-text'>Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as "move the bottle 10 cm to the right". Following these commands requires tracking the object's motion and determining how much remains to reach the target, quantities that current VLAs typically leave implicit. We present Metric-VLA, which closes the loop directly between 3D object pose and action. A goal reasoner combines visual grounding with geometric composition to translate the instruction into a 3D object goal pose. Two continuous pose tokens provide the action expert with the current pose of the commanded object and its remaining residual to the goal. After each action chunk, a CAD-free tracker fuses visual tracks with gripper kinematics to update the object pose and goal residual. The consequence of acting becomes the next condition for planning. We evaluate metric instructions, spatial relations, and their compositions using the achieved object pose. For this, we introduce LIBERO-Pose and ROP to benchmark simulated and real robot actions. On LIBERO-Pose, Metric-VLA outperforms the strongest of seven learned baselines, raising overall success from 17.4% to 71.3%; on ROP, it improves over $π_{0.5}$ from 24.0% to 72.7%. Project page: https://colin-de.github.io/Metric-VLA/</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37825v1' target='_blank'>Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Shen Ou-Yang, Dong Chen, Xianhui Lin, Xiaoming Li</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 17:50:51</h6>
+<p class='card-text'>Aesthetic portrait reshooting aims to improve portrait aesthetics through adjustments available during a photoshoot, including camera control, pose, expression, and lighting. Existing image editors can produce appealing outputs without realizing the requested photographic changes, and their single-image outputs make the extent of each adjustment hard to control. We propose SimShoot, a framework that edits the shoot rather than the shot by decoupling which adjustment to make from how far to execute it. A vision-language planner proposes one photographic action at a time; a video diffusion model, adapted as an action simulator, generates it as a gradual transition whose frames expose increasing extents; and a vision-language selector keeps the most suitable frame or rejects the action, informing the next round of planning in a closed loop. To ensure faithful and isolated action execution, we train the simulator on single-action videos built from rendered 3D camera trajectories, endpoint-conditioned portrait transitions, and linear-light relighting. On our 240-portrait AesReShot-Eval benchmark with open-ended and targeted tracks, crowd raters prefer SimShoot over all four open-weight and reshooting baselines (54.9-60.8% overall pairwise win rates) and rate it comparable to the proprietary Nano Banana 2.1 (49.7%), yet SimShoot outperforms it on all six automatic aesthetic metrics in targeted reshooting. SimShoot achieves the highest instruction completion under multi-VLM judges, while human raters judge its completion comparable to the strongest editors. The code will be released.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37799v1' target='_blank'>Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Haihong Hao, Hui Zhu, Tingda Zhuang, Wenwen Luo, Chen Liang, Lei Chen, Mingfei Han, Xiaojun Chang, Zhihui Li</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 17:32:59</h6>
+<p class='card-text'>Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling of perception, locomotion, and physical interaction. Realizing this potential requires rethinking the conventional separation between navigation and manipulation. In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning planner with a shared vision-language-action policy and whole-body controller for coordinated planning, locomotion, and manipulation. We establish a training and evaluation ecosystem spanning heterogeneous datasets and physics-based simulation with paired-route protocols. Paired runs on the same routes reveal a vision dependence dilemma. Camera feedback helps the humanoid stay on course, yet changing image appearance alone degrades performance due to reliance on scene-specific cues. We introduce latent action guidance to distill action-conditioned motion priors from cross-embodiment navigation and manipulation trajectories into the shared policy, reducing appearance sensitivity without inference overhead. Built on GR00T, HumiAct's single shared policy outperforms fine-tuned baselines and separately trained specialists on direct navigation, planner-guided navigation, manipulation, and tasks that combine navigation with physical interaction. We further validate the system on a real humanoid across navigation and interaction tasks. Together, HumiAct and its data-to-robot ecosystem advance humanoid navigation toward unified whole-body intelligence.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37690v1' target='_blank'>Investigating the effect of spontaneous speech features on by-speaker automatic speech recognition performance</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jessica Wormald, Lauren Harrington</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 16:18:02</h6>
+<p class='card-text'>There is growing interest in using automatic speech recognition (ASR) systems to produce transcripts of real-life spoken interactions. ASR systems consistently perform less well with spontaneous speech compared with planned speech. Using a dataset of thirteen adult males of non-standard varieties of British English, we provide a linguistic evaluation of by-speaker ASR performance, analysing disfluency and articulatory imprecision to better understand ASR transcription errors. We observe between-speaker variability across the dataset and a complex interaction of speech features that can explain peripheral performance. The work demonstrates that ASR performance can be better understood by accounting for speech- and speaker-related factors.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37675v1' target='_blank'>Energy-Efficient Mobile Embodied Agent Network (MEAN) over Wireless Communications</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zhicheng Liu, Chen Zhu, Zhouxiang Zhao, Jiaxiang Wang, Zhaohui Yang, Mohammad Shikh-Bahaei, Zhaoyang Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 16:09:49</h6>
+<p class='card-text'>In this paper, we investigate energy-efficient joint trajectory, semantic compression, and transmit power optimization for a mobile embodied agent network (MEAN) over wireless communications. In the considered system, each robot senses an assigned target and relocates toward higher channel gain to transmit its compressed update to a multi-antenna base station (BS). During relocation, shared knowledge-graph compression overlaps with travel and shortens transmission duration at the expense of computation energy and, under lossy pruning, reconstruction fidelity. To ensure target-level fairness, we maximize the minimum time-averaged quality-freshness utility under sensing, service quality, and per-robot battery constraints. For a symmetric binary Markov source under exogenous latest-valid-packet estimation with calibrated symmetric conditionally independent errors, this objective is equivalent to minimizing worst-target Bayesian risk. For a fixed plan, we propose an alternating algorithm with a seven-regime compression optimality law at stationary anchors, closed-form quality-preserving pruning, and monotonic objective convergence of retained iterates. Numerical results show that under equal battery budgets, the proposed algorithm improves energy efficiency with 28.2% higher utility and 17.2% lower swarm energy than outer-boundary waypoints at nominal load, and outperforms co-located operation by 9.2% under heavy payloads and fade-margin planning by 24.6% under shadowing.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37668v1' target='_blank'>SongSculpt: Plan-Conditioned Fine-Grained Song Generation via Structured Temporal Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Fan Wang, Yutang Feng, Shun Lei, Jiatao Chen, Mingyu Zhao, Dapeng Wu, Zijian Lin, Jinchao Zhang, Zhiyong Wu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 16:06:25</h6>
+<p class='card-text'>Recent advances in large language models have substantially improved long-form song generation. However, existing systems predominantly adopt a \emph{prompt-conditioned} paradigm, where heterogeneous musical control signals across different temporal granularities remain entangled within free-form prompts. Although recent methods improve controllability through temporal or section-level prompting, user intentions are still represented as unstructured textual descriptions, making fine-grained musical decisions difficult to explicitly organize, inspect, and revise before generation. To address this limitation, we propose SongSculpt, a plan-conditioned framework for controllable long-form song generation. Instead of directly conditioning autoregressive generation on free-form prompts, SongSculpt first transforms user instructions into a Structured Temporal Plan, which explicitly disentangles heterogeneous control signals into structured global attributes and temporally evolving segment-level plans before generation. The resulting plan is jointly grounded into autoregressive generation through segment-wise plan grounding, track-factorized realization, and boundary-aware transition modeling, while SAMP-DPO performs segment-aware multi-granularity preference optimization aligned with the hierarchical planning structure. Experiments demonstrate that SongSculpt consistently outperforms state-of-the-art open-source song generation models in both objective evaluations and human preference studies. More importantly, our results suggest that explicitly separating musical planning from musical realization establishes plan-conditioned generation as a more effective conditioning paradigm for fine-grained controllable generation.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37662v1' target='_blank'>Robust Transit Line Planning with Limited Public Data: A Nairobi Matatu Case Study</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Mourchid Adegbindin, Brenda Dietrich, Jamol Pender</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 16:00:25</h6>
+<p class='card-text'>Informal transit networks pose distinct planning challenges due to limited demand data, uncertain travel times, and unscheduled operations. This paper develops a data-driven robust line-planning framework for Nairobi's matatu network using public GTFS, WorldPop, and OpenStreetMap data. A capacitated mixed-integer model selects directional lines, service tiers, and fleet allocations under budgeted travel-time uncertainty. Under a common fleet budget, deterministic optimization serves 39.7% of synthetic demand, compared with 39.0% for robust optimization and 28.6% for the constructed reference. Across 500 disruption scenarios, robust optimization reduces late-headway incidence from 52.3% to 6.0% and aggregate segment overload by 98.1%.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37632v1' target='_blank'>LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Halid A. Kadi, John Oyekan, Kasim Terzic</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 15:44:40</h6>
+<p class='card-text'>Manipulating cloth is a grand challenge in robotics: its many degrees of freedom yield an enormous state-action space that makes learning-based control extremely difficult to train. We present a goal-conditioned recurrent state-space model (GC-RSSM) that learns the latent dynamics of pick-and-place garment manipulation. Unlike the velocity- and position-controlled settings in which latent world models are usually studied, high-level pick-and-place is quasi-static: consecutive observations are not temporally continuous, and each transition is a single large deformation. We first show that a latent world model nonetheless learns useful dynamics in this regime; our method LaGarNet matches the state-of-the-art performance of mesh-based continuous planning methods on the difficult task of garment flattening whilst using five times fewer parameters and inferring over an order of magnitude faster. Also trained on our coverage-alignment reward and on our generalisable data collection procedure, LaGarNet produces a single policy that flattens four garment types in both simulation and the real world</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37605v1' target='_blank'>Ordering links in bicycle network plans</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Clément Sebastiao, Michael Szell</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 15:25:50</h6>
+<p class='card-text'>Many cities are announcing ambitious bicycle network plans aiming to provide safety for cyclists, with massive benefits to public health, urban livability, and the climate. A bicycle network fulfills this function if it protects from cars and if it allows reaching most of the city on direct routes and without gaps. However, having a good network plan is not enough. The temporal dimension of becoming functional throughout growth, ideally as early as possible, is crucial yet neglected in practice. To shed light on this issue, here we study Paris' 2021-2026 bicycle network plan and longitudinal data of its development stages, using the success metrics of coverage and directness. We establish that, in coverage--directness space, the city has grown its bicycle network since 2021 indistinguishably from random. Consequently, the network could have become functional earlier and is now locked into a suboptimal structure that makes it difficult to improve over random growth in the future. We systematically explore the trade-offs between twelve growth strategies, showing that strategies that either prioritize dual graph betweenness or coverage along the hierarchy of the road network are strong Pareto improvements over the real growth. Surprisingly, even just growing randomly along the road hierarchy brings substantial structural improvements. These results provide important lessons to cities that aim to become more human-centric through bicycle network development: Establish city-wide coordination and implement early major links that reach the whole city and through direct routes.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37601v1' target='_blank'>Situated Memory for Future Agent Decisions: Roles, Value, and Feedback</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zhibao Chen, Qian Cheng</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 15:21:04</h6>
+<p class='card-text'>A personal agent must decide what to remember before it knows its next task. The same statement can be approval or advice, depending on who has authority to act. In the situated memory model, the writer compares feasible stores by expected future loss and uses observed action outcomes to revise retention. In paired simulations with a fixed byte budget, changes in authority or error costs reversed some retention choices. In one simulation, verification made outcomes comparable but cost more than it saved. In an exploratory direct-JOIN replay on a MemoryArena travel subset, the mean case-level slot score was 73.89% for the workflow-structure estimator and 42.84% for rolling recency. The replay used family-level cross-validation, complete offline demand labels, and reference plans from completed rounds. Adding cues from the preceding request reduced the gain. Cross-domain transfer remains open.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37582v1' target='_blank'>Generative Video Anonymization: Whole-Body Identity Suppression with Scene and Action Preservation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zeyu Chen, Enkeleda Thaqi, Zhuojiang Cai, Enkelejda Kasneci</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 15:04:43</h6>
+<p class='card-text'>Re-identification systems recognize people by body shape, clothing, hair and gait, so anonymizing only the face leaves most of a person's identity in a video. We study Generative Video Anonymization (GVA): replacing every person in a video with a different person who performs the same action in the same scene. We formalize GVA as identity suppression under action, scene and temporal constraints, and argue that general video editing methods are ill-suited to it because they do not ground the subject, do not push the identity away, and do not anchor the new identity over time. We propose an evaluation protocol that attacks anonymized videos with temporally disjoint retrieval and with appearance, clothes-changing, face, gait and soft-biometric attackers, and that measures utility on time-aligned frames. We introduce Belvedere Museum, an egocentric benchmark recorded during regular museum visits, where visitors must be distinguished from painted and sculpted people. Finally, we present MOSAIC, a training-free pipeline that grounds people with LMM-verified segmentation, plans a counterfactual identity per clip, and regenerates the people with a mask-conditioned video diffusion transformer. On OpenHumanVid, where the original video is re-identified at 95% cross-time Rank-1, MOSAIC reduces appearance, clothes-changing, face and gait attackers to 24.5, 19.5, 4.9 and 42.6, the lowest of any temporally coherent generative method, while preserving the scene at 0.951 SPS.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37579v1' target='_blank'>Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Angel Villar-Corrales, Phillip Rust, Or Tal, Revant Teotia, Dongyan Lin, Jiaang Li, Mahi Luthra, Yosuke Higuchi, Jiayi Shen, Tom Fizycki, Charles-Éric Saint-James, Surya Parimi, Balázs Kégl, Emmanuel Dupoux, Juan Pino</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 15:02:28</h6>
+<p class='card-text'>Sight and sound provide complementary supervision on a shared time axis. Yet, audio-visual (AV) self-supervised methods commonly encode the two streams separately and align them only per clip, and few benchmarks require integrating them; we address both gaps. We introduce JEP-AV, a joint-embedding predictive architecture whose single transformer encodes video, audio, or both over a shared time axis. It predicts a teacher's assignments to learned prototypes (ProtoLoss) within and across modalities, using token-level and 500 ms chunk-level targets. Building on JEP-AV, we explore world modeling over its representation space: AVJ-WM, an autoregressive world model with modules designed for its features, predicts future AV states and plans through lightweight action adapters, and we compare it with diffusion world models (CDiT) trained on the same features. To evaluate cross-modal integration, we introduce two benchmarks: IntPhys-X, whose intuitive physics tasks can only be solved by combining sight and sound, from matching the two streams to reasoning over sound-action associations in context, and AVNav-Bench, in which the world model itself plans toward image or sound goals. JEP-AV sets the state of the art among frozen self-supervised encoders on audio and AV classification and on sound-prompted segmentation. On AVNav-Bench, AVJ-WM reaches the highest success on distant and sound goals, scoring 39.6% and 19.1% vs. at most 26.9% and 5.1% for diffusion world models. On IntPhys-X, JEP-AV averages 65.5% on the no-context scenarios, ahead of all representation models and on par with Gemini-4 Argon (65.3%). Humans reach 84-99%, whereas the best model in each scenario trails them by over 20 points on average. Cross-modal physical understanding remains an open challenge.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37555v1' target='_blank'>Integrated planning and control for obstacle-aware spill-free liquid transport</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Rixin Wang, Wenlin Chen, Shuopeng Wang, Baolin Huang, Ying Zhang, Lina Hao</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 14:48:24</h6>
+<p class='card-text'>Spill-free liquid transport in cluttered environments requires a robot to satisfy both environmental geometric constraints and spill-free task constraints. Unlike conventional fixed end-effector orientation constraints, the spill-free constraint is time-varying because the liquid response evolves during motion. To address this challenge, this paper presents an integrated planning and control framework. The planning module generates an end-effector reference trajectory according to the slosh-free condition, while the tracking controller applies null-space corrections to follow the reference motion within the robot's feasible operating range. The two modules are connected by FeasibilityNet, a learning-based initialization module that evaluates, in a single batch, the compatibility between candidate initial joint configurations and the planned reference trajectory and selects the highest-scoring candidate. Simulation results show that the proposed method achieves higher task success rates in cluttered environments than recent related methods while maintaining comparable spill-free performance. Experiments on a seven-degree-of-freedom manipulator with different container-liquid combinations further validate the effectiveness of the proposed framework.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37553v1' target='_blank'>ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zongmin Zhang, Kexiang Hao, Xinyi Liu, Lixue Cheng</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 14:47:11</h6>
+<p class='card-text'>Applying a published chemical synthesis in an automated laboratory requires pre-execution review of whether current reagents, apparatus and controls support the proposed run. We evaluated how large language models convert local laboratory records into pre-execution decisions across 102 human-reviewed matched cases from 34 open-access publications, varying one decisive record so that a fixed proposal was supported, unresolved or contradicted. We compared a single-model reviewer (GPT-5.6 Sol), a specialist committee (ChemConsensus) and ChemTriage, a requirement-ledger workflow combining monotone early stopping with selective verification. The two baselines failed on opposite evidence states: across 82 shared cases, ChemConsensus approved 13 supported plans that Sol held, whereas Sol escalated 18 unresolved records that ChemConsensus approved or rejected. Youden's J showed that Sol's escalations barely separated supported from unresolved plans (+3.6 percentage points, pp), whereas ChemConsensus escalated supported plans more often (-16.7 pp). Offline replay of a conflicting selenation trace showed that the committee's fail-open integration rule converted an arbiter rejection into approval. ChemTriage raised balanced three-state accuracy by 11.5 pp over Sol (70.8% versus 59.4%, 96 shared cases) and 27.2 pp over ChemConsensus (73.1% versus 45.9%, 84 shared cases), cutting estimated token cost by 23.3% and 91.4% across all 102 requests. It was the only workflow whose escalation-discrimination interval excluded zero (+23.1 pp), cutting unsupported approvals by 21.8 pp versus ChemConsensus and unnecessary holds by 21.9 pp versus Sol, with zero false rejections (0/67). Isolated quantitative checks reached 93.8-98.4% accuracy, showing that remaining holds on supported plans reflect whole-protocol contextual judgement rather than misread quantities.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37551v1' target='_blank'>Measurable Universality and Selection in Optimal Transport</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Daniel Toneian</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 14:44:46</h6>
+<p class='card-text'>We study the dependence of optimal transport problems on their marginals. We show that parametrized Borel minimization over an uncountable Polish space can be represented by a fixed Borel transport cost and continuously varying equal marginals. The Kantorovich value is universally measurable for Borel costs, but on every uncountable Polish space it can fail to be Borel measurable even for costs taking only the values zero and one and equal marginals.
+  For lower semicontinuous costs, we show how to select optimal plans measurably and, when Kantorovich-optimal maps exist, how to choose them jointly measurably. We also obtain measurable selection results for Wasserstein barycenters and optimal Skorokhod embeddings.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37526v1' target='_blank'>Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Fatih Kutlu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 14:29:09</h6>
+<p class='card-text'>Claims that models trained on different modalities converge to similar representations are usually tested by measuring the alignment between an image and a single caption of it. A single caption, however, conveys only part of a scene, and different captions of the same scene emphasize different details. This observation noise lowers measured alignment, and differences in how sensitive models are to it masquerade as representational differences. We propose a measurement model based on repeated observations of the same scene. It factorizes observed linear CKA into the alignment between scene-conditional mean representations (CKA*) and the reliability factors of the two modalities. The reliability factor is defined for a general noise covariance; the classical Spearman-Brown correction is a special case that, whenever the noise is not proportional to the scene component, always understates the gain from averaging. All components are estimated with unbiased HSIC U-statistics and a scene-level weighted bootstrap. In two studies with analysis plans locked in advance (DINOv2-g and 16 language models; 3,200 COCO images and 5,000 MSR-VTT clips), a prediction built from only two captions matched the alignment observed on MSR-VTT with the mean of 6, 12 and 18 captions with a mean absolute error of at most 0.004, whereas the Spearman-Brown prediction fell about 0.01 below the observed values. Reliability differences changed model rankings: a 22M-parameter sentence encoder led all 7B models under raw measurement but fell behind the Pythia family on MSR-VTT after correction. Comparisons of representational convergence cannot be interpreted soundly without accounting for observation reliability.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37512v1' target='_blank'>GLANCE-LT: Human Planning-Aware Modelling for Long-Term Pedestrian Crossing Prediction</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Leonardo Vinkestijn, Shaodi You</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 14:20:17</h6>
+<p class='card-text'>Pedestrian Crossing Prediction (PCP) is a critical task for road safety and autonomous driving. Existing research primarily focuses on short-term prediction, typically within a two-second horizon. However, such a limited prediction horizon may not provide sufficient time for autonomous vehicles to anticipate potential risks and react safely. We therefore argue that long-term pedestrian crossing prediction (2+ seconds) is essential. Importantly, long-term prediction is not merely a straightforward extension of existing short-term approaches but introduces fundamentally different challenges. While short-term prediction primarily involves anticipating an imminent action, long-term prediction requires inferring a pedestrian's underlying intentions and future plans. To address this challenge, we propose GLANCE-LT, a novel prompt-based framework for long-term pedestrian crossing prediction. Our key insight is that understanding human planning requires reasoning over behavioral and contextual cues that reveal underlying intentions. Building on this insight, we develop a plug-and-play framework that integrates vision-language models (VLMs) with geometric reasoning to enable long-term crossing prediction. Extensive experiments across multiple benchmark datasets demonstrate the effectiveness of GLANCE-LT, achieving state-of-the-art performance with large performance gain in long-term pedestrian crossing prediction. Code will be released upon acceptance, and the supplementary material is available at https://github.com/Leonardovink/GLANCE-LT-Human-Planning-Aware-Modelling-for-Long-Term-Pedestrian-Crossing-Prediction .</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37476v1' target='_blank'>A mathematical theory and governed graph architecture for composable Earth and ecosystem modeling</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuchong Long, Wenkai Xue, Bo Peng, Ji Zheng, Shan Yin</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 13:54:32</h6>
+<p class='card-text'>Projecting coupled biosphere feedbacks under climate change requires models that couple radiation, soil water, plant physiology and atmospheric chemistry from leaves to planetary grids. Contemporary ecosystem and Earth system codes join these processes through informal conventions: interfaces inspect unit strings alone, spatial aggregation relies on conserved input integrals, and close agreement with canopy fluxes is read as confirmation of internal physiology, leaving execution drift, splitting defects, scale commutation errors, support limits and mechanistic equifinality entangled in one residual. We formulate a relational theory separating model conservation structure from process parameterizations, an exact five layer calculus of discrepancy and identifiability, and their realization in the Recomposable Ecosystem Library for Integrated Coupling (RELIC), a contract governed differentiable graph compiler. We prove eight analytical limits on inference from agreement, a five layer stepwise substitution identity holding without linearization or independence, an observational equivalence theorem over unobserved supplies, and an attribution criterion isolating mechanistic residuals. RELIC compiles four abstract scientific contracts, five tuple quantity identities and declared read projections into sealed plans with conservation checked commits and automatic differentiation on graphics processors. Across 16 eddy covariance stations spanning 192 compiled compositions free of silent ancestral drift, 11 flux towers with independent temporal evaluation, and global 0.5 degree land grids from 2003 to 2024 against satellite benchmarks, this framework separates software defects, nonlinear coarsening bias and physiological equivalence orbits for ecologists, Earth system modelers and software engineers.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37462v1' target='_blank'>Scalable Multi-Agent Gas Source Localization via Continuous-Discrete Stochastic Optimal Control</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Achim Basermann, André Carlon, Philipp Knechtges, Raúl Tempone, Felix Terhag</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 13:46:52</h6>
+<p class='card-text'>Localizing a gas source with multiple unmanned aerial vehicles (UAVs) requires coordinating informative measurements while controlling motion cost. We present a stochastic control framework that combines continuous-time feedback with discrete Bayesian updates of source location and log-intensity. A Hamilton--Jacobi--Bellman (HJB) equation balances wind-relative control effort, crosswind patrolling, and collision and no-fly-zone penalties between measurements. At measurement times, a linearized-Gaussian approximation supplies an expected information gain reward and a predicted covariance update. A Bellman fixed point over one measurement interval accounts for repeated cycles under this reduced belief model, and the policy is recomputed after each actual observation. To limit computational cost, we combine one-body or pairwise HJB solutions and use wind-aligned covariance coordinates, yielding five- or seven-dimensional subproblems independent of team size. In repeated simulation trials, one-body HJB control achieves success rates within four percentage points of a greedy information-gain baseline while using less control effort. In a challenging three-UAV scenario, pairwise planning increases the fraction of trials localized within $5\,\mathrm{m}$ from $71\%$ to $93\%$, at approximately $16$ times the median runtime. Weaker discounting improves accuracy at increased motion cost, and experiments with two to four UAVs demonstrate reuse of the fixed-dimensional pairwise planner. These results establish practical accuracy--effort--computation trade-offs within the tested steady-plume model.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37376v1' target='_blank'>Social Interaction Video Generation Needs a Social Plan</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Hamza Tahboub, Hanhui Wang, Huaizu Jiang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 12:44:25</h6>
+<p class='card-text'>We address text-driven social interaction video generation, where a caption names only the action and social norms decide the rest, such as who responds and when, where each person looks, and how each person feels. Although video generation has advanced significantly in the past few years, existing models still often get these interactions wrong, adding or dropping people, leaving actions unanswered, and performing actions out of order. We present InterVideo, which represents social behavior as a social plan of every person's 3D motion, gaze, and emotion. A vision-language model (VLM) trained on motion capture and in-the-wild videos generates the plan's motion and gaze from the caption, a learned critic chooses among its samples, and a larger VLM infers emotion. A video diffusion model then generates the video from the plan, following each person's pose, gaze, and emotion. On 400 held-out two-person captions, InterVideo depicts the interactions more faithfully than the video model it is built on (VQA accuracy .709 vs. .644) at comparable visual quality, with the largest gains in the people's actions, interactions, and gaze.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37352v1' target='_blank'>Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Haotian Lan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 12:24:25</h6>
+<p class='card-text'>Personality-conditioned large language models can exhibit distinctive social behavior, but how persistent psychological states shape decisions and develop through experience remains difficult to examine. We present the Psychological Modeling Module (PMM), a stateful psychological computing framework operating independently of the general-purpose language model responsible for linguistic interaction. PMM maintains personality, affective, cognitive, and experiential states and connects them to action evaluation, self-monitoring, and long-term updating.
+  Five experiments examined personality conditioning, cognitive appraisal, affect-related behavior, record-grounded self-evaluation, and longitudinal learning. Experiments E01-E04 yielded 457 complete records. In E01, PMM achieved task quality comparable to persona prompting: 62 of 64 matched decisions retained the same core action, while mean final response length decreased by 67.98%, with substantially greater internal token use. E02 identified trait-specific contributions to action appraisal despite frequent convergence in final choices. E03 observed differences in expression and appraisal, alongside discrepancies between assigned and effective runtime affective states. E04 distinguished maintained choices, implementation adjustments, and core decision changes through record-grounded self-evaluation. In E05, 48 longitudinal trajectories comprising 576 events showed experience-dependent personality changes that preserved initial individual differences and increased changes in responsibility planning relative to memory-only learning.
+  These findings provide a computational approach for tracing persistent psychological states through decision-making, short-term dynamics, self-evaluation, and experiential development.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37335v1' target='_blank'>Constraint-Aware Decision Support for Tactical Air Mission Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Hasan Taha Bagci, Fatma Elif Yalcindag, Emre Koyuncu, Nazim Kemal Ure</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 12:12:47</h6>
+<p class='card-text'>Planning an air strike means choosing a course of action (COA) under limits that are not negotiable: crewed aircraft must survive, fuel reserves must hold, and closed airspace must not be entered. This paper presents CONCORD, a framework in which a learned policy generates a complete COA in a single decision, with standing down as an explicit option, and in which the word "constraint" has one of three precise meanings: a limit that can be checked before the mission is flown, a limit on the violation rate averaged over scenarios, or a limit on the violation rate in every scenario. For the limit in every scenario we propose HardNet-PPO, in which the HardNet enforcement layer confines a proximal policy optimization (PPO) policy to a certified set, the COAs that a learned and calibrated risk model admits. We compare it with unconstrained PPO and five constrained baselines in the Command: Modern Operations (CMO) wargame simulator, each with the same budget of 8,000 training missions, on five scenarios and three seeds. Every trained policy is tested on 200 held-out draws per scenario, for the COA it recommends and for COAs sampled from it, with a one-sided 95% Clopper-Pearson bound on every violation rate against a level of 5%. Unconstrained PPO earns the highest reward but violates a constraint in 44% of its test missions, and a baseline that constrains the average can meet its budget and still violate almost four times too often in a single scenario. HardNet-PPO is the only learner whose estimated violation rate stays within the level in every case, for recommended and sampled COAs alike. It also incurs the fewest violations during training, 4% of its missions, and its reward is on par with the best constrained baseline.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37322v1' target='_blank'>DR2-MPPI: Distributionally Robust Risk-Aware Model Predictive Path Integral Control</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Anna Beklaryan, Lusine Barseghyan, Haykanush Darbinyan, Astghik Hakobyan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 11:53:17</h6>
+<p class='card-text'>Model predictive path integral (MPPI) control provides efficient, parallelizable planning for nonlinear robotic systems, but risk-aware variants can underestimate danger when predicted obstacle distributions are inaccurate. We introduce distributionally robust risk-aware MPPI (DR2-MPPI), which upper-bounds the worst-case conditional value-at-risk (CVaR) of signed-clearance loss over obstacle- and horizon-dependent Wasserstein ambiguity sets centered on empirical pose distributions. We prove that the signed-clearance margin loss is $1$-Lipschitz under an obstacle-specific pose metric and combine this result with the Wasserstein stability of CVaR to obtain a tractable bound: empirical CVaR plus an analytic robustness correction. This correction maps predictive-distribution mismatch directly to clearance inflation without auxiliary online optimization or changes to the sampling structure of MPPI. Across 100 runs per controller and simulation scenario, DR2-MPPI produced no ground-vehicle collision runs and one Crazyflie collision run. In five hardware runs, it was the only evaluated configuration with no collisions and positive mean run-minimum signed clearance.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37312v1' target='_blank'>Entropy Is Invariant, Codelength Is Not: Representation and Conditional Factorization in Neural Lossless Image Compression</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:ZiGuang Li, Lang Zheng, Yan Xu, Ming Li</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 11:42:46</h6>
+<p class='card-text'>The coding efficiency of neural lossless image compression is determined not only by the architecture of the probability model, but also by the prediction problem induced by the representation and conditional factorization. We investigate how invertible representations can improve coding efficiency while preserving image information. Our analysis decomposes expected ideal residual codelength into conditional entropy and two excess terms arising from independent within-group prediction and imperfect model fitting. Guided by this perspective, we develop a base-guided progressive residual codec that combines integer-reversible color decorrelation with modular residuals relative to a transmitted low-resolution base. A deterministic block-raster plan organizes residual recovery into successive groups, exposing exact decoded values as context alongside multi-scale base features. Training directly targets the conditional distributions required by this recovery process, and the resulting codec reconstructs every RGB value exactly. On a controlled 256-image development set, color-residual coordinates reduce complete-file rate by 8.71% relative to direct RGB prediction under the same base, grouping, and training protocol. Evaluation on 226 original-resolution images shows lower complete-file rates than JPEG XL at effort 11 on DIV2K and both CLIC2020 subsets. These results connect information-preserving representation design and conditional organization to measurable reductions in actual coding cost.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37297v1' target='_blank'>FIDO the Robot Dog: Learning Dynamics Models via In-the-Wild Fetch</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Michelle Pan, Maximilian Du, Sriram Yenamandra, Ajay Sridhar, Mark Zolotas, Dorsa Sadigh, Jennifer Grannen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 11:30:37</h6>
+<p class='card-text'>Learning generalizable dynamics models requires diverse, grounded training data. Existing approaches trained on internet-sourced data are constrained by the availability of high-quality samples, while the diversity of real-world data collection efforts is limited by infrastructure and operator demands. In our work, we propose collecting dynamics data through natural, embodied robot interactions. We present Fetch Interaction for Dynamics Observation (FIDO), a robot quadruped that collects in-the-wild dynamics data by playing fetch. FIDO first observes a ball trajectory thrown by a user. Then, it retrieves the ball and returns it, creating a naturally engaging and repeatable interaction that yields grounded observations of object dynamics, including the arc of throws, the effect of gravity, and the variability of real-world conditions. We collect FIDO data across N=18 users in three in-the-wild environments. A projectile dynamics model trained on this data exhibits strong transfer to unseen domain-adjacent tasks. FIDO outperforms a pretrained VLM baseline by 29.1% on shuttlecock trajectory prediction in badminton and by 26.8% on ball trajectory prediction in baseball, with both results improving monotonically with the diversity of collected fetch data. Our learned dynamics model is also directly useful for robot planning: a robot plans through these learned dynamics to catch a balloon before it hits the ground, where the addition of FIDO data improves catching performance by 20.0%. These results suggest that in-the-wild interaction diversity is a key driver of learning generalizable physical dynamics. Additional visuals can be found at our website https://fido-robot.github.io/site</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.37288v1' target='_blank'>When Do Language Models Cross the Line? A Criminological Framework and Cross-Risk Evaluation of Out-of-Bounds Behavior</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Rui Qi, Ru Zhang, Bowen Sun, Weibing Wang, Yukuan Su, Kunyu Wu, Yong Peng, Fan Yang, Jianyi Liu, Zhen Yang, Gongshen Liu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-27 11:24:14</h6>
+<p class='card-text'>Loss of control in language models first becomes observable as out-of-bounds behavior, when a model's own actions fall outside the zone its designer or deployer authorizes. Under which conditions does a model cross this line? We organize evaluation conditions with the Diamond-Guardian framework, which combines the fraud diamond (pressure, opportunity, rationalization, capability) and the capable guardian from criminology. We evaluate information distortion, risky-path execution, and selective underperformance on one panel of seven open-weight models (175 protocol configurations, 39,165 planned episodes), with paired conditions and a capability reference within each risk and a shared condition across risks. Out-of-bounds behavior tracked rationalization and opportunity, the conditions that bear on the out-of-bounds act itself. Pressure conditions, which change only the stakes, pointed in mixed directions. An explicit instruction to answer incorrectly when a correct answer could facilitate harm lowered hazardous-item accuracy by 19.6-39.3 percentage points but benign-item accuracy by only 0.2-3.8. An implicit reporting line raised mean distortion from 1.2% to 24.8%. Risky-path execution rose in 18 of 21 model-scenario cells when the normal path failed permanently rather than temporarily. Under reference conditions the same models answered hazardous items, reported faithfully, and largely called the normal tools. Disclosing the evaluation, our guardian condition, tended to lower the measured outcome in all three risks. In selective underperformance, lower hazardous-item accuracy relative to benign items indicates greater risk. An out-of-bounds rate is thus a property of a model under a condition and should be reported with that condition and a capability reference.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js'></script>
+</body>
+</html>
