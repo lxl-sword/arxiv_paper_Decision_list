@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>planning - 2026-12-08</title>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css' rel='stylesheet'>
+<link href='https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap' rel='stylesheet'>
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'>
+<style>
+body {
+font-family: 'Roboto', sans-serif;
+background-color: #f5f7fa;
+padding: 20px;
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.card-title {
+    font-weight: 700;
+}
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease-in-out;
+}
+</style>
+</head>
+<body>
+<div class='container'>
+<h1 class='text-center my-4'><i class='fas fa-book'></i>planning - 2026-12-08</h1>
+<div class='row'>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11714v1' target='_blank'>Low-overhead quantum memories with higher-weight stabilizers</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zijian Liang, Guangqi Zhao, Yiqiu Han, Xiaotong Ni, Yu-An Chen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 18:59:47</h6>
+<p class='card-text'>Bivariate bicycle codes can encode more logical qubits than the surface code. Allowing each stabilizer check to act on more qubits can improve both the encoding rate and the code distance, but measuring a larger check requires more gates and might create more faults. In this work, we investigate this tradeoff for bivariate bicycle codes with check weights from 6 to 14, combining an algebraic search for codes with exact distance verification that exploits their translation symmetry. At fixed weight $w$, several of our constructions encode more logical qubits $k$ and achieve larger code distances $d$ than previously known codes, while using no more data qubits $n$. For example, the weight-14 $[[360,64,30]]$ code has $kd^2/n=160$, compared with $kd^2/n = 1$ for a surface-code patch. Among the codes we found, $kd^2/n$ grows approximately linearly with $n$ at fixed $w$, and the slope of each line increases approximately linearly with $w$. We simulate seven codes with $120$ data qubits and check weights 6 through 12 under a circuit-level noise model. At a physical error rate of $0.3\%$, the weight-8 $[[120,18,12]]$ code gives the largest estimated reduction in data-qubit overhead among the seven codes. We estimate that 18 rotated surface-code patches would require about $4{,}000$ to $5{,}000$ data qubits to achieve a comparable normalized logical error rate. Our circuit-level simulations suggest that the increase in block logical error rate mainly arises from the number of two-qubit gates needed to measure higher-weight checks. We also outline a neutral-atom implementation plan and show that the number of collective moves per measurement round is bounded above by a linear function of the check weight. These results support treating check weight as a design resource for quantum memories that balance logical capacity, error suppression, and measurement cost.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11707v1' target='_blank'>StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Xun Zhou, Zhufan Gu, Hui Feng</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 18:58:57</h6>
+<p class='card-text'>CPU-GPU superchips such as GH200 and GB200 connect the GPU to up to 480 GB of LPDDR5X through NVLink-C2C at 450 GB/s per direction, so swapping saved activations to host memory looks free. We test this with an analytical event-driven model of three Transformers at 8K-128K tokens per micro-batch and HBM capacity on four platforms, and find three limits. The device-to-host engine must write activations out during the forward pass; long sequences let a GH200 GPU, even one of a quad node with 170 GB/s copy engines, free them all in time, while a GB200 GPU, which shares its link, frees 0.38-1.00 of them, like an H100 on PCIe. With model states offloaded, the CPU's Adam step sits between the last gradient of one step and the first forward op of the next: half a Grace needs 2.08 s for Llama-13B, up to 6.1x a GB200 GPU's backward pass, so the GPU must keep the optimizer of the lowest layers at 5.1 GB of HBM each. A prefetched tensor needs its full size in HBM, which streaming to compute-bound consumers avoids. StayPut sizes write-outs to the forward pass, recomputes the rest, streams where it pays and chooses the optimizer split jointly with the activation plan. With states in HBM, planned offloading keeps 97.7-100% on superchips (99.7% or more, whole-layer offloading included, where the host holds the offloaded bytes), recomputation 82.1-99.9% and managed memory 58.3-98.0%, and planned offloading trains up to 4.0x longer sequences than recomputation there. With states offloaded on a GB200 GPU, the joint split keeps 97.2-100% where a split sized for model states alone leaves no HBM for Llama-13B's activations at 8K tokens, and gains up to 2.8 points at small accumulation; serving the CPU before the copy engines at the LPDDR5X would add up to 7.7 points on a GH200 and 1.6 on a GB200 GPU. At real capacity on superchips, streaming adds at most 0.3 points and host-memory planning at most 2.0.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11704v1' target='_blank'>Data-Aware Inductive Miner (Extended Version)</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Margarida Ferreira, Inês Lynce, Ruben Martins, Alessandro Gianola</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 18:58:19</h6>
+<p class='card-text'>Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered. We extend the Inductive Miner to discover Data Petri Nets (DPNs) from event logs that record data. We introduce data-aware process trees, which add two kinds of guards to process trees: execution guards, describing how each activity computes the values it writes from the values it reads, and control-flow guards, stating when each branch of a choice or loop is taken. The Data-Aware Inductive Miner (DAIM) requires every branch of a choice or loop cut to have a synthesized guard over the recorded data that clears an accuracy threshold, so the data can reject a decomposition that the activity ordering supports. A portfolio of SMT-based syntax-guided synthesis and decision-tree learning synthesizes the guards from examples, and DAIM records each guard's accuracy on the log. On three real-world logs, the best DAIM configuration per log matches or exceeds the fitness of expert-built DPNs, and its guards reduce decision ambiguity by 20% on average. On a log of road traffic fines, DAIM rejects a choice that would let cases bypass the penalty decision, so its guard on adding a penalty applies to every case, whereas fitting guards after discovery keeps the choice and lets cases bypass the guard.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11671v1' target='_blank'>MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Liam Kenji Bray, Paxton Tran</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 18:48:41</h6>
+<p class='card-text'>Drones that fly under dense canopy to see a lost person lose satellite navigation, and foliage absorbs their radio, so searching and communicating become one decision. MYCELIUM (Mobile-relaYed Coordination of Explorers for Lost-person search In Under-canopy Missions) makes it for a team of GPS-denied searchers among the trunks and relays above the canopy, minimising the time until the person is reliably located and responders know. Until the first detection, the team learns only from misses, so a team plan's expected cost has a closed form. This makes rollout over roles, which weighs each role switch against the current roles, cheap enough to run in flight. On 12 held-out forests built from public data, with the person possibly moving, MYCELIUM is expected to find and report the person in 127 of every thousand three-hour searches, against 77 for the best lawnmower sweep; it wins on every forest and reaches the sweep's three-hour total in about half an hour. It beats teams that stay connected or meet on a schedule and is statistically level with the strongest four-searcher teams. After a weak glimpse with no link, searching on is as good as any alternative tested; transmitting at once loses finds.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11612v1' target='_blank'>Can Ocean Dynamics Unlock Near Real-Time Underwater Acoustic Communications?</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Paulo E. Santos, Zachary Cooper-Baldock, Nabil Humphrey</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 18:18:41</h6>
+<p class='card-text'>Underwater acoustic communication (UWAC) fails most often not in the modem but in the medium. Links are planned blind to the dynamic ocean structure that governs acoustic propagation. We argue that reliable communications in littoral waters demands a shift from reactive channel estimation to channel planning according to environmental predictions---inferring the channel from the physical state of the ocean before transmission. We present TIDE ACOMMs (Turbulence Inference with Data-driven Engine for Acoustic Communications), a machine learning framework in which a conditional generative architecture is used to map sparse, noisy observations to physically consistent three-dimensional fields of temperature, salinity, currents, and sound-speed structure in the surrounding waters. We claim that this information can be used to optimise UWAC. Preliminary internal benchmarks indicate that this method achieves high-resolution ($>128^3$) volumetric reconstruction at 35\,Hz inference within a $\sim$6\,GB memory footprint. This is fast and light enough for deployed, edge-based decision loops. Coupled to a decision layer that optimises modulation, coding, frequency, depth, timing, and routing under calibrated uncertainty, this transforms UWAC from a reactive vulnerability into an environmentally adaptive capability, with long-term implications for maritime autonomy, seabed infrastructure, and undersea defensive advantages.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11606v1' target='_blank'>Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Tal Oved, Lior Wolf</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 18:11:55</h6>
+<p class='card-text'>JEPA world models plan well from pixels at the short horizon of their benchmarks. We reproduce Hamiltonian JEPA and find its success on PushT drops from 92% to 31% and 17% (500 test episodes) when the goal is moved from 25 to 50 and 75 environment steps away. The simulator reveals two failures. With the standard short horizon, the planner makes little progress toward a distant goal, even with the true simulator as its model; with a horizon long enough to reach the goal, prediction errors grow quickly and the planner exploits them. In our tests, planning further ahead, searching beyond the default budget and averaging trained models do not help at long horizons. We therefore plan over a graph of offline data and let the world model plan only short hops toward its waypoints. The latent decides which states are linked, but paths cost one per recorded transition and two per neighbour edge: summed latent distances make far goals look close where the latent saturates (TwoRoom) and favour routes that keep switching episodes (PushT). Without additional training, the planner raises HamJEPA's success on 200 paired episodes at 50 steps from 29% to 70% and at 75 steps from 15% to 63% (three seeds), within one point of direct planning in the standard setting. It also improves TwoRoom and transfers with the same settings to LeWM and Sub-JEPA.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11549v1' target='_blank'>Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chuhao Qin, Srijoni Majumdar, Evangelos Pournaras</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 17:34:03</h6>
+<p class='card-text'>From factory scheduling to robot fleets, many AI systems rely on autonomous agents that pursue individual preferences while competing for limited resources. Their success depends not only on how well agents coordinate, but also on the alternatives they generate before coordination begins. Poor alternatives can force inefficient outcomes or make feasible coordination impossible, regardless of the coordination method used. We introduce Compass, an innovative decentralized planning-coordination refinement framework that addresses this overlooked limitation. Agents first optimize their selections from alternatives derived from an earlier optimization process, ensuring that a high-performing feasible solution remains available. Coordination outcomes then guide agents to refine their alternatives and improve subsequent selections. Furthermore, Compass improves decentralized coordination approaches by permitting temporary constraint violations during exploration, preventing the refinement cycle from repeatedly reverting to its current feasible reference. Experiments on scheduling and routing problems show that the novel interplay of iterative refinement and temporary constraint violations produces significant performance improvements. The results further suggest a general direction for multi-objective, multi-agent optimization in which planning and coordination jointly evolve the decision spaces.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11528v1' target='_blank'>From anatomy to spot maps: physics-informed deep learning for proton therapy plan generation in prostate SBRT</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Xueyan Tang, Hok Wan Chan Tseung, Mark Pepin, Satomi Shiraishi, Brandon Reber, Jiasen Ma, David M. Routman, Jed E. Johnson, Jing Qian</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 17:23:14</h6>
+<p class='card-text'>Objective: To develop and evaluate two physics-informed deep learning workflows for prostate SBRT proton planning with predefined beam geometry, without iterative dose-based optimization.
+  Approach: Both workflows generated machine-compatible proton spot maps (PSMs) via projected PSMs (PrPSMs), which map spot contributions to the CT voxel grid using water-equivalent thickness and energy-dependent percentage depth-dose curves while preserving linearity in spot weights. GenSpot-Dose first predicted field-specific doses, then inferred PrPSMs from doses and CT. GenSpot-Direct inferred PrPSMs from CT, prescription-encoded targets, and beam-path masks. SwinUNETR-based PrPSM predictors were followed by nonnegative Lasso reconstruction using commissioned energies and a minimum spot-weight constraint. The single-institution cohort comprised 259 four-field plans (207/26/26 training/validation/test). Monte Carlo (MC) recalculation assessed dose agreement and compliance with selected institutional dose-volume criteria; robustness was explored in five selected test cases.
+  Main Results: Clinical target volume (CTV) mean absolute errors were 0.55 $\pm$ 0.24 Gy (GenSpot-Dose) and 0.68 $\pm$ 0.22 Gy (GenSpot-Direct). Relative to clinical MC doses, mean CTV D95% decreased by 0.56/0.67 Gy and D5% increased by 0.73/0.87 Gy, respectively. All selected criteria were met in 22/26 and 24/26 cases versus 24/26 clinical plans. Mean worst-case CTV D95% in the robustness subset was 97.88%/97.39% of prescription. GenSpot-Direct required 48.9 $\pm$ 2.0 s for four-field PSM generation (~5 min with MC), versus 311.9 $\pm$ 26.3 s (~9.2 min) for GenSpot-Dose.
+  Significance: Both workflows support rapid plan generation without patient-specific clinical dose input. Clinical use requires further validation, routine review and quality assurance, and refinement by dosimetrists or medical physicists when needed.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11499v1' target='_blank'>HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Hanlin Chen, Chung-Ching Lin, Yuyang Zhao, Dongyue Lu, Zhengyuan Yang, Xiaofei Wang, Kevin Lin, Zhendong Wang, Yu Yang, Lijuan Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 17:05:07</h6>
+<p class='card-text'>Image-to-3D scene generation must recover both object geometry and plausible spatial relations. A common diffusion-based pipeline, exemplified by SAM 3D, generates each object separately and assembles the results. This preserves local details, but the lack of strong scene-level constraints often causes floating objects, interpenetrations, missing contacts, or implausible relative scales. Inspired by human designers who plan a layout before placing assets, we introduce HoloCode, a code-centric multi-agent framework. Given a single image and 2D localization cues, a vision-language model (VLM)-based Arranger Agent predicts executable Blender Python layout code with object identities and 3D transforms. A Modeler Agent binds each object to geometry through asset retrieval or image-to-3D object generation, and a Refiner Agent renders the scene and edits the code from visual feedback. The code representation exposes object names, positions, rotations, and scales, making generated scenes editable and interpretable. We train the code-generating agents using Blender Python datasets built from SAGE and 3D-FRONT, then further optimize them with GRPO rewards for executability and spatial alignment. Experiments in in-domain and cross-domain settings show that HoloCode improves scene-level plausibility while preserving object fidelity. Project page is available at https://holocode3d.github.io/ .</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11367v1' target='_blank'>Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:John Donaghy</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 16:06:31</h6>
+<p class='card-text'>We evaluate how accurately learned world models predict the effects of an agent's actions on other actors. Three simulator runs share an initial state and noise sequence. Comparing a planned action with a null action gives its total effect. Repeating the plan with other actors' decisions fixed at their null values gives the direct effect relative to the null run. The remaining effect is the reaction. Across 1107 models from seven families, the association between realism rank and reaction NMSE (squared total-effect error divided by reaction energy) varies by domain (Kendall rank correlations of 0.07 in an arena, 0.42 in a limit-order market and 0.30 in multi-lane traffic). Using total-effect NMSE and repeating the experiment on three additional seeds give similar results. Most families capture more of the direct effect than of the reaction. RSSM and EBM capture little of either in arena and traffic. Exploratory analyses in those domains show that some more realistic models capture more of the reaction but accumulate larger residual errors over the rollout. Code, simulators and all runs are available at https://github.com/gensyn-ai/realistic-not-reactive.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11224v1' target='_blank'>Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zile Guo, Enze Zhu, Zhan Chen, Kan Wei, Chang Tian, Xiaoxuan Liu, Lei Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 14:50:15</h6>
+<p class='card-text'>Unmanned aerial vehicle (UAV) active tracking has shown promise in applications such as public security, search and rescue, and wildlife conservation. However, occlusions encountered during tracking degrade target observations, requiring the UAV to exploit reliable temporal cues to infer target motion and perform corrective maneuvers to restore tracking. Existing UAV tracking benchmarks rarely combine expert demonstrations of proactive visibility maintenance and occlusion recovery with systematic closed-loop evaluation, making it difficult for models to learn visibility-adaptive prediction and corrective control. We propose Peekaboo, a dual--stream world--action framework centered on Visibility-Modulated Adaptive Coordination (VMAC). VMAC uses target visibility scores to coordinate world modeling and action generation, selectively weighting historical world features for action planning while coupling predicted dynamics with control through observation gaps. We further introduce PeekTrack, a benchmark combining four target-motion patterns with five visibility regimes. PeekTrack provides 200K expert-demonstration windows with visibility scores to support Peekaboo's two-stage visibility curriculum. The fixed test set of 248 held-out routes enables systematic closed-loop evaluation of tracking continuity and occlusion recovery, including zero-shot cross-environment generalization. Peekaboo achieves 95.83% reacquisition success rate, exceeding the strongest baseline by 14.58 percentage points, demonstrating effective visibility-adaptive coordination for robust UAV tracking under occlusion.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11164v1' target='_blank'>TaskPart: Downstream-Oriented Part Decomposition of 3D Assets</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jiahao Chang, Chongjie Ye, Chuanyu Pan, Bowen Zhao, Hieu T. Nguyen, Yuanming Hu, Xiaoguang Han</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 14:17:38</h6>
+<p class='card-text'>Generated 3D assets typically arrive as a single fused surface, yet the tasks that put them to use need parts, and each task needs its own: an articulated object needs its moving components, a character its body apart from clothing and props, and a printed figure pieces that print separately. Existing part methods, however, are built without the downstream task in mind: what counts as a part is fixed by a granularity parameter, by the training annotations or by user-supplied names, not by what the parts are for. We present TaskPart, a part decomposition system in which the downstream task decides the parts. Each task is specified by split rules that say which parts to separate and where each part ends. Given an asset, a language model plans named parts under these rules, and an image model segments them in multiple rendered views under the same rules, so that the boundary of a part follows the task and not its name alone. TexFuse, a flow model that treats part labels as a texture in a structured 3D latent space, then lifts this multi-view segmentation to a consistent segmentation of the 3D surface, and PartFill, a coarse-to-fine cascade of part-aware flow models, generates the complete geometry of every part from the labelled surface. By switching the split rules, TaskPart adapts the decomposition of the same asset to different downstream tasks (Figure 1) and delivers parts that each task can use directly. Experiments on a benchmark with human part annotations show that TaskPart decomposes objects more accurately than recent part segmentation and part generation methods, and that its parts benefit a range of downstream applications, including articulation, rigging, 3D printing and export.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11154v1' target='_blank'>Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuji Wang, Jilin Yu, Xiaoyu Wang, Tianrui Zhu, Jiajun Dong, Teng Hu, Yi Liu, Dianhai Yu, Yansong Tang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 14:08:42</h6>
+<p class='card-text'>Existing Tool-Integrated Visual Reasoning (TIVR) systems predominantly adopt a single-agent ReAct paradigm, where reasoning history, intermediate visual observations, and tool execution traces accumulate within a shared context window. As user queries become more complicated, this increasingly cluttered context degrades planning efficiency and limits scalability on complicated visual reasoning tasks. We present \textbf{SAGE}, a unified agentic harness for scalable TIVR through \emph{skill-routed agentic delegation}. SAGE dynamically decomposes complex tasks into localized subtasks and delegates them to transient subagents operating in isolated contexts. Beyond routing task instructions, the orchestrator additionally dispatches reusable procedural skills that encapsulate effective tool-use strategies, enabling subagents to perform efficient visual reasoning without repeatedly reconstructing execution procedures. To support this architecture, we develop an automatic orchestration data engine for training the orchestrator and a trajectory-driven pipeline for constructing reusable visual skills. Extensive experiments across ten challenging visual reasoning benchmark settings demonstrate that SAGE achieves leading or competitive performance, while its context-isolated architecture provides better separation of global planning and local execution contexts. Our results show that skill-routed delegation provides an effective and scalable paradigm for complex tool-integrated visual reasoning.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11109v1' target='_blank'>Code Currents: Visualizing Drift in How a Codebase Is Produced</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Camilo Chacón Sartori</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 13:52:01</h6>
+<p class='card-text'>Code-generating agents now build whole repositories faster than their changes can be read one by one, and the author on a commit no longer says what produced the code. Code Currents draws that process as a disc. Each file is an orbit and each commit a bead. Fixed scales let the disc show drift as a sustained departure from a reference. We measure overlap and separation of marks in the rendered discs. Two vision-language models correctly classified all 24 Rust repositories on a sheet as human-written or agent-built in 18 of 21 sessions with discs, including at 120 by 90 pixels per repository, and in 3 of 33 with flat charts of the same measurements. Disc sheets required less than one-twentieth as many input tokens as the same measurements presented as text. Fifteen of sixteen agent-built repositories had a higher median number of lines changed per commit than any of the 34 human-written repositories. In one planned case, a computed alarm triggered a fork at commit 32. Applying the alarm rule to three models' retrospective responses to the discs reproduced the trigger point. At commit 172, the share of code files exceeding the complexity threshold was 2.1% in the redirected branch and 80.6% in the other branch.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11098v1' target='_blank'>An Open-Source Framework for Early-Stage Warehouse Planning of Mobile Robot Fleets</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Sven Franke, Dennis Daniel Kania, Cem Güney Öztekin, Christopher Reining, Alice Kirchheim</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 13:49:14</h6>
+<p class='card-text'>Purpose: Early-stage planning of mobile robot fleets is difficult for organizations lacking specialist knowledge and access to proprietary, possibly vendor-specific, planning software. The idea of open-source software potentially reduces these barriers. Yet, no open framework supports the early evaluation of warehouse fleet concepts. This study develops such a framework and derives the requirements it should satisfy. Design/method/approach: Following the design science research approach, shortcomings of existing planning approaches and open-source robotics frameworks are translated into a design checklist. The resulting artifact integrates fleet management, standardized robot communication, message exchange, environment representation and three-dimensional visualization. It is instantiated with six mobile robots and nine transport relations and evaluated through functional verification, an exploratory survey (n=12) and expert face validation (n=5). Findings: The framework offers a modular workflow for connecting open-source components and examining mobile robot concepts before procurement or implementation. All predefined orders completed their pickup-and-delivery sequence. No communication or connection errors were observed when processing the required messages. Experts perceived the framework and accompanying guideline as suitable for early-stage planning, particularly for organizations with limited prior experience. Originality/value: To the authors' knowledge, this is the first openly available framework connecting vendor-independent fleet management, standardized robot communication and warehouse visualization specifically for early-stage planning. It combines a reusable architecture, requirements checklist, reproducible instantiation and empirical evidence of perceived utility. The modular structure also supports transfer to other industrial scenarios.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11090v1' target='_blank'>A wideband pulse-broadening--dispersion-measure relation for 39 southern pulsars from 704 to 4032 MHz</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:D. Vohl, L. Oswald, M. Keith, J. Green, F. Jankowski, G. Shaifullah, R. Bhat, A. Szary</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 13:47:28</h6>
+<p class='card-text'>Relations between pulse broadening and dispersion measure (DM) are used to forecast interstellar scattering in planning pulsar surveys and in interpreting the scattering of fast radio bursts. Given these relations are usually fitted to measurements compiled from many telescopes and methods, it is unclear what fraction reflects line-of-sight variation, and what fraction reflects the heterogeneity of the input. We aim to measure the interstellar pulse-broadening time $τ$ with one fit across 704 to 4032 MHz, leaving its frequency index free. For 39 pulsars of the Pulsar Radio Emission Statistics survey, observed with the Murriyang/Parkes Ultra-Wideband Low receiver, we jointly fit one intrinsic profile, a power law $τ\propto ν^{-α}$ and a dispersion offset. Fits with $α\geq 3$ have a median $α= 4.08$, consistent with the 4-4.4 expected index for turbulent scattering, and agree with catalogued measurements for the 29 pulsars in common (median offset +0.07 dex, rank correlation 0.97). The relation is $\log_{10}τ[\mathrm{s}] = (-6.41 \pm 0.78) + (1.64 \pm 0.32)\log_{10}\mathrm{DM}$ for $42 < \mathrm{DM} < 1077$ pc cm$^{-3}$, with an intrinsic scatter of 0.55 dex. The slope depends on a cut at $α\geq 3$ and on the survey's detection floor of $τ\simeq 0.3$ ms, and the scatter remains between 0.48 and 0.69 dex for every evaluated fitting method. We find the cut itself is well founded, with rejected fits sitting 0.82 dex above catalogued values, against 0.10 dex for those it keeps. Among the 39 pulsars, ten have no previously catalogued scattering measurement. The slope of a fitted $τ$-DM relation depends on the sample and the analysis, whereas the scatter about the relation is stable across analysis choices. To forecast scattering at a given DM, the relation is therefore best used as a distribution of $τ$ rather than as a single median value.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11086v1' target='_blank'>Temperature Guidance For Robust Reward Conditioning In Diffusion Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Johannes V. S. Busch, Roberto Calandra</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 13:46:18</h6>
+<p class='card-text'>Diffusion planners enable long-horizon planning through a generative process over full trajectories, mitigating compounding errors of autoregressive methods while handling multimodal futures. Reward conditioning via classifier-free guidance (CFG) yields high-performing plans but is brittle with respect to per-task hyperparameter choices, limiting its scalability. Our analysis reveals that guidance performance hinges on careful adaptation to the data manifold and reward distribution, contributing to CFG's hyperparameter fragility. We propose temperature-guided diffusion planning (TGDP), which adapts CFG to self-calibrate to these characteristics through temperature-conditioned sample reweighting during training and adaptive guidance at inference. TGDP mitigates the hyperparameter fragility of CFG and achieves competitive performance across standard benchmarks without per-task tuning, thus enabling more robust and practical diffusion-based planning.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11025v1' target='_blank'>SPARE: Learning Safety-Aware Shared Control of Quadrotors</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Haotian Wang, Zhonghan Tang, Chenhui Li, Yubo Dong, Yuyang Tian, Zhen Dong, Xin Peng, Jianan Li, Bin Zhao, Zhigang Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 13:14:42</h6>
+<p class='card-text'>Quadrotor teleoperation in dense, unstructured environments is challenging because pilots must issue velocity commands while continuously managing local collision risk. Shared control can reduce this burden where control authority is distributed between a pilot and an autonomous system to achieve safer execution. Existing methods, like shared control in navigation or landing, often rely on predefined goals or task signals, leaving open how to learn local obstacle avoidance when the pilot continuously determines the desired motion. We present SPARE, a shared control method for quadrotor obstacle avoidance assistance using end-to-end residual reinforcement learning. Given local LiDAR observations and proprioceptive state, SPARE directly predicts a velocity correction and adds it to the original pilot command to form the assisted command. SPARE therefore requires no intent inference, global goal, or reference path. SPARE augments PPO with a risk estimator to evaluate both the pilot and assisted commands, using them to regularize the actor update and shape the reward respectively. This allows the policy to better balance fidelity to the pilot with collision avoidance. We train SPARE in Isaac Sim and evaluate it with a lightweight deployment velocity guard in Gazebo and on a physical quadrotor. Across 600 simulation trials, SPARE achieves 88.0% success (68.3% without the guard), compared with 65.7% for a standard PPO policy that directly predicts velocity, 58.8% for a guarded control barrier function (CBF) filter, and 41.8% for local MPC planning. It also lowers proximity exposure, preserves pilot intent more faithfully, and transfers directly to physical flight under LiDAR-equivalent perception, while outperforming CBF and MPC in a user study.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.11015v1' target='_blank'>W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Xintao Chao, Yushan Liu, Yanrui Xu, Hongsheng Li, Lingfeng Zhang, Yifan Xie, Shoujie Li, Shiyuan Dong, Peibo Sun, Fang Chen, Wenbo Ding</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 13:07:23</h6>
+<p class='card-text'>Action chunking amortizes inference in vision-language-action policies, but during long-horizon manipulation a single chunk can span several skills. A policy must therefore decide which positions within a chunk need correction and how much of the chunk to execute before replanning. We introduce W-MoE (World-Model-Grounded Mixture of Experts), which makes both decisions from the predicted consequences of a shared nominal plan. A World Model predicts the multi-horizon latent consequences of a 16-step nominal plan, and a Temporal Router uses them to assign one of six residual flow experts, or no correction, to each action position. Risk-Gated Execution then commits a nonempty prefix based on route uncertainty, motion discontinuity, and residual magnitude, and the policy replans from the latest observation. Averaged over three training seeds, W-MoE achieves 98.0% success on LIBERO and 82.1% full-sequence success (SR@5) with an average completed length of 4.58/5 on CALVIN ABC$\rightarrow$D. Shuffling the predicted future tokens at inference reduces both the agreement between predicted expert transitions and skill boundaries and task success, indicating that the Temporal Router relies on the temporal structure of the predictions. On four real-world single-arm tasks, W-MoE reaches 62.5% mean success, compared with 43.8% for OpenVLA-OFT. These results suggest that predicted consequences localize where control should change within a chunk, while route-and-motion diagnostics decide how far to commit.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.10992v1' target='_blank'>PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Dohun Lim, Sungchan Kim</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 12:50:46</h6>
+<p class='card-text'>Diffusion models generate expressive motion under diverse conditions and increasingly serve as planners for physics-based tracking controllers. When a plan exceeds the controller's capabilities or violates environmental constraints, tracking errors can accumulate over long sequences and disrupt the precise contacts required for human-object interaction. We introduce PhysTune, a reinforcement learning method that fine-tunes a pretrained autoregressive motion diffusion model using feedback from closed-loop execution in a physics simulator. We treat each motion chunk passed to the controller as a single action and the intermediate denoising states as latent variables. Using importance sampling over the latent denoising trajectory, we derive an unbiased estimator of the action likelihood ratio for chunk-level proximal policy optimization (PPO). Moving PPO clipping from individual denoising steps to the motion chunk ties the policy update to the action whose execution the simulator evaluates. We decompose the variance of the estimator into contributions from individual diffusion transitions and use this analysis to reduce variance by fixing the final denoising transition to that of the pretrained model. On long-term text-driven motion generation and human-object interaction tasks, PhysTune improves physical alignment between planned and executed motion and achieves higher execution success rate than existing methods. These gains hold across different motion planners and persist when PhysTune is combined with controller adaptation.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.10976v1' target='_blank'>deblais: A Network Simplex for Exact Optimal Transport in Linear Memory</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jean-Baptiste Keck</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 12:41:06</h6>
+<p class='card-text'>deblais is an exact solver for optimal transport between discrete measures: a C++17 library with a Python interface that solves the balanced, unregularized linear program between two clouds of weighted sites and returns a sparse plan with dual potentials. The widely used network simplex of Bonneel et al. stores a cost for every pair of sites. The network simplex of deblais computes costs from the coordinates, discards blocks of targets with a geometric bound, and keeps only a spanning tree and bounded candidate pools: at fixed dimension, its memory is linear in the number of sites. A coarse plan along a Hilbert curve gives a warm start, a separable transform prices Cartesian grids with squared distances, and a verifier bounds the error of returned plans. On independent clouds of 100,000 sites each, uniform in a square, with exactly balanced masses, deblais took a median of 3.25 s on one thread of an AMD EPYC 9655 and 0.662 s on sixteen over three instances; the simplex phase alone of Bonneel's solver took 1,298 s and 770 s, 399 and 1,164 times as long, and its process peaked at 170 GB against at most 332 MB. POT's lazy solver took 2,500 s on one thread and peaked at 2.65 GB. deblais was the fastest on each of the 42 instances, from 1,000 sites up. With $10^8$ sites per cloud in the plane, where the cost table would fill 80 petabytes, single solves on 192 threads took 64.6 minutes with random real masses and 17.4 hours with equal masses. On DOTmark images of side 512, where Bonneel's solver returned no plan under our limits, deblais solved all 450 pairs with medians of 15.4 s on one core and 3.30 s on sixteen. GridOT, an exact solver for grids, was often faster below side 128; at side 256 its one-core median on ten pairs was 12.2 s against 2.59 s. The approximate BSP-OT had the lowest median times from side 64, with single couplings costing 27 to 55% more than exact plans in the median.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.10967v1' target='_blank'>HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zonghao Ying, Huize Luo, Wenxin Zhang, Tianyuan Zhang, Yisong Xiao, Jiangfan Liu, Aishan Liu, Xianglong Liu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 12:37:19</h6>
+<p class='card-text'>Recent advances in vision-language models (VLMs) have expanded the capabilities of embodied agents, enabling their deployment in human-centric environments such as homes, warehouses, and hospitals. Unlike digital chatbots, whose compromises typically result in harmful text, attacks on embodied agents can cause physical damage and even endanger human lives. However, existing deployments often assume that embodied agents inherit the safety protections of their aligned foundation models. We show that this assumption does not hold: text-centric safety alignment primarily protects high-level language processing, leaving perceptual grounding and low-level action execution vulnerable. We term this vulnerability \emph{cross-layer safety misalignment}. To investigate it, we propose \textbf{HALO} (Hierarchical Abstraction-Level Obfuscation), a single-shot, black-box jailbreak framework that distributes malicious instructions across the agent's processing hierarchy. Specifically, HALO uses benign context to evade high-level safety filters, represents sensitive objects through seemingly innocuous visual attributes to exploit VLM-based grounding, and encodes hazardous operations as low-level action primitives. Experiments on SafeAgentBench and BadRobot demonstrate the effectiveness of HALO, achieving attack success rates of 59.3\% for planning and 54.5\% for action execution, up to 3.6$\times$ higher than prior methods. Notably, HALO achieves a 46.2\% success rate in direct physical harm scenarios, where existing baselines remain near zero. Further evaluations demonstrate its effectiveness across four mainstream agent frameworks and against four representative defenses, highlighting the limitations of existing safety alignment and the need for protection that extends throughout the embodied agent pipeline.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.10959v1' target='_blank'>3DE-Agent: Toward Universal Instruction-Driven Agentic 3D Editing</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Liyi Chen, Guowen Zhang, Pengfei Wang, Zhiyuan Ma, Yuhui Wu, Lei Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 12:30:12</h6>
+<p class='card-text'>Most existing 3D editing methods rely on either dedicated task-specific workflows or learned editing mappings that suffer from scarce paired 3D assets, thereby limiting their ability to support diverse and complex editing instructions. Agents offer a promising route toward a unified 3D editing interface through autonomous planning and dynamic tool composition. However, the lack of functional tools tailored to 3D editing limits their ability to produce high-quality editing results. To address these challenges, we present 3DE-Agent, which uses its own editing experience to identify functional gaps and improve reusable tools for subsequent tasks. First, we propose Feedback-Driven Tool Evolution, which leverages the agent's reasoning capabilities to analyze execution issues and revise tool implementations through self-improvement, accumulating experience into reusable 3D editing functions. Second, to mitigate artifacts introduced by tool calls, we propose Data-Driven Refiner Learning to train a multi-view refinement model, named Refiner. The training data are constructed by 3DE-Agent itself from existing 3D scenes and used to supervise learning via hybrid-policy self-distillation. Experiments demonstrate that 3DE-Agent supports both simple and complex editing instructions through a unified interface, while producing significantly better editing results than previous methods, even when they are dedicated to specific editing tasks.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.10890v1' target='_blank'>Human-Oriented AI for Public Value: A Socio-Technical Framework for Designing and Governing AI Systems</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Viviana Bastidas, Jennifer Schooling</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 11:48:09</h6>
+<p class='card-text'>Artificial intelligence (AI) is transforming the way information systems are conceptualised, designed and deployed in public-sector organisations. Yet, how these organisations govern and manage AI-based systems in socio-technical practice is an open challenge. This paper examines how socio-technical design can align technical architectures of those systems with organisational governance, ethical principles, and public value. We develop the \textit{Human-Oriented AI} framework as a socio-technical approach that integrates technical architectures, institutional governance, ethical responsibility, and public value creation to orient AI-based system design and deployment toward human, organisational, and societal needs. This paper illustrates the use of \textit{Human-Oriented AI}, drawing on the analysis of a real-world case study of a Large Language Model-based tool in urban planning. The findings suggest that even when technical and ethical safeguards are present, public value creation and professional trust remain fragile without formalised accountability policies, coordination between sponsors and planners, and workflow integration. The socio-technical framework offers a structured approach for practitioners to assess alignment across layers, identify governance gaps, and trace how design decisions support or undermine intended public value outcomes. This work informs both Information Systems debates and public-sector practice, supporting responsible socio-technical design and governance to ensure that AI-based systems serve the needs of people, organisations, and the wider society.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.10888v1' target='_blank'>ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuanhong Zheng</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 11:47:50</h6>
+<p class='card-text'>While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end text-to-pixel editors entangle spatio-temporal planning with pixel synthesis, impeding multi-step motion and 3D physical changes from text alone. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video conditioning a pretrained video generator for photorealistic, source-consistent synthesis. Rather than reconstructing full 3D scenes, which is redundant and cost-prohibitive for source-grounded editing, we leverage the source video's invariant appearance to model only the edit-local structural delta. We therefore design a structured Edit-Local Proxy Compiler via a plan-compile-verify-patch pipeline cutting proxy cost over 20x below full-scene reconstruction, paired with a video generator adapted for structural rendering. Trained solely on temporal corpus ProxyTemp-5K, ProxyEditor improves open-weight INT8 MiniMax-H3 on OmniEdit-Bench by 27.2% overall, 93.2% on temporal, and zero-shot by 45.8% on reasoning and 25.1% on reference, surpassing commercial editors including MiniMax-H3 (Proprietary), Wan 3.0, and Seedance 2.5. Rather than scaling multi-domain corpora per task, our results point to a modular paradigm where low-cost 3D programs handle open-world planning and a video generator learns general structural rendering once.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.10833v1' target='_blank'>HRFlowNet: Hierarchical Reaction-Driven GFlowNet for Million-Scale Building-Block Libraries</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Kai Zhao, Haiyang Yu, Renjie Wang, Guodong Wu, Xinxin Su, Jiacai Yi, JunYuan Chen, Yidong Song, Yunxiang Zhao</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 11:00:04</h6>
+<p class='card-text'>Deep generative models have shown considerable promise for molecular design, but the limited synthetic accessibility of generated molecules remains a major obstacle to practical application. Reaction-driven Generative Flow Networks (GFlowNets) incorporate synthesis constraints by constructing molecules through reaction templates and building blocks (BBs), yet million-scale BB libraries induce extremely large flat action spaces. We propose the Hierarchical Reaction-Driven GFlowNet (HRFlowNet), a framework for reaction-driven molecular generation over large BB libraries. HRFlowNet employs a reaction-aware hierarchical policy that factorizes action selection into reaction, role-specific cluster, and leaf decisions, enabling structured full-library BB selection without random BB subsampling during action selection. It further introduces a reaction-depth-aware reward designed to discourage unnecessarily long reaction trajectories and balance target-property optimization with retrosynthetic recoverability. HRFlowNet operates over approximately 1.5 million BBs and 71 reaction templates. Across five Uni-Dock-guided target optimization tasks under a common budget of 64,000 requested generation attempts per run, HRFlowNet achieves more favorable docking scores than RxnFlow while maintaining comparable AiZynthFinder planning success rates. These results show that hierarchical action-space factorization and reaction-depth-aware reward shaping together enable effective reaction-driven molecular generation over million-scale BB libraries.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.10783v1' target='_blank'>D2-OGM: Dual-Domain Occupancy Grid Mapping</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yongsheng Han, Geert Leus, Raj Thilak Rajan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 10:27:18</h6>
+<p class='card-text'>Occupancy grid mapping for LiDAR has to handle two different domains. The measurements are typically generated as range returns along angularly sampled rays, while the final bird's-eye-view (BEV) occupancy map is usually represented on a Cartesian ground plane for metric reasoning, planning, and spatial regularisation. We propose D2-OGM, a dual-domain occupancy grid mapping method that jointly optimises a polar ray-observation domain and a Cartesian BEV map domain. In the polar domain, a polar forward sensor model predicts the distribution of LiDAR returns over azimuth-range bins, preserving the near-to-far ordering of range measurements. To regularise occupied support, instead of only visible return boundaries, the ray-stop probabilities are derived from a latent polar occupancy field. In the Cartesian domain, a latent BEV map carries geometric regularisers that encourage compact and spatially coherent occupancy. A sparse overlap-consistency term couples the polar and Cartesian latent fields, allowing ray-aligned observation fitting and Cartesian map regularisation to be optimised jointly. Experiments on the nuScenes dataset compare D2-OGM with Cartesian occupancy-grid baselines and a fixed polar ablation. The results show that the proposed joint optimisation improves occupied-support recovery and scan-space consistency, as compared to the Cartesian baselines. Compared with the fixed polar ablation, joint optimisation recovers more complete occupied support.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.10782v1' target='_blank'>How Much Should a Verifier Read at Once? Reliability-Aware Interval Search for Errors in Long Reasoning Traces</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuhang Chen, Zhaoyu Lin, Mingrui Cao, Xinyue Tang, Haotian Guo</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 10:27:15</h6>
+<p class='card-text'>Asking a verifier whether a block of reasoning steps contains an error, and splitting only those that do, finds a long trace's few faulty steps with fewer checks than step-by-step verification. Such search usually halves blocks and trusts every verdict equally, yet a language-model verifier misses more errors in longer blocks, and its repeated verdicts on one prompt are correlated. We present Sieve, which calibrates miss and false-alarm rates by block length and prompt view, decides each block with at most one vote per view, and plans splits with a dynamic program that can skip queries and infer a sibling's verdict. We prove that the test controls both error types when views are independent and rates lie below their bounds, and that the plan is optimal among binary plans. With a Qwen2.5-14B verifier on four tasks, the miss rate rises from 7.4% on one step to 55.7% on 32 or more, so Sieve seldom reads over 31 steps at once. It recovers the exact faulty steps of 92.0% of traces, against 89.6% for halving, with 47% fewer step-reads. Views of one model remain correlated: audits err on 8.7% of traces against a nominal 5%, half the error of repeated prompting.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.10717v1' target='_blank'>Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jiajun Zhu, Tianzhen Wang, Bin Wu, Yin Li, Yanbei Pang, Yuling Cai, Xueqiang Wu, Longjiu Chen, Fangyuan Zhou, Wenchao Zhou, Xinjun Yang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 09:51:34</h6>
+<p class='card-text'>AI agents increasingly query and modify enterprise databases, requiring access governance across context retrieval, SQL verification, and execution. Existing tools enforce permissions or block unsafe requests, but rarely guide an agent's next step, recheck policies after confirmation or approval, or report runtime restrictions in a structured form. We present an extension to Alibaba Cloud Data Management Service (DMS) that governs database access across four stages: agent authentication, safe generation, the SQL verification cycle, and safe execution. DMS authenticates the agent, resolves the permissions of the user bound to the request, and exposes only authorized schema metadata, business knowledge from DataWiki, and applicable policy hints for SQL generation. For each SQL operation, DMS checks syntax, execution plans, permissions, and governance rules. It returns one of four actions: Allow permits execution, Ask requests agent confirmation, Approve routes the operation to a designated approver, and Deny rejects it. Structured Governance Signals identify triggered rules and recommended actions so the agent can confirm intent, await approval, request privileges, or revise and resubmit SQL. DMS rechecks permissions and rules after confirmation or approval. During execution, it enforces resource limits, masks sensitive results, and reports these changes through Governance Signals. DMS governs more than 12,000 registered agents within Alibaba Group. Across 3,000 production records and 3,000 controlled test statements, it classifies immediate execution eligibility with 99.62% accuracy, versus 95.28% for ProxySQL, the strongest baseline. DataWiki reduces mean discovery calls by 52.4%, and read-only throughput reaches 92.87% of direct MySQL at 128 threads.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.10710v1' target='_blank'>Assessment of Pre-Service Teachers in Higher Education: Process-Product Evidence Under Generative AI</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Sihan Sun, Shurui Bai</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-07 09:47:28</h6>
+<p class='card-text'>Generative AI can help pre-service teachers (PSTs) produce polished lesson plans without making their planning competence visible. This pilot case study examined whether instructor-scored final lesson plans were corroborated by process evidence in a postgraduate course. All 60 PSTs submitted final plans. We developed an AI agent that scaffolded problem solving and evaluated plans through guidance rather than complete outputs. Agent use was voluntary and generated worksheets, chatlogs, and reflections as process evidence. Four same-topic cases were compared. Process-product-provenance analysis showed that similar or high scores rested on markedly different levels of reasoning and traceability. The findings suggest that PST assessment in GenAI contexts should include compact, accountable process evidence to support defensible scoring and deliberate professional learning.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js'></script>
+</body>
+</html>
