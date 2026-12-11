@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>planning - 2026-12-11</title>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css' rel='stylesheet'>
+<link href='https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap' rel='stylesheet'>
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'>
+<style>
+body {
+font-family: 'Roboto', sans-serif;
+background-color: #f5f7fa;
+padding: 20px;
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.card-title {
+    font-weight: 700;
+}
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease-in-out;
+}
+</style>
+</head>
+<body>
+<div class='container'>
+<h1 class='text-center my-4'><i class='fas fa-book'></i>planning - 2026-12-11</h1>
+<div class='row'>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.16079v1' target='_blank'>ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jiaxiang Zhou, HaoRan Wang, Qiyuan Zhang, Xiao Liu, Yiqun Zhou, Fanqi Kong, Dehai Zhao, Ruoxiang Li, Ziming Zhao</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-10 04:09:08</h6>
+<p class='card-text'>Effective visual planning with limited candidate budgets requires both executable control plans and goal-conditioned proposals that lead to favorable outcomes. We present ExFlow, a two-stage rollout-grounded framework for frozen action-conditioned world models. Stage 1 learns compact executable plans through a trajectory recognizer and history-aware decoder, supervised by action reconstruction and recursive multi-step rollouts. With this interface fixed, Stage 2 trains a goal-conditioned Flow through complete candidate rollouts, combining soft best-of-$N$ optimization with Flow Matching and paired-teacher regularization. At inference, ExFlow generates candidates in parallel, evaluates their predicted consequences, and executes the lowest-cost plan with observation feedback. On PushT, interface grounding reduces held-out recursive trajectory and endpoint errors by 59.8% and 74.7%, respectively. With the grounded interface fixed, proposal grounding raises Reacher success from 90.0% to 98.8%, averaged equally over candidate budgets $N \in \{2, 4, 8, 16, 32\}$. Across five LeWM tasks, ExFlow achieves 98.37% macro-average success, outperforming all compared methods on every task. On four tasks, it delivers $61.8\times$ to $84.0\times$ speedups over LeWM+CEM in batch-amortized cumulative online inference time. Adaptations to DINO-WM and JEPA-WM further demonstrate strong control performance and substantially reduced inference costs across diverse world-model architectures.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.16041v1' target='_blank'>BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zhen Yang, Peizhong Ge, Muzi Wang, Yihan Fang, Ruixiang Wang, Hengyan Liu, Yuxin Tian, Hai Zhang, Haochen Song, Yabin Zhang, Kui Jia</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-10 03:28:55</h6>
+<p class='card-text'>Enabling humanoid robots to perform diverse real-world tasks autonomously often requires carefully designed control hierarchies and large-scale model training, making it costly to deploy these capabilities on new humanoid embodiments. Building on the perception and planning capabilities of pretrained vision-language models (VLMs), we introduce BodyHarness, a simple, unified two-level framework that pairs a pretrained VLM with efficiently trained motor experts for diverse whole-body tasks. Given an instruction and the current observation, the VLM identifies task-relevant objects, decomposes the task into subgoals, and invokes a motor expert for each subgoal with arguments grounded in the scene. These experts share a pretrained generative controller backbone and learn their skills through lightweight task-specific adapters, which are efficiently trained using rollouts in a differentiable world model. For subtasks that require precise execution, BodyHarness uses the same world model to preview the expert's proposed motion, allowing the VLM to revise selected motor tokens before the robot acts. Our BodyHarness achieves success rates of 96.7% and 85% on simulation benchmarks and real-world tasks, respectively. With only 100 A800 GPU-hours to train its motor experts, BodyHarness offers a practical path to whole-body autonomy on new humanoid embodiments.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.16033v1' target='_blank'>The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chenxu Zhang, Yirui Yuan, Chenyang Zheng, Wolin Liang, Chen Li, Zhanpeng Jin, Yang Gao</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-10 03:19:31</h6>
+<p class='card-text'>Latent world models plan by predicting action outcomes, but in a new environment, physical properties such as mass and friction cannot be read from images, and predictions degrade. Existing adaptation methods can raise planning success without reliably using evidence from the current environment. We ask what a world model lacks. Analyzing trained models, we find that it lacks conditions, not laws: adjusting only the environment condition of a frozen predictor is comparable to retraining it and recovers the error reduction obtained with the true physical parameters, and the model's own local response to the condition indicates how to correct it. JaCA uses the model's Jacobian with respect to an environment latent to turn each prediction residual into a linear constraint, aggregates the constraints into a closed-form Gaussian estimate, and conditions the full nonlinear predictor on it. Training through this inference shapes the model's sensitivities for identification, without a separate context encoder or physical labels. The resulting adaptation is order-invariant and improves as evidence accumulates. Across Reacher, Two-Puck, PushT, and PointMaze, JaCA reaches mean planning success of 58.2% and 60.5% with two and four interactions, exceeding the strongest baseline by 7.9 and 9.6 points, respectively. With four interactions on Reacher, it recovers 96.6% of the prediction gain available with known physics.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.16007v1' target='_blank'>DReS: Balancing Dominant and Residual Spectral Supervision for Time-Series Forecasting</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Meng Zhaotong, Wang Enshuang, Peng Furong, Lu Xuan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-10 02:19:20</h6>
+<p class='card-text'>Accurate time-series forecasting is critical in decision-making domains that rely on high-quality predictions for long-term planning. For real sequences, the frequency spectrum often reveals a common structural imbalance: a few high-energy frequencies often capture major trends and periodic structures, while the remaining frequencies may contain weaker local variations and fine-grained predictive cues. Existing deep forecasting models, however, are still predominantly trained with point-wise losses such as Mean Squared Error (MSE), which offer no mechanism to distinguish frequencies and suffer from a dominant-gradient bias: high-energy components can dominate optimization and leave the residual component insufficiently optimized. To address this, we propose DReS, a frequency-aware loss function that balances dominant and residual spectral supervision. It constructs a dominant-frequency mask based on the target spectral magnitudes and uses it to losslessly decompose both the prediction and the target into dominant and residual components. The dominant component is supervised with L1 loss to bound its gradient scale, while the residual component uses MSE loss to retain sensitivity to fine details. A lightweight spectral-consistency regularizer is further introduced to stabilize global frequency alignment. Across 120 configurations, DReS lowers MSE in 103 configurations and MAE in 109, with average reductions of 4.94% and 4.48%, while enhancing low-energy residual optimization.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15943v1' target='_blank'>Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Amirhossein Abaskohi, Yuhang He, Neel Joshi, Peter West, Giuseppe Carenini, Vibhav Vineet</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-10 00:47:06</h6>
+<p class='card-text'>Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear what latent steps should contain, and agents often ignore them. In puzzles and games, however, the correct reasoning is available during training: the game engine knows the true state, and an exact solver knows the optimal plan. We introduce PLAR, which distills this privileged reasoner into the latent reasoning of a visual agent. Each group of latents is trained to decode the board after one more planned move, forming a multi-step lookahead. A latent bottleneck, an attention mask that lets the action attend only to the latents, forces the agent to act through it. For puzzles that show the full board only on the first screen, such as a maze whose map is visible at the start but afterwards only around the agent, a few latents are carried across moves as a memory, and reinforcement learning refines the agent on its own play. On harder puzzles unseen in training, PLAR with Qwen3-VL-4B reaches 60% success with only 10 latents per move, versus 49% for action-only fine-tuning and 32% for a text world model writing 486 tokens per move, and outperforms latent reasoning without step targets (e.g., Coconut) and latents that predict future screen features, across five models from three families. With the same number of latents, the gain comes from looking ahead: latents that only encode the current board help little, and success grows with more lookahead steps at test time. On memory puzzles, the memory raises success from 34% to 72% over the same training without it, and reinforcement learning lifts the harder puzzles from 60% to 67%.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15942v1' target='_blank'>Assured Residual Autonomy for Drone Delivery: Coordinated Evidence on Energy Risk, Runtime Safety, and Solver Regimes</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Kyandoghere Kyamakya, Taha Benarbia, Selain K. Kasereka</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-10 00:43:55</h6>
+<p class='card-text'>Drone delivery couples slow fleet decisions with fast onboard control, so an efficient dispatch plan can still fail because of wind, battery-model error, communication loss, or actuator dynamics. We present Assured Residual Autonomy (ARA), an evidence-governed architecture in which advanced methods may propose actions but do not receive unconditional execution authority. In this paper, "assured" is an architectural term: route/resource contracts, stable fallback control, runtime assurance, and an independent final command filter can limit or reject performance-oriented proposals; it does not mean certification or an unconditional full-aircraft safety guarantee. Earlier experiments show that a compact Cellular Neural Network (CeNN) residual can help in favorable regimes but does not consistently beat strong model-based baselines, and that the original high-order control-barrier-function assurance model fails to transfer to more source-faithful Dryden-wind and actuator dynamics. Three coordinated but separate experiments address the remaining cross-layer gaps. The first models actuator realization explicitly and improves severe stuck-proposal containment while remaining transparent in healthy cases. The second evaluates risk-bounded energy admission on 48,000 untouched missions, reducing admitted-mission reserve violations from 2.11% to 0.112%; online adaptation removes the remaining violations in the tested set, although headwind and compound regimes expose conditional-calibration and conservatism limits. The third performs equal-budget fleet optimization and finds no advantage for the tested Simulated-Bifurcation quantum-inspired backend, run on a conventional processor, over strong classical methods. The contribution is therefore an evidence-governed authority architecture in which component authority is strengthened, bounded, reformulated, or removed according to controlled evidence.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15824v1' target='_blank'>Scheduling long-haul battery-electric trucks: conditions for efficient operation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Steffen J. S. Bakker, Mostafa Mohammadi, Magnus Stålhane, Johan Stafseng, Odd André Hjelkrem</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 21:48:01</h6>
+<p class='card-text'>Charging requirements can extend route durations and affect the operational viability of battery-electric trucks in long-haul freight transport. This paper investigates the conditions under which battery-electric trucks can complete multi-day long-distance routes with durations close to those of diesel trucks. We jointly optimize charging, mandatory breaks, and daily rests along prescribed routes. The problem is formulated as a resource-constrained shortest path problem and solved using an exact labeling algorithm that jointly models battery dynamics and driver regulations. We develop a set of benchmark instances representing different route structures, informed by interviews with freight operators. We evaluate our approach on these instances under scenarios with different vehicle characteristics and charging conditions. At the base settings, representing current vehicle technology and planned charging infrastructure, the mean increase in route duration relative to diesel is 1.46%. When charging during daily rests is not possible, this penalty increases to 5.56%. Partial charging provides modest but consistent time savings over full charging. A driver-inspired heuristic produces feasible schedules for all instances, but route durations are on average 4.66% longer than those computed by the labeling algorithm. Sensitivity analyses show that higher energy consumption, lower charging power, and wider station spacing can substantially increase time penalties. The results demonstrate that long-distance electric trucking can approach diesel route durations, but maintaining this performance requires careful planning and alignment between vehicle capabilities, charging opportunities, and driver schedules.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15820v1' target='_blank'>AI Goes Mainstream: The Scaling Era and the Rise of Generative AI</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Michael Wooldridge, Peter Asaro, Lucie Flek, Iryna Gurevych, Sara Hooker, Gina Neff, Peter Norvig, Raymond Perrault, Iyad Rahwan, Samantha Shorey, Toby Walsh, Luke Zettlemoyer</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 21:41:20</h6>
+<p class='card-text'>In November 2026, the "One Hundred Year Study on Artificial Intelligence" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplinary panel of 12 study authors, chaired by Michael Wooldridge of the University of Oxford. The report, entitled "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI," answers 12 standing questions on AI's advances, grand challenges, dangers, governance, public perception and socioeconomic effects, and adds two deep dives on the emerging geopolitics of AI and on the scaling paradigm. The report concludes that the past five years have been a watershed for AI: scaling compute and data has driven the rise of generative AI, which is now transforming science, mathematics, software development and the creative industries. At the same time, the report finds unprecedented infrastructure investment, frontier development concentrated among a few U.S. and Chinese actors, new risks in cybersecurity, military use and synthetic media, and fragmented governance. The report was commissioned by the AI100 Standing Committee, chaired by Sheila McIlraith of the University of Toronto, consisting of a group of AI leaders with expertise in computer science, economics, law, ethics, information science, and other disciplines.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15795v1' target='_blank'>Integrated EV Charging Infrastructure Planning and Scheduling via Priority-Based Control and Improved Column Generation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yifu Ding, Xinling Li, Thomas Magnanti</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 21:13:59</h6>
+<p class='card-text'>We study an integrated charging infrastructure planning and scheduling problem for battery electric vehicle (BEV) fleets across multiple charging zones. To model fleet charging operations, we construct a time-expanded network for each vehicle, where feasible paths represent charging schedules that capture driving activities, charging decisions, state-of-charge (SoC) dynamics, and an SoC-based priority rule for allocating shared charging resources among competing vehicles. We develop a column generation (CG) framework that jointly optimizes charging infrastructure deployment and vehicle scheduling. We formulate the CG pricing problem as a resource-constrained shortest-path problem and solve it using dynamic programming (DP) with dominance pruning. To efficiently recover integer solutions, we propose a windowed integer recovery approach with SoC guarantees that iteratively re-optimizes vehicle charging schedules over windowed columns to construct high-quality feasible schedules. We evaluate the proposed framework using GPS data from 189 light-duty trucks across eight charging zones at an industrial site. Numerical results show that stricter individual and fleet-level waiting-time constraints significantly increase charging counts, whereas the proposed SoC-based priority rule reduces high-SoC charging events by approximately 50%. Moreover, the proposed windowed integer recovery approach reduces the LP optimality gap by up to 10% compared to whole-horizon integer recovery for 39-day planning instances, equivalent to a 5-54 charger-count reduction.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15769v1' target='_blank'>Portable Units of Knowledge for Framework-Free Scientific Agent Systems</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Shray Mathur, Esther H. R. Tsai, Kevin G. Yager</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 20:43:40</h6>
+<p class='card-text'>Building scientific multi-agent systems has traditionally required two kinds of effort: developing the underlying scientific and technical capabilities (tools, workflow knowledge, procedures) and hand-engineering the orchestration logic to coordinate agents around them. We argue the second is no longer necessary. Modern coding agents remove the need for a hand-built, domain-specific orchestration layer by providing planning, tool selection, error recovery, and session management natively. However, they do not supply the domain-specific knowledge, both the scientific context and the task-specific capabilities a problem requires. We present Portable Units of Knowledge (PUKs) to bridge this gap: a framework-agnostic, directly invocable packaging of the knowledge an agent needs to carry out a scientific task. We argue that building PUKs, rather than the orchestration around them, is where development effort should now be focused and demonstrate this in two parts. First, we extract PUKs from four existing multi-agent scientific systems (three in atomistic simulation, one in autonomous synchrotron-beamline operation) and expose them directly to a single coding agent; without the original orchestration, reproduced experiments match the originals. Second, we investigate how much human supervision is needed to construct PUKs from scratch. Using a molecular-dynamics study as a test case, we have a coding agent build PUKs under progressively less supervision and use them to reproduce a target simulation. We report the tradeoffs between human effort, fidelity of constructed PUKs to the reference procedure, and quality of the reproduced results. More broadly, our results suggest that coding agents can help capture scientific knowledge from existing research materials with limited human supervision, and that packaging this knowledge as PUKs enables its reuse across different agent systems.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15768v1' target='_blank'>MatQuant: A Benchmark and Coding Harness for Quantitative Figure Reading in Materials Science</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zhengding Hu, Chenyi Wang, Laisi Chen, Jinyu Liu, Kuntal Talit, Samah Mustafa Alawfi, Haseeb Ahmad, Tharushi N K E Ekanayake Mudiyanselage, Zhengyi Bian, Aaditya Jagtap, Kian Parikh, Zhen Wang, Elizabeth A. Nowadnick, Luis A Jauregui, Archana Raja, Yufei Ding</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 20:42:49</h6>
+<p class='card-text'>Vision-language models (VLMs) have demonstrated strong semantic understanding of scientific figures, but still struggle with precise numerical measurements. We present MatQuant, a benchmark and coding harness for quantitative figure reading in materials science. The benchmark contains 800 figure-question pairs from 383 published papers, covering diverse figure structures and measurement tasks. We construct the benchmark by matching scientific figures with author-reported quantitative conclusions, providing source-grounded answers and question-specific precision requirements. To improve measurement reliability, we further introduce a coding harness with Plan-Measure-Verify stages. The harness identifies visual elements, generates Python code for numerical measurements with self-checking, and independently verifies results using diagnostic images. Experiments across multiple models show clear improvements in numerical accuracy.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15706v1' target='_blank'>Information Matching For Optimal Experiment Design of Pre-Therapeutic Scans</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jackson Pond, Christian N. K. Anderson, Tahir Yusufaly, Mark K. Transtrum</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 19:21:04</h6>
+<p class='card-text'>Patient-specific dosimetry for radiopharmaceutical therapy fits a model to burdensome pre-therapeutic scans and serum draws, but whether those data constrain the predicted doses is rarely checked. Standard optimal experiment design minimizes parameter uncertainty, yet in sloppy biological models most parameter directions barely affect clinical predictions. Information matching instead selects measurements, and their required precisions, whose Fisher information just meets what a target prediction precision demands. Using a re-implementation of Kletting et al.'s 111In/90Y-DOTATATE model and eleven published datasets from eight patients, we design for a nominal 10% uncertainty in kidney, red marrow, and tumor time-integrated activities. Even with every measurement at its best realistic precision, the published clinical protocol cannot reach this target, although it fits every patient's data well; information matching traces the gap to tumor perfusion and, with metastases, to metastatic volume. Near-continuous sampling closes the gap for patients without metastases, but no schedule we tested constrains dose to unimaged metastases. Budget-matched A- and E-optimal designs, by contrast, leave dose uncertainties 7-9 times the target. At each patient's fitted parameters, information-matching designs exceeded the target or slipped modestly to 12-13%, so designing for about 8% would have sufficed. One patient shows what genuine failure looks like: with almost no information about unimaged metastases, the fit drifted to zero metastatic volume, where metastatic dose became practically unidentifiable. Information matching thus supports a practical cycle of design, measurement, fitting, and uncertainty propagation, and shows before scanning whether a protocol can support treatment planning.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15695v1' target='_blank'>Automated Static Angle Modulated Port Configuration for RapidArc Dynamic Planning in Lung Radiotherapy</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Dongrong Yang, Weikang Ai, Yibo Xie, Trey Mullikin, Taoran Li, Qiuwen Wu, Q. Jackie Wu, Yang Sheng</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 19:14:13</h6>
+<p class='card-text'>Objective: RapidArc Dynamic (RAD) combines rotational delivery with static angle-modulated ports (STAMPs). A major challenge in clinical implementation is determining the optimal configuration of STAMPs. This study aims to develop an automated framework for optimal STAMP selection for lung radiation therapy. Approach: A STAMP dose factor (SDF) was defined for each candidate port direction. The SDF was computed by integrating dose contributions to the target volume, organs at risk (OARs), and surrounding normal tissues along the beam path. For each multi-STAMP configuration, the multi-port loss (MPL) was the sum of the SDF and a repulsive angular regularization term that quantified STAMP angular dispersion. A greedy algorithm was used to minimize the MPL and select the optimal STAMP angle set. Twenty-one lung cancer patients treated with volumetric modulated arc therapy (VMAT, 15-case) or intensity modulated radiation therapy (IMRT, 6-case) were included under IRB approval. RAD plans were generated using a single full arc integrated with seven STAMPs corresponding to the optimized configurations for 2Gy/30Fx, together with equal spaced STAMP and manually selected STAMP plans as comparison. Plan quality was evaluated against clinically approved plans at key dosimetric endpoints. Main results: Compared with clinical plans, balanced RAD plans with optimized STAMPs had a mean conformity index of 1.03 versus 1.06 and significantly lower lung V20 Gy (21.31% vs. 22.41%) and heart V5 Gy (25.72% vs. 28.60%). Balanced RAD plans also used fewer monitor units (687.52 vs. 761.03 MU) and had significantly shorter estimated delivery times (p < 0.05). Significance: An automated STAMP configuration framework for RAD lung planning is proposed. This approach streamlines the RAD planning workflow and demonstrates dosimetric improvement compared with conventional IMRT/VMAT plans.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15665v1' target='_blank'>Lensing Anomalies from Wave Dark Matter in Galaxy Clusters</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Rommulus Francis Lewis, Amruth Alfred, Jeremy Lim</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 19:00:06</h6>
+<p class='card-text'>Gravitational lensing has emerged as the cleanest tool to test the various particle candidates for Dark Matter. Among these candidates, ultra-light particles uniquely predict widespread density fluctuations throughout DM halos as a result of wave interference between the particles. Here we explore, for the first time, the lensing effects of these fluctuations in galaxy clusters for a wide range of particle masses. Our results showcase numerous individual islands of high lensing magnification that form far away from the typical high magnification region in smooth lenses, and so having the power to produce unexpected lensing phenomena in regions previously thought to be void of activity. We specifically explore the perturbations to the brightnesses and positions of compact lensed images, as well as changes to extended lensed images i.e. lensed arcs. We find that the pervasive density fluctuations imprint significant fluctuations to all lensing observables, with a strong dependence on the mass of the DM particles. These fluctuations should be detectable in existing, ongoing and planned large-scale deep surveys with space telescopes like the Hubble, James Webb, Roman, and CSST. Our results indicate that, with the immense influx of observations, the coming decade will provide entirely novel insights into the nature of Dark Matter</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15637v1' target='_blank'>Bridging Imaging and Spectroscopy: A Probabilistic Multi-Modal Framework for Galaxy Property Inference</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Kirill A. Grishin, Cecile Roucelle, Eric Aubourg, Alexandre Boucaud, Cyrille Rosset, Michel Aguena, Biswajit Biswas, the LSST Dark Energy Science Collaboration</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 19:00:01</h6>
+<p class='card-text'>Recent advances in wide-area astronomical imaging surveys, such as DES, HSC-SSP, KiDS, and the current LSST, have enabled systematic cosmological studies based on large samples of galaxies and their observed properties. At the same time, ongoing and planned spectroscopic surveys, including DESI, 4MOST, and MOONS, are providing extensive redshift measurements. These datasets, when used alone, already allow detailed studies of the large-scale matter distribution in the Universe and improve constraints on cosmological parameters. Combining photometric and spectroscopic information has the potential to significantly strengthen cosmological analyses, but remains methodologically challenging due to the heterogeneous nature and differing statistical properties of the data. In this work, we present a multi-modal framework for the joint analysis of spectroscopic and photometric datasets. Our approach maps both data types into a shared latent space that can be used to infer galaxy properties. Specifically, we use variational autoencoders to construct a latent space based on spectral templates corresponding to different star-formation histories, and design encoders and decoders to transform photometric observations into this space and extract constraints on stellar population parameters. After the training on mock data only, we validated our method using photometric data from the HSC-SSP survey combined with spectroscopic redshift measurements from the DESI survey. Our results demonstrate that a latent space informed by spectroscopy enables precise analysis of photometric data, even with smaller neural networks, highlighting the crucial role of the spectroscopic modality in the construction of the latent space.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15434v1' target='_blank'>Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Max Reischl, Alexander Feurer</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 18:33:26</h6>
+<p class='card-text'>Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six models from five providers, plus four other open-source harnesses, on two task suites (8,520 planned cells), under a pre-registered protocol. Every request was metered at a gateway that records each provider's usage and cache accounting. On the second suite, code mode was cheaper per task for DeepSeek (-21.8%) and gpt-6-luna (-16.6%); both intervals exclude zero, both survive Holm correction, and a counterbalanced re-run reproduced them. Neither saving appears on batch 1. We use the study to quantify six pitfalls. (1) Token volume is not cost: pricing tokens without cache accounting reverses the sign of the code-mode effect for three of six models. (2) Cache configuration is part of the treatment: moving the cache breakpoint made the same matrix 3.4 times cheaper. (3) Accounting can be missing: on one compatibility endpoint 128.1M input tokens arrived without a cache split, and our own cost tool over-reported spend. (4) Execution order carries cost: one configuration's cost varied 1.75 to 3.82-fold with its slot. (5) Cost without quality misleads: on one model code mode looked 54% dearer per task but was 101% dearer per solved task, because it solved fewer tasks (46 vs 60 of 62). (6) One suite is not enough: two interleaved collections of identical requests differed by 5.3%, and our pre-registered replication on a second suite failed for all four providers. We give a checklist for cost measurement and release the gateway, logs and analysis code.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15431v1' target='_blank'>Immersa.jl: an auto-differentiable 2D/3D fluid-structure interaction solver</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Nick O'Brien, Arturo Machado Burgos, Azzurra Meo, Andres Goza</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 18:31:19</h6>
+<p class='card-text'>Immersa.jl is a Julia simulation package for problems where a moving or deforming body interacts with a surrounding fluid. Examples include flexible wings, vibrating structures, and engineered materials whose motion changes the surrounding flow. These problems are challenging because the fluid domain changes as the structure moves, and resolving this moving boundary can make conventional body-fitted mesh approaches expensive or difficult to automate. Immersa.jl addresses this challenge using immersed boundary (IB) methods. In these methods, the fluid is solved on a fixed Cartesian grid while the immersed structure is represented by a set of Lagrangian points. The fluid and structure exchange force and velocity, allowing the solver to handle moving boundaries without regenerating the fluid mesh. The package implements the Immersed Boundary Projection Method (IBPM), as introduced by Taira and Colonius (2007) and further developed by Colonius and Taira (2008), together with the strongly coupled fluid-structure interaction (FSI) approach described by Goza and Colonius (2017). The software is designed for research workflows involving, among other applications, fluid-metamaterial interaction (FMI), fundamental aerodynamic problems, and the development and assessment of novel IB methodologies, providing support for prescribed structural motion in both two and three dimensions, as well as strongly coupled FSI in two dimensions. The framework enables execution on both CPUs and GPUs through backend-agnostic kernels and incorporates forward-mode automatic differentiation to facilitate sensitivity analysis and gradient-based workflows. Support for expanded automatic differentiation capabilities, such as reverse-mode differentiation, and extended GPU functionality, is planned for future releases.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15629v1' target='_blank'>OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yiran Zhang, Hui Shi, Shanhe Lou, Chen Lv</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 18:02:17</h6>
+<p class='card-text'>Data-driven approaches demonstrate significant potential in comprehending complex traffic scenarios and endowing driving with advanced intelligence. However, deploying agents trained exclusively on clean datasets, without sufficient exposure to critical or hazardous situations, poses significant safety risks. Collecting balanced, diverse, and safety-critical data remains prohibitively expensive in practice. Furthermore, learning-based models often struggle with out-of-distribution scenarios, leading to overconfident and unreliable predictions despite extensive training. To address these challenges, we propose a prediction and planning framework that uses Stackelberg-inspired sequential optimization and diffusion models to generate counterfactual samples. The encoder is trained on both positive and generated counterfactual samples, while the decoder is trained to reconstruct the anchors from the real dataset. During inference, joint prediction-and-planning candidates are filtered using their contrastive similarity scores and reconstruction errors, and a contingency plan is used when no candidate satisfies the filtering criteria. We trained our agent using the Argoverse 2 dataset and evaluated its performance across diverse datasets, including the Argoverse 2 test set, HighD, RounD, NGSIM, and NuScenes, under log replay, cooperative, hybrid cooperative, and adversarial environments in a closed-loop fashion. The best-performing variant achieves an overall successful-accomplishment rate of 85.3% in the aggregated evaluation results. A limitation of the current contingency mechanism is that it may respond conservatively to OOD cases and cause unnecessary stops.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15373v1' target='_blank'>A strong lower bound for the topological complexity of lens spaces</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuki Minowa</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 17:47:49</h6>
+<p class='card-text'>Topological complexity is a numerical homotopy invariant that measures the instability of motion planning in a space. We obtain a strong lower bound for the topological complexity of lens spaces using Brown-Peterson cohomology. As an application, for a finite group we determine the asymptotic behavior of a sequence of topological complexities of its Milnor constructions.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15343v1' target='_blank'>The impact of technology nonlinearities on capacity expansion models and a tractable linear formulation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Federica Iannucci, Ruaridh Macdonald</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 17:28:34</h6>
+<p class='card-text'>Capacity expansion models (CEMs) typically use linear technology representations to remain computationally tractable, neglecting nonlinear operating characteristics. We quantify how this simplification affects planning and dispatch decisions, examine interactions between technology representations, and present methods for including nonlinear detail while keeping the model a linear program. Our findings inform when and how to include nonlinear detail. In a greenfield ERCOT case study using MacroEnergy.jl, we represent part-load heat rates for natural gas generators with and without carbon capture, load-dependent electrolyzer efficiency, state-of-charge-dependent power of thermal energy storage, degradation and charge stress of lithium-ion batteries, and head-dependent hydropower. We introduce these nonlinearities individually and in combination across emissions caps, using binary-free linear inequalities for certain relationships. Nonlinear details change how the system provides flexible supply. Natural gas assets vary their output less and prefer shutdowns over operating at partial load, so storage provides more flexibility. Batteries are better suited to this role than thermal storage due to state-of-charge power limits. These changes increase total system cost by at most 2.9% but they change investments substantially: battery capacity increases by up to 279% and thermal storage capacity decreases by up to 63%. The effect of a nonlinear detail depends on how other technologies are represented: battery energy capacity decreases by 21% with the lithium-ion nonlinearity alone, increases by 37% with the thermal storage nonlinearity alone, and increases by 28% with both. Linear models may also overstate grid adequacy. Re-dispatching the linear model capacity mix under nonlinear constraints increased costs by 27.5%.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15334v1' target='_blank'>Level-Dependent Disappointment Preferences</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Kemal Ozbek</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 17:20:24</h6>
+<p class='card-text'>We axiomatize preferences over monetary lotteries in which the relative weight on utility shortfalls can vary with the certainty equivalent. A substitution axiom aligns the local indices supplied by betweenness on a common Bernoulli scale. Binary choices identify the unique normalized Bernoulli index and the best-prize probability in the best-worst lottery that matches each sure payoff. We characterize increasing and decreasing disappointment sensitivity and show that Gul's Weak Independence holds exactly when sensitivity is constant. A bonus-plan example shows how raising a common payout can reverse the ranking at a fixed probability of disappointment, with the same branches classified as shortfalls.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15300v1' target='_blank'>Predictive Initialization of Finite-State Controllers for POMDPs</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Oliver Baumgartner, Niklas Schmid, Liam Cregg, Kevin Wallington, John Lygeros</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 16:58:38</h6>
+<p class='card-text'>In partially observable Markov decision processes (POMDPs), optimal planning requires information from past observations and actions. To avoid the prohibitive cost of planning over all possible histories, finite-state controllers compress the history into a small number of memory states, with the memory-update and action policies optimized jointly. However, optimizing these policies through policy iteration can converge to poor local optima, making performance sensitive to initialization. We address this problem through predictive initialization: we train a small memory that, together with the current observation and action, predicts the next observation and reward. The learned memory provides a compact history representation to initialize the controller before optimizing it for return. We fit the memory to simulated trajectories and refine the resulting controller through policy iteration on the known POMDP, repeating the procedure with data from improved controllers. In long-horizon robot navigation, our method achieves higher returns than the belief-based solver FiVI with over 10x lower planning cost and a stored policy about 5,000x smaller. Out of 22 standard POMDP problems, it matches or exceeds FiVI on 17, improving returns by up to 21%, while losing at most 6.3% on the remaining five.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15275v1' target='_blank'>Exploiting partial separability for scalable multivariate optimization of proton therapy plans</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Maximilian J. Hofer, Antony J. Lomax, Ye Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 16:40:10</h6>
+<p class='card-text'>Automatic differentiation enables gradient-based optimization in numerous disciplines. However, due to unfavourable memory scaling of reverse-mode differentiation, high-dimensional problems involving physical simulations remain challenging. A pertinent example is treatment planning for proton radiotherapy via pencil-beam scanning, where standard practice is limited to the linear subproblem of beam-intensity modulation. Here we present a systematic approach to multivariate optimization that also incorporates pencil-beam positions, energies, and beam angles. Leveraging the partially separable structure arising from the additivity of pencil-beam doses, we compute gradients in parallel using dual numbers and accumulate them directly, without storing a large Jacobian. Memory usage is therefore effectively independent of the number of pencil beams and uncertainty scenarios. Furthermore, we use dual numbers to construct gradient-enhanced polynomial chaos expansions aimed at more sample-efficient robust optimization. Applied to eight brain-tumour cases, multivariate optimization consistently achieves less overdosing and better robustness for plans with few pencil beams than intensity-only optimization.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15255v1' target='_blank'>Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Aabhash Bhandari, Jason Wakim Richards, Miguel Fernandez-Cortizas, Holger Voos</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 16:31:34</h6>
+<p class='card-text'>Soft continuum arms offer inherent compliance, making them well suited for manipulation tasks where tolerance to positioning errors is essential. However, their integration with aerial platforms introduces significant control and planning challenges due to collision constraints, coupled UAV-arm motion, and inaccuracies in modelling soft arm deformations. This paper presents a hierarchical planning and control framework for a whole-body system comprising a soft continuum arm mounted on a fully actuated UAV, designed for grasping tasks. The proposed method combines constrained Inverse Kinematics (IK) for terminal configuration selection, RRT* for global collision-free path planning, and Nonlinear Model Predictive Control (NMPC) for real-time trajectory generation, complemented by a Gaussian Process (GP)-based correction to improve end-effector prediction accuracy. Extensive software-in-the-loop (SITL) experiments across two scenarios demonstrate the framework's ability to plan and execute grasping missions while satisfying system's physical and collision constraints. The GP correction reduced arm-model error by 60% on a bench and approximately one-third during flight, improving the grasp success from 20% to 80% in the cluttered obstacle scenario.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15247v1' target='_blank'>LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Fan Yang, David Hoeller, Mitja Alge, Dylan Vogel, Julian Nubert, Nikita Rudin, Cesar Cadena, Marco Hutter</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 16:25:49</h6>
+<p class='card-text'>Humanoid navigation on rough terrain often uses perception, planning, and locomotion modules with fixed interfaces, or multi-stage teacher-student training. We present LoNG, which learns locomotion, navigation, and gaze in one policy and one training stage, without human motion references, a teacher policy, or pretrained modules. Learning them at once is hard: decisions range from subsecond balance corrections to route choices rewarded seconds later, and no label says where to look. LoNG separates these time scales in the objective: a dense stability channel and a sparse navigation channel each have their own critic and horizon. Navigation is learned from a goal reward that prescribes no path. Gaze is part of the action, guided by a self-supervised hindsight prior that rewards the head for having looked where the robot walked next. Each depth frame is reprojected into a robot-centric height grid that stays aligned as the head moves. In simulation, LoNG reaches 80.9% of goals on terrain with obstacles and mazes, against at most 20.2% with the same reward at a shared horizon. On the robot, one policy walks over stairs, detours around obstacles, and reaches goals beyond 20 m.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15230v1' target='_blank'>Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Xikai Liu, Chunyang Li, Yingxin Li, Kaiyu Jiang, Bin Wen, Tingting Gao</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 16:17:22</h6>
+<p class='card-text'>A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on ResearchRubrics and 88.3% accuracy on the full BrowseComp benchmark. These gains also generalize to unseen tasks. Harnesses evolved solely on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot gains of up to 15.9 points.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15228v1' target='_blank'>RoboExam: A Shared-Task Benchmark for Robotic Components and Systems</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Weimin Ouyang, Jixian Wu, Ziyi Wang, Yi Zhang, Xiaobao Wei, Hao Jiang, Bohua Zhang, Yichen Guo, Sixiang Chen, Zhimo Song, Shilong Zou, Haoran Li, Yang Ding, Meihao Fan, Tinghao Wang, Zhiyuan Qin, Xiaozhu Ju, Jian Tang, Shanghang Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 16:17:02</h6>
+<p class='card-text'>Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive control loops. However, vision-language models (VLMs), action-conditioned world models (ACWMs), and robot policies are typically evaluated on separate benchmarks with different tasks and conditions. This makes it difficult to compare their task-specific strengths and trace how component outputs inform execution. We therefore introduce RoboExam, a benchmark and evaluation toolkit with three simulation tracks for VLM agents, ACWMs, and robot policies. The tracks share manipulation tasks and evaluation conditions while retaining track-specific inputs and metrics. RoboExam comprises 24 manipulation tasks on a dual-arm platform, 2,400 training demonstrations, and 600 shared simulation evaluation cases under five conditions: in-distribution, visual, semantic, and behavioral variation, and failure recovery. A fourth track evaluates real-robot deployment. To study how forecasts are used within a system, we build a hybrid agent combining VLM reasoning, robotic skill execution, and an optional ACWM forecasting tool. Across tracks, VLM agents and robot policies excel on different tasks, and visual variation is the condition that most affects policies, ACWMs, and the hybrid agent. Decision replay shows that even with ground-truth futures, the agent rarely attains the local goal after a failed plan, even at states where an executable repair is known to exist.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15210v1' target='_blank'>GeoAuto: Output-Level Geometry Supervision for Driving VLAs</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Feng Qiao, Wei Liu, Mingdian Liu, Chongruo Wu, Chenxi Lin, Qirui Wu, Jinyun Zhou, Yikai Wang, Yifeng Xiong, Nathan Jacobs, Jian Huang, Xianming Liu, Hang Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 16:01:04</h6>
+<p class='card-text'>Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature level, as the features of a frozen 3D foundation model. However, they share two drawbacks: the VLM receives geometry instead of learning it, and the external geometry source remains in the inference loop. GeoAuto instead supervises geometry at the output level: the VLM predicts a metric point map from its own visual tokens, and an occupancy expert predicts class-agnostic occupancy and its scene flow. The targets are built offline from LiDAR and 3D boxes, and all geometry heads are removed after training, so GeoAuto remains a camera-only VLA with the inputs and latency of its base model. In our ablation studies, output-level supervision improves planning at no inference cost, whereas input- and feature-level injection fail to improve planning despite adding 37-62% latency and nearly doubling memory usage. Moreover, output-level supervision is effective only when the target is class-agnostic and its gradients reach a fully trained vision encoder. GeoAuto achieves the best planning results among compared methods on nuScenes without ego status, the highest driving score on Bench2Drive, and the highest PDMS on NAVSIM.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15093v1' target='_blank'>RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Bingxuan Li, Yizhuo Wu, Siqi Song, Rui Yang, Tong Zhang, Huan Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 14:50:48</h6>
+<p class='card-text'>General-purpose vision-language models (VLMs) enable robots to follow novel instructions without task-specific policy training, yet existing VLM-based agentic robots frameworks or robot use agents are too slow for dynamic environments, because they pause to generate code or invoke tools. Motivated by the hypothesis that the frozen VLM's internal attention already encodes rich spatial and action information, we present Latent2Target, a control interface that reads continuous action targets directly from VLM latents. The lightweight probe extracts these targets from attention maps after the prefill, requiring neither token decoding nor external perception models. The trained probe with Latent2Target localizes targets more accurately than decoded bounding boxes, decoded points, and VLM-assisted SAM~3, while running 17 times faster than decoded boxes. Built around Latent2Target, we develop RoboLive to leverage the VLM to compose compact motion blocks into task-specific plans, executed by a multi-rate harness that decouples event-driven composition, continuous latent grounding, and 20\,Hz control. On LIBERO-PRO evaluated without pausing the simulator, \SystemName{} succeeds 6 times faster than the strongest robot use agent baseline, and achieves the highest success rate at every time budget. On a real-time benchmark for grasping moving objects, RoboLive succeeds where all baselines fail, and it transfers zero-shot to a real robot without retraining.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15046v1' target='_blank'>Activity-Associated Appliance-Load Profiles of European Households from Time-Use Surveys: Multi-Level Clustering, Drivers and Robustness</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Samuele Lo Piano</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 14:19:03</h6>
+<p class='card-text'>Knowing when households use electricity, and which everyday activities set that timing, matters for grid planning and demand-side management (DSM). This study reconstructs 191,740 household-day profiles of the activity-associated appliance load at 10-minute resolution from the at-home activities of all diarists in the Harmonised European Time-Use Survey (HETUS) for 15 countries. A global uncertainty and sensitivity analysis propagates 21 modelling choices through 4,096 runs of the pipeline, which decide which results hold. Clustered on power alone, the profiles differ above all in when demand peaks. A flat, low-demand archetype holds a third to three quarters of household-days, and peak times spread widely within every archetype in every run. Estonia, the Netherlands, Norway and the United Kingdom peak later than the other countries. On non-working days the sample-coincident peak, the maximum of the mean profile, rises in most countries, by an amount set mainly by lighting, which lies outside the activity-associated load. Sociodemographic characteristics are weak to moderate proxies for the profiles. The number of adults is their strongest correlate where several members kept a diary and negligible where only one did, an effect of adding up the diarists' activities, and single-diarist profiles hold half to three quarters of the energy of the others, a design effect that HETUS-based models must correct for. With lighting and a base load added, the reconstructed hourly shapes of Belgium and France correlate at about 0.9 with their standard load profiles and place the evening peak within two hours in every run.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js'></script>
+</body>
+</html>
