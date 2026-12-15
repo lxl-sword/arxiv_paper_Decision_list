@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>planning - 2026-12-15</title>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css' rel='stylesheet'>
+<link href='https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap' rel='stylesheet'>
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'>
+<style>
+body {
+font-family: 'Roboto', sans-serif;
+background-color: #f5f7fa;
+padding: 20px;
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.card-title {
+    font-weight: 700;
+}
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease-in-out;
+}
+</style>
+</head>
+<body>
+<div class='container'>
+<h1 class='text-center my-4'><i class='fas fa-book'></i>planning - 2026-12-15</h1>
+<div class='row'>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.22140v1' target='_blank'>GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Guodan Dong, Jianhua Qin, Chang Xu, Wenzhong Shen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 12:38:21</h6>
+<p class='card-text'>Planning floating offshore wind farms requires jointly optimizing annual energy production, balance of system (BoS) cost, and damage equivalent load (DEL) under mooring and site constraints. However, existing wake solvers are CPU-bound without differentiable floating coupling, discrete cable routing blocks gradients, and evolutionary algorithms converge slowly in high dimensions. This study develops a GPU-accelerated differentiable floating wake library (\texttt{WakeX}) and a reinforcement learning-guided hybrid multi-objective optimizer (RL-WakeX). \texttt{WakeX} unifies steady analytical and dynamic wake models with quasi-static surge, sway, and pitch equilibrium across 5, 15, and 22~MW turbines. RL-WakeX adaptively coordinates evolutionary search, clearance repair, and projected Adam refinement using exact GPU minimum spanning tree routing, a smooth cable model, and a monotonic Palmgren--Miner DEL model. \texttt{WakeX} matches FLORIS and PyWake at a $95.7\times$ CPU speedup over FLORIS, delivers $35.1\times$ forward and $33.9\times$ gradient GPU speedup at 100 turbines (RTX~5090D), and outperforms IEA Wind Task~37 baselines. Across 16 to 100 IEA~15~MW turbines (0.24 to 1.5~GW) and a nonconvex 36-direction site, RL-WakeX raises 3D hypervolume by $23.4\%$ to $40.9\%$ over NSGA-II (100 turbines in $67.8~\mathrm{s}$) and yields $2.5\times$ to $5.4\times$ denser, $50\%$ to $74\%$ more uniform fronts than Multi-Start Adam. Upscaling from 15 to 22~MW cuts BoS cost by $28.5\%$ and DEL by $4.0\%$ at comparable levelized cost of energy. This framework enables minute-scale deep-water siting, wake-model uncertainty screening, and future layout and control co-design.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.22137v1' target='_blank'>GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Sibing Yang, Haoang Lu, Zhenye Wang, Junnan Qi, Jianbo Zhao, Jie Cheng</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 12:36:27</h6>
+<p class='card-text'>World-action models (WAMs) support predictive planning for autonomous driving by jointly learning future world states and driving actions. Most existing WAMs build on video generation models, which must capture both scene dynamics and visual appearance. These methods typically rely on large pretrained video generation models, resulting in high parameter counts and inference costs. We therefore ask whether a compact 3D semantic scene representation can provide more direct information about world dynamics for planning, without making visual appearance the prediction target. We propose GaLaDrive, an efficient WAM that models world dynamics in semantic Gaussian latent space. GaLaDrive first fuses multi-view camera observations into a unified 3D semantic Gaussian scene. An autoencoder then compresses this scene into a compact latent representation. A Mixture-of-Transformers architecture connects world and action experts through world-to-action attention. With 421M online parameters, GaLaDrive achieves 90.0 and 36.7 EPDMS on NAVSIM v2 Navtest and Navhard, respectively. These results show that compact semantic Gaussian latents can provide useful predictive information for driving, offering a lightweight and efficient alternative to video-based world-action modeling.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.22048v1' target='_blank'>SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Aysu Aylin Kaplan, Özgür Erkent</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 11:47:21</h6>
+<p class='card-text'>Generating collision-free motions for robotic manipulators in cluttered workspaces remains challenging, especially when the arrangement of obstacles differs from the problems seen during training. Diffusion models address this challenge by learning a general prior over robot trajectories, but this prior does not account for the obstacles of a new scene, so the generated trajectories may still contain collisions. In this study, we propose a diffusion-based motion planning framework in which every trajectory is guided by the gradient of the sum of multiple collision costs. After the iterative guided denoising process, the trajectory with the lowest cost is selected among the generated candidates. This trajectory is then checked for collisions continuously along its whole length, and if collisions remain, only its colliding segments are replaced with paths planned by RRT-Connect, while the waypoints generated by the diffusion model are kept unchanged. We also analyze how the choice among joint configurations that reach the same goal pose affects planning success. Experiments on a largescale manipulation benchmark, in which none of the test environments, start configurations or goals are seen during training, show that the proposed method achieves the highest success rate among the compared classical, learning-based and diffusion-based methods on every test set. Code is available at: https://github.com/aysukaplan/SumDiff</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.22019v1' target='_blank'>Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Panagiotis Kontopoulos, Ilias Psychogios</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 11:25:43</h6>
+<p class='card-text'>Wildfire monitoring for public protection and disaster relief (PPDR) combines aerial sensing, wireless transport, artificial intelligence (AI), event geolocation, and operator interaction in a single operational workflow. Advances in unmanned aerial vehicles (UAVs), computer vision, and cellular communications have enabled wide-area services that complement fixed cameras and ground teams. This paper presents TwinLogic's operational, cloud-centric UAV wildfire-monitoring solution and its planned evolution toward distributed processing through AI-DroneFireSense (AI-DFS) in the 6G-PATH project. The current platform operates over commercial 4G/5G networks and integrates optical and thermal sensing, live video processing, smoke/fire recognition, temporal event confirmation, map-based geolocation, and human decision support. Independent engineering evaluations characterize multi-UAV communication, incident-critical stream prioritization, centralized application response, and the potential of local processing. These measurements are used to interpret the capabilities and limitations of the real-world cloud deployment rather than being presented as 6G-PATH results. Building on this baseline, AI-DFS prepares a common containerized workflow for controlled testing across cloud, edge, and far-edge/user-equipment resources. The paper therefore links an existing PPDR service, supporting engineering evidence, and a future KPI/KVI validation path while keeping established results separate from ongoing project work.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21955v1' target='_blank'>SemBrick: Brick-Level Semantic Grounding for Editable LEGO Assemblies</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Dengcheng Tang, Daqiang Guo</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 10:49:03</h6>
+<p class='card-text'>Editing a LEGO assembly by language requires identifying the individual bricks that realize the requested part. A plausible image region is insufficient: selecting an extra brick changes the object, while missing a target leaves an incomplete edit. We introduce SemBrick, a framework that grounds free-form part queries in the persistent brick identities of an existing assembly. Its central design is to expose exact assembly structure through a language-readable interface. Brick Text Encoding (BTE) describes brick geometry, contact and support relations, and structural candidates with executable selectors. A vision-language model chooses semantically relevant candidates; validation and graph execution resolve its plan into reproducible brick-ID sets. We evaluate on a fixed test split of Anchor GT containing 6,144 queries across 1,425 LDraw assemblies. SemBrick obtains 0.6552 Macro IoU and 0.4989 exact-match accuracy under the name-free, query-level protocol. Controlled comparisons support visual evidence and record organization, while the subsequent processing chain improves aggregate brick-level F1. The resulting groups support recoloring, removal, and relocation directly in the source assembly.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21930v1' target='_blank'>InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:InSpatio Team, Bo Xu, Buqing Nie, Chupeng Liu, Guofeng Zhang, Haomin Liu, Haoyang Li, Haoyu Ji, Heng Zhang, Jialin Liu, Miaoyue Wang, Nan Wang, Qianfan Shen, Shuang Chen, Weijian Xie, Yantong Hao, Yicheng Zhu, Yifu Wang, Yinchen Tian, Yuhang Chen, Zihao Yuan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 10:32:50</h6>
+<p class='card-text'>Simulation scales robot manipulation data with compute rather than human labor. Given a task scene and a privileged-state planning expert, demonstrations can be generated in parallel without per-trajectory teleoperation. We introduce InSpatio-R2S2R, an open-source real-to-sim-to-real system for developing manipulation policies in simulation and deploying them zero-shot on physical robots. The system automatically estimates arm base poses and camera extrinsics to build calibrated workcell twins, and converts real objects into physics-checked simulation assets from a few photos. It also offers a photo-based alternative for workcell reconstruction. Simulated demonstrations are used to train vision-language-action and world action models, while coding agents write and verify training-free control policies in simulation. We evaluate all three policy paradigms on a real dual-arm robot in tabletop pick-and-place tasks across a range of objects, placements, and lighting conditions. All three paradigms are deployed on the real robot without any real-world demonstrations and generalize to objects excluded from training, highlighting the potential of real-to-sim-to-real as a scalable path to robot manipulation. To support the embodied AI community, we release the system codebase, a simulation evaluation suite, and a library of over 1,000 simulation assets for supermarket products. We generated the entire library with Topos, our proprietary engine, and validated each asset for collision fidelity, drop stability, and grasp hold. A separate coding-agent pipeline enables users to create new assets from photographs. Together, these open tools and assets advance simulation as a scalable paradigm for training the next generation of embodied AI systems.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21852v1' target='_blank'>Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jiajun Pan, Qi Zhu, Xiaoling Gu, Jinpeng Chen, Haobo Wang, Binhui Yao, Huan Li</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 09:46:54</h6>
+<p class='card-text'>Multimodal Document Understanding (MDU) requires grounding answers in documents spanning hundreds of pages with dense text and complex layouts. Current approaches, ranging from one-shot retrieval to iterative RAG, struggle to navigate this massive information space, often falling into a Paradox of Path Length: extending cross-modal reasoning chains to bridge semantic gaps leads to information dispersion and the propagation of local retrieval failures. To address this, we propose ATOM, a training-free framework for inference-time trajectory planning that reformulates MDU as an action trajectory optimization problem. To tackle information dispersion, ATOM introduces three Memory-Centric Atomic Actions (Retrieve, Read, Reason) that crystallize scattered evidence into a persistent unified memory. To mitigate propagated misguidance, we design a Visual-Semantic Lookahead Planner (VSLP). By simulating future steps in a latent belief space, VSLP evaluates intermediate actions via a hybrid value function, allowing the agent to prioritize promising trajectories and reduce further investment in low-value continuations. Extensive experiments on four benchmarks show that ATOM attains the best average accuracy under both tested backbones. Notably, average gains across the tested backbones (+3.81% on GLM and +3.62% on Qwen) indicate broad effectiveness across these backbones. The code is available at https://github.com/SuDIS-ZJU/ATOM.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21848v1' target='_blank'>DiffHYPER: Differentiable Finite Element Framework for Region-Specific Multiaxial Hyperelastic Characterization of Human Brain Tissue</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Saikat Pal, Umesh Gautam, Vanshika Arora, Sanjeev Lalwani, Ashish Suri, Sitikantha Roy</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 09:43:10</h6>
+<p class='card-text'>The region-specific estimation of mechanical parameters describing the heterogeneity of the human brain is critical for building realistic digital twins to assist in neurosurgical planning. However, the mechanical properties of anatomically distinct regions of the human brain under realistic multiaxial loading conditions remain largely unexplored. Moreover, existing inverse pipelines for parameter estimation are computationally expensive due to their reliance on finite difference-based gradient approximations. In this study, we have performed multiaxial multimodal loading experiments on 23 anatomical regions of the human brain and introduced DiffHYPER, a GPU-accelerated, differentiable inverse finite element framework to estimate unified hyperelastic Ogden material model parameters. In this workflow, gradients are computed using automatic and implicit differentiation rather than finite differences. The results showed that gray matter was consistently stiffer than white matter across all lobes, with the occipital lobe showing a significantly greater gray-white matter stiffness difference. The statistical analysis showed cortical gray matter properties varied across lobes, whereas white matter properties were homogeneous. The results also indicated that the human brain is bilaterally symmetric in mechanical behavior. Our parameter sensitivity analysis further revealed a decoupled interpretation of constitutive response to such combined loading conditions. The resulting unified parameter sets will help to execute realistic computational heterogeneous human brain simulations, which will be well accustomed to combined loading modes.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21816v1' target='_blank'>Built for the Long Run: Sustained Mobile Manipulation under Incomplete Knowledge and Execution Uncertainty</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yizhi Zhou, Taimeng Fu, Charles Lambert, Shuvam Mukherjee, Steven Kan, Steven Flygare, Robert Ohgami, Jianfei Yang, Chen Wang, Guochun Liao</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 09:15:17</h6>
+<p class='card-text'>Long-horizon mobile manipulation requires coherent behavior across multi-step decisions, actions, outcomes, and environmental changes. As execution unfolds, the information supporting an action can become outdated, action outcomes can diverge from intent, and unrecognized errors can persist into later decisions. Existing embodied-agent systems have made substantial progress in planning, skill execution, and feedbackdriven replanning, yet a new decision can still be grounded in stale knowledge or an incorrect assumption about what prior execution actually achieved. Reliable long-horizon autonomy depends not only on choosing good actions, but on repeatedly re-establishing both the evidence for what to do next and the physical conditions from which to do it. We present RAI, an embodied-agent framework that maintains and actively expands persistent world knowledge while keeping physical execution observable and recoverable. When information is missing or outdated, the robot can acquire new evidence through exploration and perception; when execution deviates from intent, it can detect the deviation, intervene, and recover before deciding what to do next. Together, these mechanisms ground each subsequent action in current evidence and the physical state that actually resulted from prior execution. Experiments on physical and simulated mobile-manipulation tasks show that RAI can sustain execution across search, repeated delivery, and articulated household interaction, illustrating how persistent spatial knowledge, current physical grounding, and closed-loop execution can be integrated within a single long-horizon mobilemanipulation framework. Controlled studies further show that retaining updated spatial evidence improves revisiting relocated objects, while execution-time feedback improves recovery from object loss during transport.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21802v1' target='_blank'>Revise, Replan, Remember: An Agentic Harness for Self-Improving Long-Form Audiovisual Storytelling</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chen Zhao, Yahui Zhao, Hongyu Li, Qilong Huang, Daqin Chen, Zhuoliang Kang, Xiaoming Wei, Ying Tai</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 09:07:47</h6>
+<p class='card-text'>Long-form audiovisual storytelling requires generated shots to convey the actions and dialogue that later events depend on. When a shot omits such information, the agent must decide how to revise the current shot and whether to adapt the remaining story plan. We present \method, an agentic harness that coordinates these decisions through \emph{Revise, Replan, and Remember}. \revise uses audiovisual feedback to revise and regenerate the current shot within a bounded budget. \replan uses the selected audiovisual sequence and its feedback to update the remaining screenplay, shot sequence, timing, and assets while preserving committed shots and respecting the source story's causal structure and creative intent. A shared hierarchical critique interface separates observation of generated media from assessment against production requirements, combining visual evidence, speech verification, and audiovisual consistency checks. \remember records production context, feedback, interventions, and observed outcomes, and retrieves relevant records to guide later revision and replanning within the same story. Together, these operations enable self-improvement during production with fixed generation models. We evaluate \method on our newly constructed LAVStoryBench, demonstrating its effectiveness in improving narrative coherence, audiovisual consistency, and story fidelity in long-form audiovisual storytelling.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21798v1' target='_blank'>Spatial learning for visually impaired students based on rapid 3D reconstruction</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Shiqi Huang, Chenhe Fan, Zihan Wang, Bojian Li, Yachun Fan, Jianwei Guo</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 09:04:35</h6>
+<p class='card-text'>Pre-visit spatial learning helps visually impaired students understand unfamiliar educational environments and prepare for independent mobility. However, creating accessible learning materials requires substantial manual effort. We address the task of generating auditory spatial learning materials from a single monocular indoor video. We reconstruct navigable space, plan feasible routes, and generate auditory instructions describing movements, spatial relationships, and landmarks. We propose a framework that combines feed-forward 3D reconstruction, automatic route planning, generative panoramic rendering, and geometry-constrained instruction generation. The reconstructed scene provides traversable regions for A*-based route planning, while path smoothing and turn analysis determine key waypoints for RGB-D panoramic rendering. At these waypoints, Qwen3-VL extracts candidate environmental cues, which are incorporated into a geometry-derived action sequence through rule-based composition and consistency checks. This design separates geometric navigation constraints from semantic descriptions, ensuring that generated instructions remain aligned with the route. Experiments across three indoor environments and 600 routes demonstrate the feasibility of the workflow, with 88.33% of routes classified as fully correct and sufficiently supported under model-based verification. A preliminary study involving 12 blindfolded sighted adults suggests improvements in turn-order recall and perceived instruction memorability. These findings support the potential of video-based auditory materials for pre-visit spatial learning, although their effectiveness for visually impaired students requires further evaluation. The data used in this study are publicly available at https://github.com/shiqi1717123/video-to-spatial-learning.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21781v1' target='_blank'>Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zhongben Gong, Zicheng Huang, Kangwen Sun, Xiaoqun Wu, Mingyang Zhou, Hui Huang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 08:52:42</h6>
+<p class='card-text'>Robotic manipulation requires both flexible instruction understanding and precise geometric execution, from numerical placement constraints and object-attribute comparisons to ordered multi-step operations. Despite advances in vision-language-action (VLA) models, satisfying explicit metric and compositional constraints remains challenging. We introduce VGMP (Vision-Grounded Metric Primitives), a framework for closed-loop manipulation that reconstructs object-centric geometry from calibrated multi-view RGB-D observations using visual semantic priors and instance segmentation. Each primitive records object geometry, supporting visual evidence, and associations across observations. A language model uses this representation to plan actions, which VGMP checks against geometric constraints before execution. We introduce MetricComp-Bench, a six-family benchmark for manipulation under geometric and compositional distribution shifts. Across 218 simulated conditions, VGMP achieves 83.9% strict physical success, compared with 61.9% for the same language model planning from annotated images and 50.9% for the strongest of four fully fine-tuned $π_{0.5}$ baselines. Metric inputs also yield higher success when the model generates policy programs (62.4% vs. 40.8%). In several settings, VLA policies perform better with visually marked targets than with numerical instructions. We further evaluate VGMP on language-constrained packing in RealPack, multi-layer packing in PackLab-Bench, and real-world manipulation with an xArm7 robot.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21760v1' target='_blank'>Bridging Generation and Ranking in Graph-Edit Retrosynthesis</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Shuyang Jiao, Xiaoyu Xing, Chengcheng Xu, Wenzhuo Song, Xueyan Liu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 08:33:31</h6>
+<p class='card-text'>Single-step retrosynthesis predicts the reactants of a target product, and these predictions guide the expansion of candidate routes in computer-aided synthesis planning. Under limited search budgets, higher-ranked predictions are typically explored earlier, making top-1 accuracy particularly relevant. Graph-edit models, an important class of retrosynthesis methods, may generate the ground-truth reactants within the beam without ranking them first, revealing a generation-ranking gap. On USPTO-50K, a reproduced Graph2Edits baseline places the ground-truth reactants within its top-10 candidates for 90.4% of reactions, but ranks them first for only 55.1%. To investigate this gap, we examine three aspects of candidate ranking: trajectory scoring, prediction stability, and the mismatch between stepwise training and beam-level decoding. Based on these analyses, we propose FoRD, a ranking-aware training-and-decoding framework for graph-edit retrosynthesis. FoRD combines length-normalized decoding with a two-view training objective built on label-smoothed supervision and Focused R-Drop. Length normalization mitigates trajectory-length bias, while label smoothing regularizes per-step action prediction. Focused R-Drop focuses cross-view consistency on high-probability actions and the ground-truth edit, reinforces the ground-truth action, applies a local margin against its strongest alternative, and aligns gold-path scores across stochastic views. Experiments on USPTO-50K demonstrate top-1 improvements across multiple retrosynthesis backbones and competitive performance in both reaction-class-unknown and reaction-class-known settings, without relying on external chemical knowledge.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21756v1' target='_blank'>Multi-Resolution Satellite Data Processing for Contextually Relevant Land Use-Land Cover Mapping</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Raman Kumar, Aatif Nisar Dar, Aaditeshwar Seth</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 08:31:10</h6>
+<p class='card-text'>Scrub-shrub areas and rain-fed farmlands form a major share of India's semi-arid and dryland landscapes but are difficult to distinguish reliably in global land-use products derived from satellite data, such as Google's Dynamic World, because these classes have highly similar spectral signatures. The absence of large, geographically distributed, high-quality training datasets prevents current state-of-the-art global land-cover models from accurately capturing the differences and restricts their usefulness for restoration planning, agroforestry, and ecological monitoring. To address this challenge, we present a scalable pipeline that automatically identifies a diverse sample of high-resolution (1.19 m) RGB satellite map tiles from across India, applies computer-vision methods to these tiles to accurately delineate the two classes, and then uses the delineated areas to automatically create training datasets that can be used on medium-resolution (10 m) spectral satellite data to produce wall-to-wall maps. The sampling is done using a greedy information-theoretic algorithm that can be applied on a less accurate land-use product, to eventually build improved classifiers that can transform it into a more accurate end product. This strategy keeps monetary and compute costs low by acquiring and processing high-resolution imagery for only 3% of the geographic area. The methodology is fairly generic and can be adapted to improving the classification of other land-use classes too. In addition to successfully improving the accuracy of scrub-shrub and farm classes, we also show that a new class of agro-horticultural plantations can be introduced in a similar manner. Finally, we use this method to produce annual pan-India land-use maps from 2017 to 2025, used by organizations for drought monitoring and farm-stress estimation.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21739v1' target='_blank'>STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Tianyu Zhang, Zhiyuan Ma, Yinghao Li, Zhuohao Li, Jieliang Zhao, Qing Zhang, Wei-Shi Zheng</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 08:23:35</h6>
+<p class='card-text'>Humanoid navigation in dynamic crowds requires coordinating route choice and passage timing with whole-body motion. A clear path for the robot's base can still bring its arms or torso into contact with pedestrians. Base routes and velocity commands leave joint configurations unspecified, yet planning full-body motion over a long horizon substantially increases computational cost. We propose STREAM-Nav, a two-stage conditional flow framework that uses long-horizon routes to guide short-horizon whole-body motion generation. The Coarse stage proposes routes paired with whole-body references. Conditioned on each proposed route, the Guided stage generates a new route and its corresponding motion reference. We train the generator on geometrically screened closed-loop trajectories and refine it through reinforcement learning in physics simulation. For scenes with static obstacles, a Coarse-stage static-geometry adapter (CSA) adjusts route proposals, and the selector accounts for obstacle clearance. In simulations with reactive pedestrians, STREAM-Nav completes 118 of 120 crowd-navigation tasks across five independent training seeds and reduces mean robot-pedestrian contact events by 50.8% relative to AGILE+ORCA. We also deploy STREAM-Nav on a Unitree G1 using onboard LiDAR in dynamic crowds with and without static obstacles.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21715v1' target='_blank'>SHARK: Shape- and History-Aware Reduced-Order Kinematics with Residual Transport for a Spiral Continuum Robot</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Saood Ahmad, Ke Wu, Fares Abu-Dakka, Abdalla Swikir</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 08:07:00</h6>
+<p class='card-text'>Tendon-driven continuum robots offer flexible motion, but nonuniform bending and hysteresis complicate shape prediction and motion planning. We present SHARK, a shape- and history-aware reduced-order kinematic model for the planar, 24-joint SpiRob. The model combines one elastic bending pattern with six cable-neutral redistribution patterns that adjust bending along the body. Their seven amplitudes depend on cable motion and retained history, while residual transport preserves value continuity at same-side loading-unloading reversals. SHARK also supports inverse planning from the current robot state and memory. Segment-wise cross-validation used for model selection gives 6.64 mm tip RMSE and 5.36 mm body RMSE. Comparisons of saved model trajectories with video-extracted motion across twelve hardware records give 7.90--15.07 mm tip RMSE and 10.00--22.12 mm body RMSE. Online operation uses encoder feedback, with recorded video used afterward for motion evaluation.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21679v1' target='_blank'>A Neuro-Symbolic Architecture for Safe and Feasible Self-Recovery in Multi-Agent Manufacturing Systems</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jonghan Lim, Shih-Jie Shih, Jiabao Zhao, Evan Watts, Rômulo Meira-Góes, Ilya Kovalenko</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 07:44:28</h6>
+<p class='card-text'>With the growing demand for individualized products, manufacturers face a wider range of product requirements and operating conditions on the shop floor. This variety makes disruptions more challenging to anticipate and limits the use of predefined recovery plans. Multi-agent manufacturing systems, where software agents coordinate production tasks, offer flexibility by reassigning work among available resources. However, their recovery plans remain bounded by the actions defined in the plant model, even when resources have the capabilities needed for recovery. To address these challenges, we propose a neuro-symbolic framework that expands recovery options beyond the predefined plant model. The framework uses a large language model to propose recovery actions and verifies their safety and feasibility through symbolic validation. Case studies involving four unexpected disruptions showed that resource capabilities can be used in new ways to restore a path to nominal production. The framework produced valid recovery sequences in 96% of attempts, compared with 29% without symbolic validation. We demonstrated that selected recovery sequences could be converted into executable programs that run successfully in a simulated manufacturing environment.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21593v1' target='_blank'>SKETCH-AND-ACT: Rethinking Planning for Diffusion Language Agents</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chengwei Zhou, Zhaoyan Jia, Massoud Pedram, Gourav Datta</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 06:39:17</h6>
+<p class='card-text'>A diffusion language agent can rewrite a mistaken step in a plan. But what should it write if execution reveals only that its guess was wrong? Across three embodied environments, we attribute 159 of 220 failed initial plans from Plan-and-Patch to arguments chosen before evidence was available. In 137 of these cases, execution never revealed a valid replacement. Whether a detector or a reference plan selects where to edit, one repair round recovers at most 20.4% of those failures. We introduce SKETCH-AND-ACT, a planning paradigm for diffusion language agents. We use successful replays to train the planner to represent deferred arguments as shared variables. The sketch guides the search for evidence. The agent checks proposed values against observations and substitutes each accepted value throughout the plan. On ALFWorld, ScienceWorld, and BabyAI, SKETCH-AND-ACT with selective revision improves final success over Plan-and-Patch by 23.9, 12.2, and 17.0 percentage points under the same limit of three repair rounds, each significant under an exact McNemar test (p<0.05). Especially on ALFWorld, a single attempt reaches 83.6% and revision raises it to 99.3%. A dLLM suits this paradigm well: it sketches, binds, and revises with 79--87% fewer sequential planner forward passes than an autoregressive implementation trained on the same sketches, a 1.5-2.7x end-to-end speedup.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21563v1' target='_blank'>Enhancing Zero-Shot Intention Decoding by Focusing on the Speech Planning Phase</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Ha-Na Jo, Eunyeong Ko, Jung-Sun Lee</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 06:17:53</h6>
+<p class='card-text'>Zero-shot intention decoding is important for speech brain-computer interfaces (BCIs), where neural activity at inference may differ from controlled conditions used for model training. This challenge becomes pronounced in noisy speech, where target-related planning activity coexists with concurrent articulation and other interfering processes. We investigate whether focusing on speech-planning-related activity provides a more transferable representation for zero-shot decoding. We jointly train electroencephalogram (EEG) decoders using overt and imagined speech to emphasize shared planning-related activity, then restrict training and inference to an early post-cue interval of 0.1--0.5 s. Experiments with five EEG decoding architectures show that joint imagined--overt training consistently improves zero-shot decoding over imagined-only training, while planning-phase-focused learning achieves further gains across all models. Temporal ablation shows that performance peaks in the early planning window and decreases in later windows. These results suggest that focusing on the speech planning phase supports robust zero-shot intention decoding under noisy speech conditions.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21537v1' target='_blank'>DexMem: Powering Dexterity with Visual and Tactile Memory</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Haiyang Sun, Haoxiao Wang, Junming Chen, Jingkun Yi, Minrui Huang, Wenyou Yi, Tianle Liang, Hao Chen, Zhou Zhao</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 05:53:03</h6>
+<p class='card-text'>Dexterous manipulation requires retaining visual cues and contact events as finger motion hides objects and contact signals are no longer available. Existing robotic memory benchmarks mainly evaluate visual recall and procedural tracking, providing limited coverage of memory during finger interaction and the use of tactile history. We introduce DexMemArena, a benchmark that evaluates visual and tactile memory through 18 simulated tasks across four hand embodiments, supported by 720 demonstration episodes. The tasks cover seven patterns across state, sequence, and identity memory, requiring policies to retain earlier evidence and update remembered information as interactions progress. Standard and Ground Truth Memory settings compare task success with and without explicit text describing the required memory. We also introduce DexMemer, a lightweight policy that combines visual history with sampled fingertip forces or contact interval summaries to predict dexterous actions. DexMemer outperforms all five baselines in average success, reaching 34.6% in simulation and 37.1% on seven physical tasks. Across five baseline policies, the best average success rates are 30.7% in simulation and 32.4% on the seven physical tasks, with tactile counting and object identity tracking remaining particularly difficult. DexMemArena provides a systematic test of visual and tactile memory, and DexMemer improves dexterous control with a lightweight design. We plan to release the code and benchmark.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21501v1' target='_blank'>Ontology-Guided Memory for Consequence-Aware Visual Task Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Wending Yan, Taiyu Jin, Qisen Wang, Peilin Zong, Kaihua Tang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 05:05:51</h6>
+<p class='card-text'>Agentic systems are increasingly used across diverse applications. Among them, memory-augmented agents can retrieve relevant past experience to guide subsequent decisions, yet recalling knowledge and experience does not ensure reliable reasoning about action consequences. We study this challenge in visually grounded, cost-sensitive planning tasks, where recognizing object categories does not imply understanding decision-relevant attributes, and accumulating experience does not guarantee appropriate transfer. Therefore, we propose Ontology-Guided Agent Memory (OntoGAME), which uses a shared ontology to correct visual attributes and index past plans and outcomes by object category and task conditions. Retrieved outcomes calibrate a cost proxy for iterative plan refinement and selection, while new execution outcomes are stored for reuse in later tasks. We also construct PackGAME, a physics-based benchmark with 138,240 configurations that require agents to trade off breakage and urgency-weighted delivery time under capacity constraints. In our experiments, OntoGAME outperforms all seven baselines, achieving a normalized batch score of 53.66% compared with 48.17% for Self-Refine using the same planning model. Iterative refinement further improves the normalized batch score by 2.27 percentage points over using the initial drafts. On our test set, visual attribute correction improves Qwen-VL-8B's score by 13.56 percentage points. These findings show how a shared ontology-guided memory module connects experience recall to consequence-aware planning.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21471v1' target='_blank'>LaVLA: Learning Latent Reasoning from Evidence-Action Links in Autonomous Driving</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Dongqian Guo, Yucheng Zhou, Xingtai Gui, Jikai Wang, Wencheng Han, Zhongying Qiu, Jianfei Yang, Jianbing Shen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 04:32:47</h6>
+<p class='card-text'>Explicit Chain-of-Thought (CoT) reasoning can improve trajectory planning in autonomous driving, but generating reasoning text before the trajectory adds decoding overhead. Latent CoT avoids this text generation, yet uniform reconstruction of full traces does not distinguish their content by planning relevance. We propose LaVLA, a method for learning latent reasoning through supervision construction, decoder capacity control, and evidence-oriented reconstruction. By sampling reasoning traces and trajectories for the same scenes, we find that a higher proportion of evidence-action links, which connect visual evidence to ego actions or driving constraints, is associated with better planning. We construct supervision traces centered on these links. A capacity-based analysis and controlled experiments motivate a lightweight decoder, as larger decoders in this comparison reduce reconstruction loss yet worsen planning. Token-level analysis further shows that uniform reconstruction can emphasize tokens receiving little benefit from the correct latent input. We therefore weight reconstruction toward tokens that are difficult to predict with mismatched latents but recoverable with the correct scene's latents. Experiments on NAVSIM, PAI-AV, and AlpaSim evaluate autoregressive and planner-based trajectory outputs, achieving competitive results. LaVLA requires neither future-frame visual supervision during training nor explicit reasoning-text generation at inference.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21448v1' target='_blank'>Reasoning, Planning, Action: Physical-structured reasoning and dynamic planning for Articulated Object Manipulation Policy Learning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yixuan Han, Dan Wang, Xinrui Cui</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 04:04:39</h6>
+<p class='card-text'>Manipulating articulated objects requires knowing what to manipulate, how it moves, and further, how it moves over time. Existing Vision-Language-Action (VLA) policies face challenges in articulated object manipulation due to the lack of physical articulation reasoning. In this work, we introduce ArtVLA, a VLA framework that improves the success rate and robustness of articulated-object manipulation policies. To achieve this, we first conduct Structured Articulation Reasoning to recover part-level location and semantics from 2D observations, and then estimate the articulation parameters of the movable part. Leveraging this innovation, our Articulated Dynamic Planning queries these parameters with a sequence of instruction-conditioned future signed joint-angle offsets, producing a dynamic geometric flow. Then, we encode the resulting dynamic plan together with observations, language, proprioception, and action tokens in a unified autoregressive Transformer, to learn a manipulation policy. To evaluate generalization across objects, we build PartNet-Mani, a simulation benchmark generated by an automated pipeline. On the RoboCasa365 articulated subset and PartNet-Mani, ArtVLA raises success by about 14 percentage points over the baseline and shows better training efficiency.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21380v1' target='_blank'>DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Xiangyu Huang, Zhenlin Hua, Qiaoan Shen, Han Zhou, Shounak Sural, Ragunathan Rajkumar</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 02:52:38</h6>
+<p class='card-text'>Vision-Language-Action (VLA) models enable autonomous driving with interpretable language reasoning, yet their computational demands hinder real-time deployment. We introduce DriveDistill, a unified distillation framework that preserves driving and reasoning capabilities in lightweight student models while decoupling time-critical action prediction from optional post-hoc language generation. Validated across two structurally distinct VLAs, SimLingo and OmniDrive, DriveDistill achieves 4.5x and 8.1x faster vision-language inference, respectively, while accelerating vision-only driving by up to 60.4x and 12.3x relative to full teacher inference. On Bench2Drive benchmark, the distilled vision-only SimLingo retains a driving score of 87.08 versus 87.75 for the teacher, achieving real-time inference at 17.48 ms/frame while allowing post-hoc language explanation. Similarly, on nuScenes, the distilled OmniDrive maintains competitive planning performance while improving language commentary quality. These results establish DriveDistill as a generalizable framework for efficient autonomous driving across diverse VLA architectures while retaining comparable driving and language capabilities.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21337v1' target='_blank'>Vidi3: Toward Fine-grained Perception for Video Understanding and Creation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Vidi Team, Dawei Du, Duoyun Zhou, Essen Hu, Ethan Yu, Fan Chen, Fangyi Chen, Feng Gao, Guang Chen, Haojun Zhao, Hexin Bai, Jiankang Wang, Jin Liu, Joseph Lu, Ke An, Kuan Lu, Lexin Tang, Liquan Pei, Longyin Wen, Lu Guo, Lu Xu, Lusha Li, Neng Li, Peng Chen, Ruinan Ma, Ruiqi Yang, Shaobo Fang, Shelly Zhu, Shu Zhang, Sijie Zhu, Xiao Lin, Xiaohui Shen, Xin Gu, Xintong Liu, Yajin Zhang, Yankai Chen, Yaojie Shen, Ye Yuan, Yexiang Liu, Yicheng He, Yijie Huang, Yiming Cui, Yuan-Hong Liao, Yulei Niu, Yunfei Lu, Yuxing Wei, Yuxuan Xia, Zhenfang Chen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 02:06:10</h6>
+<p class='card-text'>Recent frontier models can plan, use tools, and execute complex workflows, but their fine-grained spatio-temporal perception of video remains limited. We introduce Vidi3 for video understanding and creation, centered on video parsing (VP): converting raw video into structured audiovisual representations, including identity-consistent tracklets for person and non-person objects, shot boundaries and summaries, and speaker-attributed, time-aligned transcripts produced through diarization and automatic speech recognition. Together, these outputs describe who and what appears, where and when they appear, and who says what, providing reusable perceptual evidence for frontier agents. We introduce VUE-VP to evaluate the accuracy of tracklets, identity consistency, shot structure, and speaker-attributed transcription. Vidi3 outperforms Gemini 4 Argon and GPT-6 Astra across all five visual parsing metrics. For temporal retrieval (TR) and spatio-temporal grounding (STG) proposed in previous Vidi releases, Vidi3 achieves 54.19 IoU AUC on VUE-TR-V2 and 46.23 vIoU on VUE-STG, exceeding both frontier baselines and improving over the published Vidi2.5 results by 4.57 and 7.59 points, respectively. We further adapt Vidi3 to short-drama understanding through supervised fine-tuning and reinforcement learning for reasoning about characters, dialogue, and narrative events. We also integrate its perception capabilities into an agentic video-editing system, where a frontier agent coordinates Vidi3 and editing tools to complete complex user requests. These contributions connect fine-grained audiovisual perception, narrative reasoning, and tool use for video understanding and creation.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21312v1' target='_blank'>Is Action Repair Enough for Embodied Planning? Joint Grounding-Action Repair from Plan Evidence</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zhiyang Liu, Run Xu, Rui Zheng, Jiawei Sun, Chenchen Liu, Wanze Li, Yuwei Wu, Jiahui Li, Sheng Guo, Marcelo H Ang, Hongliang Guo</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 01:37:18</h6>
+<p class='card-text'>Embodied planning is a key capability in agentic robotics, enabling agents to transform perceptual observations and task instructions into executable action sequences through symbolic grounding and reasoning. Recent action-repair methods improve such systems by revising flawed action domains from plan evidence. However, they typically assume that task-specific symbolic grounding is error-free, an assumption that is difficult to satisfy in robotic applications with noisy perception and language. When grounding errors are excluded from the repair space, action repair may fail to resolve the inconsistency or may incorrectly modify reusable action rules to compensate for task-local mistakes. We study embodied planning systems in which action and grounding flaws may coexist and introduce Joint Grounding-Action Repair. Given positive plans and negative plans annotated with their expected failure points, our conflict-guided method searches for a minimum-cost combination of action-schema and grounded-problem edits consistent with all evidence. Experiments with mixed flaws motivated by realistic embodied-planning pipelines demonstrate the complementarity of the two repair spaces and the need to repair both components jointly.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21309v1' target='_blank'>Optimal consumption and trading with CRRA utility and proportional costs on two stocks</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Junkee Jeon, Takwon Kim, Jehan Oh</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 01:36:39</h6>
+<p class='card-text'>We study the optimal consumption and investment problem over an infinite horizon when two correlated stocks carry proportional transaction costs. The Bellman equation is a variational inequality with four gradient constraints. We reduce it to a free boundary problem in the plane for a convex function whose gradient is confined to the rectangle of bid and ask prices, with four trading thresholds as free boundaries. Without assuming differentiability of the value function, we prove that the problem is well posed under a sharp discount condition, that an optimal plan exists and is unique, and that every pair of supporting prices selects a unique portfolio in the closed no-trade region. When the normalized positions stay away from zero, the reduced equation is uniformly elliptic. Then a shadow price market supports the optimal plan, the thresholds are globally Lipschitz and the value function has locally Lipschitz second derivatives, which is the optimal regularity. Arcs of the free boundary with a single active constraint are analytic. At a vertex of the no-trade region, where two constraints are active, the cubic rescaling of this function converges to a sum of two one dimensional cubics, and the thresholds have Hölder continuous derivatives if both cubic coefficients are positive. Both hypotheses hold for arbitrary unequal spreads in an explicit family of markets, where a Brownian stopping test and a polynomial check in exact integer arithmetic give the positivity. Numerical solutions quantify how a change in one spread affects both trading decisions and welfare.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21278v1' target='_blank'>Notes to self: Dissecting self-written memory in language model planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Arya Akhavan, Diego Gomez, David Janz, Patrick Rebeschini, Csaba Szepesvári</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 00:49:45</h6>
+<p class='card-text'>Deployed language models keep their weights fixed, and practical efforts to improve them across sequential tasks usually rely on hand-crafted memory harnesses or user-edited notes. A simpler aspiration is to let the model maintain its own notes freely between calls, testing the model's own capacity to improve rather than the harness designer's cleverness. Showing that self-written notes beat empty memory, however, conflates the prompt to write notes, carrying state across tasks, and benefiting from problem attempts beyond advice the model could write upfront from the rules alone. We separate these effects in one-shot Sokoban planning (GPT-5.6-sol, low reasoning, fresh conversations, no correctness feedback) via three controls: write-and-discard, replicated rules-only guides evaluated frozen, and matched continued updating from a shared guide. First, keeping notes consistently lifts solve rates by 10-14 percentage points over write-and-discard (to 88-90%), mainly by halving illegal plans. Second, experience attribution hinges on the static baseline: requesting concise rules-only advice shrinks a 23-point frozen-board gap to an unresolved 1.9 points (83.3% versus 81.5%). Third, revising a concise guide yields an uncertain overall change (+1.1 points), yet splits across difficulty: fixed guidance leads early before falling to 70.7% on the hardest puzzles, while guided updating immediately collapses the 5,000-character guide to roughly 750 characters on the first puzzle and holds 84-91% alongside empty-start updating. Self-written memory delivers a real feedback-free boost, yet separating persistence, upfront preparation, and revision is essential to tell what experience actually adds.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21260v1' target='_blank'>Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zihan Jin, Shawn Li, Yuehan Qin, Defu Cao, Yue Zhao</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 00:11:45</h6>
+<p class='card-text'>Pretrained JEPA world models predict latent dynamics accurately, yet planning with them fails on long-horizon tasks that require a detour. The cause lies in how planning is posed: existing planners fix only the current state and push the predicted future toward the goal, but latent distance does not measure reachability, so paths that must first move away from the goal lose to staying stuck at the obstacle. Fixing both the current state and the goal removes this bias but raises a harder question: in a frozen, unlabeled latent space, which transitions can actually be executed? We introduce Preplay, a planner built around a world-model-consistent feasibility test: a lightweight inverse dynamics model proposes the action for a latent step, and the frozen world model verifies whether it reaches its target. This one test lets Preplay stitch training trajectories into a graph of executable transitions, plan without backpropagating through the world model, and detect and replan around obstacles that are invisible in the image, using a single planner configuration shared across all environments and world models. Across four benchmarks and two families of world models, Preplay raises long-detour success from 8.0% to 85.0% with about 1,400x fewer world-model calls than sampling-based planning, outperforms a planner trained jointly with its world model, and lifts success under invisible obstacles from near zero to up to 66%.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21220v1' target='_blank'>Same-Meaning Marker Redraws and Image Transformations in Mammography Classifiers: An Exploratory Paired Audit on CBIS-DDSM</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Md Mehedi Hasan, Nayeem Hasan, Khondker Fariha Hossain</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-13 22:49:43</h6>
+<p class='card-text'>Mammography classifiers receive the whole image, including burned-in laterality and view markers, yet a score change after editing a marker cannot be attributed without a control for the edit itself. We report two exploratory audits on CBIS-DDSM. In a held-out marker audit, a frozen scratch-trained ResNet-18 (Scratch) scored original images, same-meaning marker redraws, and background (off-tissue) sham edits matched in aggregate pixel change. Only 78 of 349 test participants were eligible (56 non-malignant, 22 malignant), below the planned 171. The implementation-defined signed redraw-minus-sham mean was $+0.73$ percentage points (pp) of predicted malignancy probability (95\% bootstrap CI $-0.32$ to $+1.90$). In a post hoc analysis, the redraw moved scores from the original by 2.626\pp\ more than the sham did (95\% CI 1.816 to 3.582). In a separate, reused validation cohort ($N=244$), Scratch and a SimSiam-pretrained, fine-tuned ResNet-18 (SimSiam-FT) scored original, CLAHE, padded-canvas $0^\circ$, and $\pm5^\circ$ images. Padding and resizing alone moved scores by 14.24\pp\ (Scratch) and 17.54\pp\ (SimSiam-FT). Against original images, Scratch AUROC changed by $-0.093$ at $-5^\circ$ (95\% CI $-0.156$ to $-0.028$) and $-0.089$ at $+5^\circ$ ($-0.147$ to $-0.029$); against padded $0^\circ$, every rotation interval included zero. Between-checkpoint AUROC intervals for CLAHE and both rotations included zero. The results describe these edits, checkpoints, and references; they do not establish a marker-specific effect, robustness, or clinical utility.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js'></script>
+</body>
+</html>
