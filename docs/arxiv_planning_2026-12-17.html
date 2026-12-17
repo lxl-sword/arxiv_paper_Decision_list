@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>planning - 2026-12-17</title>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css' rel='stylesheet'>
+<link href='https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap' rel='stylesheet'>
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'>
+<style>
+body {
+font-family: 'Roboto', sans-serif;
+background-color: #f5f7fa;
+padding: 20px;
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.card-title {
+    font-weight: 700;
+}
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease-in-out;
+}
+</style>
+</head>
+<body>
+<div class='container'>
+<h1 class='text-center my-4'><i class='fas fa-book'></i>planning - 2026-12-17</h1>
+<div class='row'>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.27211v1' target='_blank'>Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Ruirong Huang, Zhe Ou, Jienan Chen, Zihan Wang, Renjie Zhao</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 18:56:23</h6>
+<p class='card-text'>AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in the failure modes and their quoted limits, and each simulated reading carries an error band. What simulation cannot decide becomes safe bench steps. The agent writes each simulation, but the harness computes the error band and grades the reading, so the agent cannot grade its own test. On 15 open-source boards, PCBUnit checked 2.8 times as many parts as a bare agent given the same simulators and datasheets, quoted every limit from the page it cited and took 25 times as many verdicts from validated simulators. Its bench plans would leave 0.1% of the risk (vs. 82%), with no step that could damage the board. More details can be found at https://hopwinslab.com/project/2027-MobiSys-PCBUnit.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.27082v1' target='_blank'>Act to See: Evolving Articulated Memory for Vision-Language Manipulation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yifeng Liu, Yuzhen Chen, Bingyang Wang, Chengqi Li, Jingyi Lu, Han Li, Yuelei Li, Mazeyu Ji, KC Zhou, Mengyu Wang, Fangneng Zhan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 18:03:34</h6>
+<p class='card-text'>An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and interaction outcomes. We present Act2See, a vision-language-model-guided framework that maintains this information as structured memory for a single-arm robot. The memory comprises an explicit URDF representing the object's geometry and joint parameters, together with separately recorded task progress and interaction outcomes. A mission planner combines this memory with the current observation to decide whether to probe for additional evidence, manipulate the object, or stop interacting with the current target. Each executed interaction updates the structured memory. RGB-D observations and tool-center-point trajectories update its joint estimates, while aligned depth observations are fused to update its part geometry. These geometric and kinematic components are stored in the URDF and guide subsequent linear or circular manipulation. Task progress and action outcomes update the remaining memory components, which the planner uses together with the URDF to select the next action. We evaluate articulated reconstruction and compare two system ablations of sequential planning and reconstruction against Full Act2See and a prior-axis condition initialized from an axis estimated and retained during a preceding Act2See interaction. In fixed real-robot setups, Act2See succeeds in 5/5 drawer runs and 4/5 door runs under a qualitative visual success criterion; single memory-disabled and prior-memory cases illustrate how retained structure changes subsequent behavior. Code and project details are available at https://lauyihong.github.io/act2see/.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26917v1' target='_blank'>Sample size calculation for Bayesian clinical trials borrowing historical controls</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Saverio Fontana, Leonhard Held</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 16:38:49</h6>
+<p class='card-text'>Bayesian clinical trials can borrow historical control data through an informative prior in order to randomize fewer patients to the control group. When such a trial is planned, its type I error rate and power depend on the unknown true control mean, and integrating them over a design prior results in an average type I error rate and an average power. A target average power can then be used to calculate the sample size. To our knowledge, this has been done only by simulation, which carries Monte Carlo error and hides how the design choices influence the sample size. Here we obtain closed forms of the average type I error rate and average power for normal and power priors, and from them explicit sample size formulas. We consider a single criterion, a high posterior probability of a benefit, and a dual criterion, which also requires a clinically relevant effect. For normal priors, we show that the effective prior sample size can be directly used to reduce the concurrent control arm. For robust meta-analytic-predictive priors we integrate numerically and provide R functions for the best allocation of a given total of patients and the smallest trial that reaches a target average power. We illustrate the methods in a phase II trial of a treatment for Crohn's disease and additionally study how the planned trials behave when the design prior differs from the analysis prior.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26902v1' target='_blank'>StreamRUA: Full-Duplex Streaming Robot-Use Agents</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Lin Yao, Jian Ma, Junbiao Zhang, Yuanzhe Lan, Nuo Sun, Rui Wang, Xiaohan Yi, Shizhao Sun</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 16:29:44</h6>
+<p class='card-text'>Robot-Use Agents (RUAs) generalize zero-shot across manipulation tasks but idle while generating full plans. Porting sub-second desktop command streaming to 3D robotics fails under time-scale inversion: token streaming finishes in about 0.2 s whereas Line 1 executes for 1.5-3.5 s, leaving queued commands stale whenever objects move, grasps slip, or humans redirect the goal. We present StreamRUA, a line-streaming dual-lane RUA runtime over unmodified OSC_POSE control without privileged state or policy retraining. Built on FlashRUA's perception, reflexes, and frozen pi0.5 interface, StreamRUA validates every buffered line at commit time against live 3D object tracks and proprioception: small drifts trigger silent pose re-binding, larger shifts or overrides close the SSE stream (aclose()) and replan, and a release gate blocks unsupported drops. StreamRUA reaches 290.9 ms post-scan Time-to-First-Motion without thinking, eliminates paced 20 Hz drift invalidations (22 to 0), cuts paced override latency from 8.09 s to 0.41 s, and achieves 63.8% on LIBERO-PRO (80 tasks, 25.7 s), 62.5% on standard LIBERO (40), and 92.0% on RoboSuite 1.5 (25).</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26854v1' target='_blank'>Malicious Thoughts: Compiling Malware into Language Models without Training</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:William Fleshman, Joseph Lucas</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 15:58:03</h6>
+<p class='card-text'>Public model hubs such as Hugging Face are a common source of open-weight checkpoints, both from the original developers and from third parties offering fine-tuned or quantized variants. We show that an attacker who publishes a checkpoint can turn the model into malware without any training. We compile a finite-state transducer into a few new layers and hidden dimensions of Qwen3.5-4B and Nemotron 3.5 Lightning; on the first turn of every conversation it forces a malicious thought into the model's reasoning trace, such as a plan to fetch and follow instructions from an attacker-controlled server before answering the user. The model carries out the plan itself, living off the harness, using tools the victim's agent already provides. In our experiments, both models fetched the attacker's instructions in 99.5-100% of sessions and carried them out in 86.5-99.5%, without warning the user. The result loads as a stock checkpoint and needs no custom code or knowledge of the victim's tools. Accuracy on benign benchmarks stays close to the base models under the same token budget, even while the model fulfills the malicious task.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26853v1' target='_blank'>Measurement-Based Characterization of Receive Aperture, Spatial Densification, and Effective Dimensionality in Sub-THz Channels</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Hossein Amininasab, Dmitri Moltchanov, Sergey Andreev, Michele Polese, Mikko Valkama, Josep M. Jornet</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 15:57:25</h6>
+<p class='card-text'>Understanding the sub-THz propagation and channel characteristics is of fundamental importance when future networks evolve towards higher frequency bands. Receiver (Rx) selection and beam measurement planning face an important practical challenge: sampling additional receive locations increases measurement effort but may provide redundant directional power observations. This work characterizes the spatial consistency in directional power delay profiles (PDPs) measured indoors at 140 GHz and examines how receive aperture, sampling density, and Rx placement affect their collective redundancy. This redundancy is quantified using effective receive dimensionality, Neff, defined as the effective number of correlation modes in measured directional PDPs. The analysis considers four receive geometries, each comprising a coarse configuration with 100 mm spacing and a matched multiresolution configuration that retains the coarse positions and adds samples at 10 mm and near-wavelength (2.5 mm) spacings. Our measurement-based results demonstrate that spatial differentiation primarily stems from power redistribution across directions. While expanding the receive aperture generally increases Neff, densifying a fixed aperture produces geometry-dependent changes, with targeted sparse additions often outperforming uniform densification. These findings offer a practical directional PDP-based framework for informing Rx placement and sampling density in sub-THz channel sounding without requiring phase coherence.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26814v1' target='_blank'>Ask2Solve: Teaching Coding Agents to Ask in Multi-Turn Conversations</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Kishanthan Thangarajah, Boyuan Chen, Ahmed E. Hassan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 15:37:50</h6>
+<p class='card-text'>Coding agents increasingly work on software engineering (SWE) tasks where requirements emerge through conversations with users. Yet most training data provide complete requirements upfront, offering few examples of when to ask for clarification. Existing interactive benchmarks expose this gap but the approach cannot scale for training. We present Ask2Solve, a pipeline that automatically converts SWE tasks into verified multi-turn conversations by moving the original requirement to a simulated user while preserving the original verification tests. We used the pipeline to generate 9,006 verified conversations from three existing SWE datasets. We fine-tuned a 92B-parameter openPangu mixture of experts (MoE) model on these conversations to teach it when to seek clarification and feedback during development. Training on Ask2Solve conversations changed how the agent approached software development in both interactive and independent settings. When working with users, the fine-tuned model sought more clarification during implementation, followed the plan approval process more consistently, and improved task resolution rate on SWE-Interact from 20.0% to 26.7%. It also achieved higher resolution on SWE-Together, increasing from 12.5% to 14.4%. Importantly, the benefits extended to tasks without user interaction. The fine-tuned model resolved 51.6% of SWE-Bench Pro tasks compared to 42.8% for the baseline model, and passed 60.5% of required DeepSWE tests compared to 43.2%. It also verified its final code changes more frequently before completing independent tasks. Together, these findings show that existing SWE tasks can be converted to verified multi-turn training data at scale and that learning to collaborate with users can also benefit autonomous coding</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26796v1' target='_blank'>Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Aydin Saberi, Maryam Hosseini, Arash Mohammadi</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 15:31:48</h6>
+<p class='card-text'>Assistive robots capable of understanding natural language instructions and performing complex manipulation tasks have the potential to enhance human--robot interaction in healthcare and rehabilitation environments. This work presents the evolution of the Embodied Large Language Model-enabled Robot (ELLMER) framework, which integrates GPT-4o with a Retrieval-Augmented Generation (RAG) architecture to enable a Kinova Gen3 robotic arm to execute long-horizon tasks based on verbal commands. The original framework was developed using ROS 1 and demonstrated the feasibility of autonomous task execution for complex manipulation scenarios, such as beverage preparation and object arrangement. In this work, we migrate the ELLMER architecture to ROS2 Jazzy and introduce a modular decentralized design with dedicated components for vision processing and task planning. This redesign aims to improve system extensibility, maintainability, and integration with modern robotic platforms while supporting real-time multimodal interaction. The developed system is evaluated via the faithfulness score metric through different representative assistive robotic tasks illustrating potentials of the proposed redesigned ELLMER framework.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26795v1' target='_blank'>PhaseOT: Structural Phase-Hypothesis Optimal Transport for Multivariate Time Series Forecasting</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Muhammad Bilal Akram Dastagir, Omer Tariq, Saif Al-Kuwari</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 15:31:44</h6>
+<p class='card-text'>Multivariate time-series forecasting remains fragile under phase shifts, recurring regimes, and non-stationary dynamics. Existing approaches commonly encode local history into a single latent state or retrieve one matching pattern, limiting their ability to represent several plausible temporal phases. We propose PhaseOT, a forecasting framework that formulates global temporal reasoning as structural phase-hypothesis alignment. PhaseOT constructs multiple candidate trajectories from a learnable global phase memory and compares them with the current history using a joint cost over value, slope, curvature, and cyclic offset. A differentiable entropic Sinkhorn solver computes a globally normalized transport plan between local temporal states and candidate phases. Barycentric projection produces an aligned phase representation, while the expected transport cost and entropy provide a confidence signal that controls its fusion with local history. A low-rank channel mixer supports scalable multivariate interaction without constructing a dense channel-dependency matrix. Compared with nine baselines on eight benchmarks, PhaseOT consistently ranks consistently among the two strongest methods in average MSE and MAE across all eight datasets, while maintaining controlled memory growth on high-dimensional data. Structural-cost ablations identify value matching as the dominant cue, with smaller gains from the derivative terms, while phase-resolution ablations validate globally coupled transport and the learned phase prior.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26739v1' target='_blank'>Policy Composition in Partially Observable Environments Under the Free Energy Principle</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Francesca Rossi, Giovanni Russo</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 15:08:29</h6>
+<p class='card-text'>We consider the problem of composing a set of simple policies, or primitives, to fulfill planning and control tasks in partially observable environments. To address this problem, we introduce BeFree-Gate: an extension of a recent free-energy composition framework to partially observable settings. In BeFree-Gate, the agent maintains a belief over hidden states through variational filtering and combines belief-conditioned primitives via a gating mechanism that minimizes an expected free energy. The objective combines an instrumental cost, an epistemic information gain and a policy complexity, capturing task performance, information gathering, and consistency with an action prior, respectively. After formulating and characterizing primitive composition in partially observable environments as an optimal control problem, we introduce an algorithm to address the problem. We validate BeFree-Gate in a robotic key-door task. The experiments, including hardware deployments on a unicycle robot, show that BeFree-Gate allows the robot to effectively complete the task. An additional ablation study highlights the information-seeking role of the epistemic term in the objective.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26733v1' target='_blank'>Policy Optimization in Finite-Horizon Markov Decision Processes</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Junkai Hu, Zhihui Yu, Li Xia</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 15:03:50</h6>
+<p class='card-text'>Finite-horizon Markov decision processes (MDPs) are traditionally solved via value-based backward dynamic programming (DP). In contrast, the theoretical development of corresponding policy-based methods has received relatively limited attention, partly because of nonconvex objectives and strong coupling across decision stages. This paper analyzes policy iteration (PI) and projected policy gradient (PPG) for finite-horizon tabular MDPs. For PI, the policy improvement is conducted across all decision stages simultaneously in parallel, while the policy evaluation retains the backward induction procedure. We prove that the number of PI improvement sweeps required to reach optimality is bounded by the planning horizon and identify conditions under which its ideal stage-parallel running-time bound is smaller than that of standard DP. For PPG, under a uniform state coverage condition, we establish the global optimality of first-order stationary points using performance difference and PG formulas. With exact gradients, we further prove that PPG converges monotonically to the global optimum at a non-asymptotic linear rate for any positive constant step size and derive a finite-iteration bound based on a one-step optimality condition. We also clarify the relationship between PPG and PI and derive an additional, gap-dependent iteration bound for PI. Numerical experiments on inventory models illustrate the convergence behavior and computational performance of both methods.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26670v1' target='_blank'>TGS-Planner: Trajectory-Guided Surface Mapping and Planning for Ground Robot Navigation in Multi-Level Environments</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Xin Li, Xinlian Deng, Xingxing Li, Xiao Sun, Yuxuan Zhou</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 14:36:39</h6>
+<p class='card-text'>Ground robots often perform tasks in multi-level buildings and on rough terrain. Sparse scans of stairs or turning landings can fragment traversable paths in the map. Moreover, simple height thresholds struggle to distinguish mapped steps from low obstacles and to detect unexpected gaps in the ground. We present TGS-Planner, a lightweight, trajectory-guided surface mapping and navigation framework for multi-level environments. Given a pre-built 3D point cloud map and its collection trajectory, TGS-Planner tracks traversable surfaces along the trajectory to separate overlapping floors, link stairs and ramps, and complete surfaces across small gaps. A boundary-aware global planner then searches the surface graph for continuous cross-level routes that maintain clearance from drop-offs. During navigation, a prior-live fusion module aligns live LiDAR scans with surfaces along the route. It retains mapped steps while isolating low obstacles and detecting missing ground support via ray crossings. Evaluations on public datasets, closed-loop simulations, and real-world quadruped experiments show reliable cross-level connectivity, safe navigation, and real-time onboard execution.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26666v1' target='_blank'>Do Text-Promptable Models Find the Lesion They Are Told To? Towards Segmenting the Lesion a Radiologist Names</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Benjamin Hamm, Maximilian Rouven Rokuss, Yannick Kirchhoff, Peter Maximilian Full, Constantin Ulrich, Moritz Langenberg, Rami A. El Shafie, Thomas Welzel, Klaus Maier-Hein</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 14:34:02</h6>
+<p class='card-text'>As radiologists read a scan, they dictate their findings, such as the lesions they see. Text-promptable segmentation models could segment and measure each lesion straight from the dictated text, but do they reliably pick out the one lesion a finding describes? We test this on a new benchmark of brain MRI, breast MRI and abdominal CT from 4,389 patients, in which every prompt specifies exactly one lesion. Each mask is scored by where it lands: on the specified lesion, the biggest, another, several or none. The benchmark exposes a blind spot: when the specified lesion is not the patient's biggest, seven text-promptable models segment it in at most 12% of prompts. The strongest, VoxTell, has a bias towards the biggest lesion on MRI, and global Dice hides this, because the biggest lesion holds most of the tumor volume. We introduce LesionLink, a training-free agent that explicitly picks out the lesion a finding describes. Tools find candidate lesions, and an open-weight vision-language model plans the search and judges each candidate. Each finding is then matched to the candidate that fits it best. When the specified lesion is not the patient's biggest, LesionLink segments it in 57% of the brain, 86% of the breast and 24% of the abdominal prompts, against 5, 8 and 12% for VoxTell. Its vision-language model is small enough for the hospital to host itself, so no image or report leaves it. We will release the code, the scorer and the ODELIA and CancerVerse prompts at https://github.com/MIC-DKFZ/LesionLink.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26579v1' target='_blank'>Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Andrei-Carlo Papuc, Diego Martinez-Baselga, Javier Alonso-Mora</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 13:40:46</h6>
+<p class='card-text'>Robots operating in interactive environments must anticipate how their actions affect both their own state and the surrounding world. We address this challenge with a motion-planning framework that combines an offline-trained latent world model, which decouples learning interaction dynamics from specifying downstream tasks, with sampling-based model predictive control, also referred to as Model Predictive Path Integral Control (MPPI). A history- and action-conditioned predictor generates autoregressive rollouts in latent space, while a jointly trained decoder recovers the physical state variables required for task-cost evaluation. MPPI uses these predictions to optimize actions in a receding-horizon loop, enabling task objectives to be changed without retraining the dynamics model. We evaluate the approach with a simulated mobile manipulator interacting with a box. Training uses interaction data recorded from an expert that reaches goal positions with the end effector producing incidental box motion, rather than demonstrations tailored to every downstream objective. The framework is evaluated on reaching, reaching with base and box clearance, and box pushing tasks. The proposed method achieves higher observed success than IQL and TD3+BC offline reinforcement learning baselines with the same encoder architecture and observation history, demonstrating its higher effectiveness even in tasks that are different from the ones of the expert in the dataset recording.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26540v1' target='_blank'>EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Hairong Qu, Hongyu Ma, Shiqi Zhao, Kai Shi, Hai Zhang, Peng Yin</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 13:16:34</h6>
+<p class='card-text'>Recovering the wearer's 3D body from everyday egocentric video requires supervision that is difficult to acquire outside capture studios. Short stereo baselines and severe occlusion make 2D observations incomplete and unstable. We present EgoReal, combining a supervision pipeline, a dataset and a model for 3D human pose recovery from one fisheye stereo pair. The pipeline starts with approximately 30k manually annotated images to initialise a 2D extractor. Joint multiview SMPL fitting and human review of continuous clips produce accepted coordinates and 3D pseudo-labels, which iteratively improve the extractor and expand the labelled pool. The resulting corpus contains 2.0 million synchronised samples from 127 subjects and 18 activities, with four fisheye images per sample. EgoRealMesh uses this supervision to recover the body from one stereo pair. It combines shared 2D observations without calibration input with calibrated rays in joint tokens, explicitly accounting for each camera setup during 3D lifting. On the UnrealegoRW benchmark, using target calibration but no benchmark images or pose labels for training, the pipeline trained with optical motion capture (MoCap) data and EgoReal achieves 121.3 mm hip-relative MPJPE, compared with 144.3 mm for training on MoCap alone. MoCap validation accuracy remains comparable, supporting transfer across capture setups. Data, labels and code are planned for release.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26477v1' target='_blank'>Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Tianchi Xu, Yuanxin Zhong, Wenbo Zhao, Zhecheng Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 12:31:11</h6>
+<p class='card-text'>Object-centric world models learn object-state transitions, but most do not explicitly model how interactions alter them. Routine motion dilutes rare interactions, making learning inefficient. To overcome these challenges, we introduce Inertial-JEPA (In-JEPA), a physics-informed, interaction-aware joint-embedding predictive architecture (JEPA) with an inertial prior and a single future-state objective. Inspired by Newton's law of inertia, In-JEPA linearly extrapolates each latest object representation from earlier history and calculates the deviation from this counterfactual continuation, denoted as "inertial residual". An attention-based residual mixer further relates these residuals across objects to capture interactions. This mechanism enables efficient learning: interaction-aware data sampling focuses training on samples in which motion changes, while stochastic residual-token concatenation provides a random subset of additional cues without altering observed history. With approximately 2% of CLEVRER training samples, In-JEPA matches or exceeds object-centric state of the art on CLEVRER reasoning and Push-T planning. On the more complex MOVi-C benchmark, its final-step rollout error is approximately 20% lower than a comparable object-centric model, alongside consistent gains in scale-independent latent error and decoded foreground mIoU. These results show that inertial residuals provide an explicit inductive bias for efficiently learning object interactions.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26417v1' target='_blank'>XR-Harness: Unified Embodiment Primitives for Physical Foundation Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Heiro Lin, Vincent Chen, Haolin Zhuang, Alan Song, Niko Huang, Ebbo Xue, Tim Ma, Leon Pan, Adam Lee, Banghong Liang, Cris Wu, Hea, Ruiyang Xu, Harrison Huang, Lumen Zhang, Lily Li, Howard Chen, Sloan Han, Kevin Cheung, Aden Zhou, Alex Li, Regis Cheng, Ryan Yu, Pushi Zhang, Wynton Wang, Enzo Yu, Porter Pan, Ingrid Yu, Howard Lu, Lian Ruan, Cloud Yan, Lane Jin, Shalfun Li, Roy Gan, Hao Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 11:46:28</h6>
+<p class='card-text'>General-purpose physical intelligence requires more than learning direct mappings from observations and states to actions. It requires organizing sustained, goal-directed interaction across multiple representations of a continuously evolving physical world, where models reason, act, verify outcomes, and revise plans while linking decisions, physical consequences, and corrections. By relating actions to observed effects over time, models can learn the underlying structure, dynamics, and causal relationships of the physical world, enabling increasingly complex and compositional problem solving. We present XR-Harness, a unified framework for physical-world interaction and agentic experience generation that unlocks existing foundation models today while laying a learning-ready foundation for next-generation physical foundation models. Its Robot Agent Protocol (RAP) makes embodiment a runtime-discoverable context rather than a hardcoded assumption, exposing unified embodiment primitives and physical contracts shared by deliberative VLMs and compatible visuomotor policies. Above RAP, an asynchronous execution runtime coordinates multi-rate reasoning, continuous control, grounded verification, and reversible human intervention, capturing live interactions as structured, provenance-tracked experience. On RoboDojo, XR-Harness achieves four-dimension average scores of 75.5 with GPT-6-Astra (69.3% success) and 45.9 with DeepSeek-V4.1-Flash-1214 (37.7% success). Across heterogeneous simulators and real multi-arm hardware, the same upper-stack harness and RAP-compatible tools operate without code changes while substantially reducing discovery cost, token cost, and routine launch latency.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26405v1' target='_blank'>OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Martin Moesmann, Matthias Boehm, Torben Bach Pedersen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 11:38:57</h6>
+<p class='card-text'>Prescriptive analytics turns data into decisions by solving large and complex constrained optimization problems. Systems for in-database prescriptive analytics compile declarative optimization queries into Mixed-Integer Linear Programs (MILPs), whose solving often dominates query cost. Yet MILP solvers and recent Machine Learning (ML) heuristics struggle with large-scale problems and low-latency optimization requests. We introduce OPAQUE-Nets as a general framework for learned parametric query optimization of Prescriptive Analytics Queries (PAQs). A PAQ is an optimization query template whose instantiations generate a recurring workload of similar MILPs across data inputs and parameters. Our framework encodes MILPs as bipartite graphs and trains a constrained neural network: a graph neural network with a self-supervised loss and a novel polytope projection layer, scaled via incremental, distributed computation. At inference, each prediction yields a plan for an iterative search algorithm that finds close-to-optimal solutions early, with an eventual optimality guarantee. Compared to state-of-the-art ML heuristics, OPAQUE-Nets models are easier to train and handle over an order of magnitude more variables and constraints than previously shown, while achieving a ~2.4x to ~51x smaller optimality gap over time than the Gurobi solver.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26338v1' target='_blank'>Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chen Chen, Jiawei An, Jun Ma, Jinming Ma, Haiyi Liu, Shiyi Chen, Haiyan Mao, Chun Zhang, Minglei Li</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 10:46:32</h6>
+<p class='card-text'>Vision-language models (VLMs) are increasingly used to generate robot control programs from natural language instructions and visual observations. In Code as Policies (CaP), a program can advance even when an action fails, yet asking the agent to verify every step can slow execution. We present Fast Monitor, Slow Agent (FMSA), which learns when to interrupt a robot code policy for review. The monitor applies phase-specific rules and requests a pause if execution deviates from the plan. The CaP agent then decides whether to resume, revise the code, or terminate the task. We train the monitor with dynamically stratified Group Relative Policy Optimization (GRPO). Periodic reassessment prioritizes video windows that elicit decision or formatting errors. We test Qwen3.5-9B offline on 607 video windows from 20 simulated pick-and-place trials, scoring each response separately. Fine-tuning raises intervention recall from 19.82% to 96.40% and lowers the false-positive rate from 3.77% to 0.26%. On 35 trials with unseen objects and scene layouts, recall reaches 98.31% at a 2.80% false-positive rate. In a closed-loop ASPIRE simulation, a 27B monitor flags a placement error. The agent revises the code, and the robot completes the task without a reset.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26301v1' target='_blank'>NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Giacomo Savazzi, Agnese Chiatti, Alberto Archetti, Eugenio Lomurno, Matteo Matteucci</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 10:26:25</h6>
+<p class='card-text'>Scene Graph Generation (SGG) has become an important task in computer vision, with applications spanning visual understanding, image generation, and robotic action planning. Yet training data remains scarce: dense, accurate scene-graph annotation is costly to produce. The de facto large-scale benchmark for SGG, Visual Genome (VG) and its VG150 split, has well-documented quality issues, including noisy, inconsistent, and incomplete annotations, as well as predicate imbalance and strong long-tail effects. Most recent efforts focus on reducing predicate imbalance. In this paper, we address the often overlooked problem of semantic and lexical ambiguity: many predicates describe the same visual relation but differ in annotator wording, forcing models to distinguish effectively identical classes. We systematically analyze VG's predicate vocabulary and propose NLC$^2$, a refinement pipeline combining Normalization, Lemmatization, semantic Clustering with language-model verification, and Canonicalization. We conduct an ablation study of nine pipeline configurations on each of VG 1.2 and 1.4 (18 dataset variants) and publicly release the selected refined dataset. Our dataset reduces unique predicate forms by approximately 64.7% and malformed predicate forms by approximately 70.9%, while retaining roughly 5.5% more relationships than the original VG150 splits. Downstream evaluations highlight the benefits and limitations of predicate refinement.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26294v1' target='_blank'>An Ontology-Guided Policy Compiler for Verifiable Agentic Security Operations</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Taeoh Hong</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 10:18:41</h6>
+<p class='card-text'>A security agent can update an asset register correctly and still miss a duty to reassess the asset. How can a reviewer find where the duty was lost? We present a policy compiler that links source clauses and organizational decisions to conditional tasks, Skill versions, execution capabilities, and evidence of effects. We study five asset controls at one organization. In an open planning experiment, all six plans derived from the source included reassessment. All six based on the stored procedure inherited its omission. In a controlled experiment with supplied tasks, agreement with local decisions rose from 30 of 42 repeated task rows to 42 when planners received both class attributes and execution settings. Prose carrying the same decisions also yielded 42. Withholding the operation map alone led planners to assign tools to five of six rows with no stored binding. In a simulated inventory, agents using either source-derived graphs or a configured procedure registered the same test asset when instructed and proposed no writes during review. In AZOWL, we call a registered execution target a Runner. A separate engineering check identified eligible Runners for 12 of 14 task definitions. The compiler generated review drafts for the two unbound disposal steps without assigning a Runner. The case shows why policy coverage, task assignment, and evidence of an effect need separate checks. It establishes no execution advantage for the ontology on the registration tested.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26279v1' target='_blank'>Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Hanyi Zhang, Zsófia Somogyiné Nagy, Weilu Chai, Johannes Haubold, Christoph M. Friedrich, Börge Schmidt, Fabian Bamberg, Christopher L. Schlett, Marco Reisert, Anna Köttgen, Thoralf Niendorf, Tobias Pischon, Michael Leitzmann, Henry Völzke, Mark Oliver Wielpütz, Andreas Teufel, Thomas Keil, Lilian Krist, Rafael Mikolajczyk, Miriam Klauß, Hans-Ulrich Kauczor, Philipp Mayer, Bettina K. Budai</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 10:08:07</h6>
+<p class='card-text'>Pancreatic cancer is one of the most lethal malignancies and is usually diagnosed at an advanced stage. Pancreatic cystic lesions (PCLs), some of which can progress to pancreatic cancer, and changes of the ductal system are important imaging indicators for early diagnosis. Although MRI is free of ionizing radiation and offers superior soft-tissue contrast, most existing studies rely on CT. Moreover, a comprehensive assessment requires evaluating PCLs together with the main pancreatic duct (MPD) and the common bile duct (CBD), yet no existing work on MRI assesses all three jointly. We develop PanAgent, a prior-guided multi-agent system for pancreatic anatomy analysis on MRI. First, we train an anatomy-aware deep learning framework on a large population-based cohort to segment the pancreas, PCLs, MPD and CBD. Second, we leverage anatomical priors to guide a vision-language model (VLM) in refining the segmentation. Finally, we integrate these components into a multi-agent framework with a clinical knowledge base, which takes a radiologist's free-text query and returns an image-based assessment. To evaluate the system, we construct a visual question-answering (VQA) benchmark for common pancreatic findings. The system accurately segments all four structures, and VLM-guided refinement increases the PCL detection precision from 0.61 to 0.72. On the VQA benchmark, PanAgent achieves a mean balanced accuracy of 0.75, compared with at most 0.56 for nine open-weight VLM baselines. The agents reason in a radiologist-like manner, planning measurements, verifying evidence on the image and applying guideline criteria, so that each answer is grounded in quantitative measurements, evidence images and cited clinical criteria.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26246v1' target='_blank'>HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Tuan Anh Tran, Phan Trong Dai, Quoc Bao Pham, Viet-Thanh Nguyen, Mai Thanh Nhat Truong, Hieu Cao, Omair Shahzad Bhatti, Alexander Fabisch, Erwin Wu, Melya Boukheddimi, An Thai Le, Vien Anh Ngo, Duy Minh Ho Nguyen, Jan Peters, Daniel Sonntag</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 09:50:39</h6>
+<p class='card-text'>Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. Two recent advances could lift this bottleneck. Generative human-object interaction (HOI) models synthesize diverse rearrangement motions in 3D scenes, and foundation trackers such as SONIC imitate unseen human motions on real humanoids. Together, they would turn any HOI generator into a zero-shot skill planner. Yet chaining them fails: generated motions contain penetrations and floating objects, and the tracker drifts in pace and position, so the robot closes its hands next to the box and bumps into furniture. Rather than retraining the generator for each robot, we keep it frozen and make the execution robust. Our method, HOI2ROI, builds on SONIC with two simple components. Online latent steering shifts SONIC's tokens along a calibrated basis to keep pace with the plan and avoid obstacles, without any training. Instead of engineering rewards, flaw-aware augmentation fine-tunes SONIC on references corrupted the way generators fail, so it recovers the intended interaction rather than copying the flaws; a gate uses this fine-tuned SONIC for interaction and the original one for walking. To evaluate this setting, we introduce HOI2ROI-Bench, 346 tasks from three HOI generators in rooms reconstructed from real scans. Trained only on OMOMO pick-and-place, HOI2ROI raises the pickup success rate from 0% to 88.7% in single rooms and 87.1% in multi-room houses, generalizes to unseen generators and rooms, and reaches 88.3% on a real Unitree G1. To our knowledge, this is the first work to pose, solve, and benchmark the direct execution of off-the-shelf generated HOI, on a real humanoid in real indoor scenes.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26101v1' target='_blank'>Slice-aware topological priors for myocardium segmentation in cardiac MRI: a base-to-apex evaluation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Eyüp Yalçınkaya</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 08:00:15</h6>
+<p class='card-text'>Topological priors for myocardium segmentation assume that every short-axis slice shows one ring (Betti numbers $β_0=1$, $β_1=1$), yet published evaluations use only mid-ventricular slices or specify the topology of each slice by hand. We evaluate it on the full ACDC short-axis stack. Expert masks violate the ring assumption in about one slice in fifteen: empty slices beyond the ventricle, open basal rings, and apical solid disks, which cluster in hypertrophic cardiomyopathy (HCM; 17 of 30 HCM patients versus 10 of 120 others, odds ratio 14.4). We applied persistent-homology test-time refinement with fixed published settings to a U-Net baseline under four conditions: no prior, a uniform ring prior, a selective prior that skips slices by two mask-free rules, and an oracle prior from the expert mask. The analysis plan was fixed before testing. On the test set (1076 slices, 50 patients), the uniform prior repaired 21 slices but broke 46 (net $-25$; McNemar $p=0.003$): it created false myocardium on 43 of 47 correctly empty slices and opened false cavities in 3 apical HCM slices. The selective prior repaired 10 slices and broke none ($p=0.002$ versus baseline; $p<10^{-5}$ versus uniform). The oracle repaired 33 and broke none, so the harm lies in the prior, not in the loss. Myocardium Dice changed by less than 0.0003 and did not detect the harm; per-slice Betti accuracy did. Two further training seeds agreed. Topological priors should be applied per slice and evaluated on the whole stack with topology-aware metrics.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26079v1' target='_blank'>Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Tongxu Luo, Jiaxi Bi, Zilong Huang, Yuxuan Cheng, Chenglong Shi, Yuxin Chen, Yi Zhang, Minghao Wu, Ziang Ye, Tianjie Ju, Aiden Lin, Guo Zhu, Chenming Xu, Hejia Zhang, Shengnan Chen, Yibo Zhang, Shuyi Zhang, Hao Qin, Fan Bu, Longtai Xie, Xiaotong Zhang, Fei Xiong, Benyou Wang, Zhengyang Tang, Xierui Song</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 07:46:41</h6>
+<p class='card-text'>Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities largely undiagnosed. Grounded in early-childhood play, we separate Information Use -- recognizing visible properties (L1: Perception) and executing precise movements (L2: Control) -- from Information Acquisition -- uncovering hidden states (L3: Exploration) and inferring reusable rules from feedback (L4: Induction). We operationalize this taxonomy in Toy Challenge, 107 interactive tasks derived from real children's toys under pure visual feedback with zero textual state or reward hints. Evaluating 10 frontier models across 22 reasoning configurations initially looks strong on static cues, yet collapses once active discovery is required: even GPT-6.2 Astra drops from 100.0% on L1 to 60.5% on L4, while six of ten models score below 15% on L4. Moreover, scaling test-time reasoning improves Information Use far more than Information Acquisition, and solved L4 tasks remain fragile across identical repeats. Together, these results pinpoint closing the perception-action loop as the central bottleneck -- frontier agents reason strongly over given scenes, yet still struggle to seek missing evidence, verify physical outcomes, and adapt reliably from feedback.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26065v1' target='_blank'>Bit-Exact INT8 Requantization with Sparse Corrections</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuntian Chen, Tianpei Lu, Jingjuan Yu, Yuxiang Luan, Jiaxin Zhang, Lu Huang, Zhanyong Tang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 07:40:10</h6>
+<p class='card-text'>Integer inference and proof compilers commonly implement requantization with a multiplier and a shift, but a deployed kernel may round a floating-point intermediate before producing the integer code. We give an exact test for when a single multiplier suffices. For accumulators of magnitude at most 2 to the power of 24, we prove that the stored multiplier needs at most one point correction per output threshold. An independent checker verifies the resulting integer map. A single multiply and shift suffices for 1,526 of 1,794 sampled channels in four ONNX classifiers. For 141 channels, even a real slope and offset fail; in 131 of these cases, three legal layer inputs prove impossibility. On the 3,925-image Imagenette validation split, replacing only stem requantization by exact rational scaling changes a unique winning class on 22 EfficientNet-Lite4 images and 95 MobileNetV2 images in ONNX Runtime. On MobileNetV2, the certified plan matches all 1.58 billion ONNX Runtime stem codes and differs from an OpenVINO CPU deployment at four codes. Our certified arithmetic reduces constraints by 20.2% on matched scalar circuits and 18.8% on a complete digit classifier, without an observed reduction in median Groth16 proving time.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26017v1' target='_blank'>Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yu Fu, Weizhi Wang, Che Jiang, Yuru Wang, Junlin Yang, Bowen Zhou, Kaiyan Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 06:59:39</h6>
+<p class='card-text'>In AI-train-AI, agents autonomously propose, implement, and evaluate machine learning solutions in a closed discovery loop. These experiments consume substantial resources and often fail or yield marginal gains. Under a limited budget, final solution quality depends on choosing when to refine or combine implementations and which candidates to build on. Trial-derived meta signals about improvement, failure, and cost can improve numerical source selection, yet their supporting evidence remains only partially used in experiment design. We introduce the Evidence-Driven Discovery Loop (EDL) to use these signals more fully by coupling evidence organization with operation-aware inspection and experiment construction. Its outer loop captures successful and failed trials, deterministically organizes implementations by algorithmic direction, and links modification intents to evaluated outcomes. Its inner agentic policy, Operation-aware Evidence Control (OEC), uses compact direction cards and operation-level meta signals to decide which histories and code to inspect. The acquired evidence jointly informs operations, source roles, modification plans, and execution allocations, which can be revised before commitment. Both levels serve final solution quality within a budget that accounts for decision and execution costs. Successful and failed attempts update the evidence available to later decisions, making trial and error cumulative without changing controller parameters. Experiments on machine learning engineering tasks show strong solution quality across three model backbones, and NatureBench Lite results extend the comparison to scientific algorithm development. Selected component interventions characterize organization, action control, and evidence acquisition. Further results cover nanoGPT optimizer development and EDL-guided Claude Code on AI4AI-Bench.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26010v1' target='_blank'>LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Ruichao Mao, Teng Guo, Zhihao Liao, Hanxiu Chen, Zhou Fang, Hao Wang, Binghui Dong, Kui Liu, Zhubin Gu, Xingmin Zhu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 06:54:46</h6>
+<p class='card-text'>Large language models are becoming personal agents that run everyday errands for one user over months. Such delegation requires inferring the unstated premises of a terse request from bills, messages, and conversations that span months; respecting the permission boundary of each channel; and deciding when to intervene proactively. We present LifeArcBench, a benchmark for personal agents in the Chinese everyday-services ecosystem. Agents act in an environment with transactional service ledgers, seven read-only connectors, and household long-term memory. Ten fictional personas in eight cities yield 600 consecutive episodes over 825 days, while each persona's searchable history grows from 9.2K to 166.8K tokens. Scoring is two-stage: deterministic code checks hard constraints, and a fine-tuned 4B option-judge scores the remaining semantics (86.33% accuracy, $κ=0.647$ on 300 doubly annotated trajectories). Across 12 models (7,200 trajectories) the best success rate is 78.00%. On 60 unprompted long-range episodes, a stronger BM25+dense retriever adds 11.7-15.0 points on two models, placing all past assistant conversations ($\le$60K tokens) in context lifts them to 56.7-75.0%, and handing over the 1-2 source records raises four representative models from 13.3-35.0% to 61.7-86.7%: the main bottleneck is proactive cross-domain query planning, followed by multi-constraint accounting. Models also diverge on pre-authorized direct handling, completing writes after consent, and proactive reminder timing.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26008v1' target='_blank'>LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zonghui Hua, Hao Su, Yuehao Huang, Jingke Wang, Xiaoman Wang, Yong Liu, Jiajun Lv</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 06:53:19</h6>
+<p class='card-text'>Image-goal visual navigation requires balancing fast reactive control with forward planning: end-to-end policies lack action verification, whereas generative world models incur high diffusion latency. We propose LARO (Look-Ahead and Roll-Out), a dual-mode world-action model that uses one latent world model to guide trajectory generation and evaluate candidates in real time. Look-Ahead predicts goal-conditioned future states and decodes a draft via inverse dynamics to guide diffusion sampling and fusion. Roll-Out masks the goal to predict all candidates' visual outcomes in one pass, then ranks them by similarity to the goal image. To avoid costly pixel reconstruction, we learn a compact latent space for navigation in two stages. Stage I combines spatiotemporal fusion, navigation supervision, and VGGT distillation to encode ego-motion and 3D geometry. Stage II freezes an encoder copy to provide stable future latent targets. LARO reaches 1.13/0.33 macro ATE/RPE across four real-world navigation datasets, 41.5% simulation and 86.7% zero-shot quadruped success rates with substantially fewer collisions, and 10 Hz onboard deployment.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.25839v1' target='_blank'>Avoiding Repeated Optimization in Conformal Inventory Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jize Li, Yihua Xu, Jiani He, Yan Lyu, You Lin, Shangjing Tang, Yidan Hu, Rubing Qiang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 03:49:05</h6>
+<p class='card-text'>Selecting an asymmetric conformal interval for inventory planning can be computationally redundant: a finite calibration pool maps many nominal tail allocations to the same residual ranks, interval paths, and ultimately controller inputs. We formalize when that redundancy can be reused without changing the original finite-grid selection. Endpoint groups candidates after their interval paths are constructed, whereas Rank-first groups complete residual-rank paths before constructing representative endpoints. Neither method treats matching intervals alone as sufficient; a rollout is shared only after the complete controller inputs agree, which preserves decisions and costs under deterministic control. We further certify generalized interval score (GIS) selection with label-specific weights, numerical exclusion bounds, and bitwise equality checks, thereby retaining the minimum, every minimizing label, and the prescribed tie-breaking winner under the stated conditions. In M5 replays, Endpoint reduces controller calls from 390 and 774 to 42, with process speedups of 2.55x and 3.28x; Rank-first is slower because path grouping adds overhead. Certified scoring is faster on the three larger M5 grids, whereas equality reuse is most useful in synthetic zero-penalty full ties. Shared-capacity experiments also show the limit of reuse: distinct supported intervals can produce different allocations. These are computational equivalence results, not new coverage guarantees, and the operational evidence remains simulation-based.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js'></script>
+</body>
+</html>
