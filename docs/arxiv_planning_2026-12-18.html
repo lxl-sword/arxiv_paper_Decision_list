@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>planning - 2026-12-18</title>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css' rel='stylesheet'>
+<link href='https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap' rel='stylesheet'>
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'>
+<style>
+body {
+font-family: 'Roboto', sans-serif;
+background-color: #f5f7fa;
+padding: 20px;
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.card-title {
+    font-weight: 700;
+}
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease-in-out;
+}
+</style>
+</head>
+<body>
+<div class='container'>
+<h1 class='text-center my-4'><i class='fas fa-book'></i>planning - 2026-12-18</h1>
+<div class='row'>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29441v1' target='_blank'>MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yiwei Lyu, Stefano Ambrogio, Ziyun Li, Anxhelo Diko, Honglak Lee, Todd C. Hollon, Chiao Liu, Barbara De Salvo, Jieyu Lin</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 18:59:45</h6>
+<p class='card-text'>Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated world-model inference prohibitively expensive. In this work, we introduce Multi-view Efficiency-Oriented World Model (MEO-WM), an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of multiple camera views using a computationally efficient predictor architecture. MEO-WM achieves approximately 6x lower predictor FLOPs than a naive three-view extension of V-JEPA-AC baseline, while requiring 2x less predictor computation than the original single-view V-JEPA-AC. Extensive experiments on both simulated and real-world robotic environments demonstrate that MEO-WM maintains strong planning accuracy and task success rates while reducing inference latency. Furthermore, we introduce Dynamic View Weighting (DVW), which adaptively adjusts the relative contributions of individual views to the planning objective to enable non-greedy, U-shaped manipulation trajectories without explicitly specified intermediate subgoals or hierarchical planning. Together, our results demonstrate that MEO-WM can simultaneously improve planning accuracy, computational efficiency, and task-solving capabilities for zero-shot robotic manipulation.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29424v1' target='_blank'>FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Qingle Liu, Chunyu Liu, Wenyi Li, Deyao Hong, Yong Yan, Kaicheng Yang, Kaituo Feng, Mingju Gao, Zheng Jiang, Yizhe Chi, Youjie Zheng, Zhikai Wang, Jinxi Li, Cheng Qian, Shulin Tian, Bingxiang He, Xiangyang Wang, Lang Feng, Siqi Zhong, Qiran Liu, Calvin Xiao, Kaisen Yang, Huan-ang Gao</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 18:58:00</h6>
+<p class='card-text'>Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization across creative narrative editing (Manus 2.0), exact restoration and Code2Video synthesis (GPT-6.3-astra), and balanced cross-tier execution (Gemini 4 Neon). Across the vast majority of evaluated agents, programmatic video creation consistently outpaces real-footage post-production and long-horizon cutting, revealing fine-grained spatiotemporal precision and sustained narrative control as the decisive bottlenecks ahead.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29342v1' target='_blank'>SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Hao Chen, Guodong Lv, Kewei Zhang, Wenbo Huang, Yintianrun Zhang, Daquan Zhou</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 18:34:37</h6>
+<p class='card-text'>While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature canonicalization and full-episode memory. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including $π_{0.5}$ fine-tuned on the same 3D re-rendered data). Across the LIBERO family, a 0.85B SwiftWAM outperforms all standard-trained pretrained models on natural-language paraphrasing without paraphrase augmentation (80.7%), matches or surpasses the 12.4B Fast-WAM across visual perturbation, relayout, and paraphrase suites, and reaches 97.1% on LIBERO-Para with SwiftWAM-Async. With full-episode history, a 55M-WM SwiftWAM reaches 66.4% on MIKASA-Robo-VLA hidden-cue tasks, outperforming the memory-augmented MME-VLA baseline (21.0%). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29329v1' target='_blank'>Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Danica Dillion, Beth Anne Helgason, Baihui Wang, Kurt Gray, Mirta Galesic</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 18:27:59</h6>
+<p class='card-text'>Do chatbots predict their users' moral beliefs more accurately when users confide in them more or feel better understood? We surveyed 586 chatbot users in Egypt, India, Kazakhstan, Mexico, Nigeria, and the United States. Across the six samples, 39% to 79% had sought personal advice from a chatbot, and 25% to 56% had told their chatbot something personal they had never told another person. The more often participants confided in their chatbot, the better understood they felt and the better they thought AI advice fit their culture. Although past work finds that AI values most resemble those of Western societies, participants in India felt AI advice fit their culture best and those in the U.S. felt it fit worst. Replies to identical questions varied more across participants' own chatbots than across repeated queries to a model given no personal information, and independent readers judged their chatbots' advice as more personalized. Yet neither feeling understood nor disclosure frequency reliably predicted how well chatbots modeled their users' beliefs. Participants' own chatbots predicted their moral judgments no better than a no-information baseline and less accurately than the average of other participants' answers to each question within the same country sample. Chatbot accuracy was not reliably higher for users who enabled memory or used their chatbot more often or for longer. One possible source of feeling understood is mind perception: participants who saw their chatbot as more capable of feeling (experience) or thinking and planning (agency) trusted it more, felt better understood, and saw AI advice as a better cultural fit. Attributions of at least some capacity for consciousness ranged from 38% (U.S.) to 95% (India). Our findings highlight a gap between the experience of alignment and AI's ability to accurately model human values.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29249v1' target='_blank'>Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuxiao Chen, Maximilian Igl, Peter Karkus, Alexander Naumann, Jef Packer, Bertrand Douillard, Michael Watson, Lan Feng, Boris Ivanovic, Marco Pavone</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 17:50:37</h6>
+<p class='card-text'>End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstrations rarely cover, and errors compound. Closed-loop training addresses this mismatch but remains rare for two reasons: scalable infrastructure is lacking, and the training recipe is tricky, especially for flow-matching (FM) action heads widely used by the strongest driving policies. We address both. First, we build a scalable, model-agnostic closed-loop training infrastructure, supporting the high throughput needed for post-training large end-to-end AV policies such as VLAs. Second, we show that strong FM policies can be post-trained effectively in closed loop, both with the policy-gradient method Flow-GRPO and with closed-loop supervised finetuning (CL-SFT). We then introduce Corrected Self-Distillation (CSD), a new CL-SFT recipe that constructs target for self-distillation. In particular, one variant derives the target from expert demonstration, and we name it Expert CSD (E-CSD). Another variant derives the target from customized rewards, and is named Reward CSD (R-CSD). R-CSD checks the policy's own plans against scene geometry and recorded actor futures, repairs or retargets failed plans, and distills the policy with them. In the AlpaSim simulator, R-CSD raises the average distance traveled per incident of Alpamayo 2 Edge, a strong base VLA policy, by 2.6$\times$ and improves the success rate in stop sign scenarios by 6$\times$ with less than 3% of the BC compute budget. The result shows that closed-loop training can unlock significant improvement even over strong base AV policies after BC plateaus.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29230v1' target='_blank'>Phase-specific evaluation of Virtual Preparation and Commissioning - Two industrial cases</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Anton Albo, Martin Fabian</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 17:40:45</h6>
+<p class='card-text'>When Virtual Commissioning (VC) is introduced in an implementation project for industrial production systems, the intended verification work needs to be considered together with the preparation of models and the delivery of the resulting digital assets. This broader virtual engineering work is referred to as Virtual Preparation and Commissioning (VPC). This paper examines two industrial projects at Volvo Cars to investigate how differences in these preparations relate to the outcome of VC. One project included virtual work from the earliest prestudy phase, with requirements for verification and model delivery in the procurement documents. In the other, the contractor introduced virtual testing after the available installation window was shortened. Project records and interviews are used to compare the performance of the respective setups, while VC Framework Levels describe the respective technical scope. Both projects met their shortened installation plans. However, the first project provided more complete verification reports and transferred models for purchaser reuse, whereas the second required further debugging after startup and left the models with the contractor. The comparison therefore considers what was achieved at production start together with the possibilities for continuing and improving the virtual approach after delivery for future projects. From these cases, the paper proposes a phase-specific requirement structure for further evaluation.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29191v1' target='_blank'>DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jai Bardhan, Elizaveta Isianova, Josef Sivic, Vladimir Petrik</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 17:21:22</h6>
+<p class='card-text'>Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world models generate video, but need tens of denoising steps per prediction, too many for a planner that compares thousands of candidates. We show that one network can be both a feature-space world model, for planning, and a video world model, for generation. First, we introduce DualWM, a video diffusion world model that also predicts the features of a vision foundation model (DINOv2) in its first denoising step, from the past frames and the candidate actions alone. These features capture the content and layout of the scene rather than its exact appearance, so a planner can compare the prediction directly with the goal image after a single denoising step, without generating the video. Second, we show that DualWM plans more accurately than three feature-space world models. On held-out DROID episodes, it reduces the error of the planned motion from 4.3 cm for the best of them to 2.6 cm, and it reaches the goal more often in closed loop, both in simulation and on a real robot. Third, we show that the network also generates better video than the same model trained for video alone, most clearly on the wrist camera, by feeding the predicted features back during generation.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29142v1' target='_blank'>EMCoP: Efficient Multi-Task Cooperative Perception</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Advait Gupta, Hasin Us Sami, Basak Guler, Hang Qiu, Srikanth Krishnamurthy, Amit Roy-Chowdhury</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 17:01:25</h6>
+<p class='card-text'>Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints. Existing cooperative perception methods often optimize sharing for individual perception tasks. However, agents need to run multiple tasks simultaneously to support safety-critical decisions such as path planning and obstacle avoidance. For instance, combining a surrounding object's position, its expected movement and road layout helps an agent plan a feasible path. A naive extension of state-of-the-art frameworks would be to exchange information for all tasks independently, imposing heavy strain on shared bandwidth. However, tasks can provide overlapping information: e.g., detection and segmentation can both indicate that a region is occupied. If either provides enough information to plan around it, sharing additional features from both may improve their separate predictions without improving the path. Motivated by this insight, we introduce EMCoP, an $\textbf{E}$fficient $\textbf{M}$ulti-task $\textbf{Co}$operative $\textbf{P}$erception framework that trains a single reinforcement-learning policy to consider all tasks together when deciding how much information each task should share in the current scene. By evaluating the decision space through its effect on the agent's planned path, the policy learns which combinations keep path errors and collisions low while minimizing communication. EMCoP further reduces communication by identifying recurring situations where recently received information remains sufficient. We evaluate EMCoP in cooperative driving on V2X-Sim. Extensive experiments demonstrate that EMCoP is able to reduce communication volume by up to 73% relative to full sharing, where every agent broadcasts all task information without selection.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29101v1' target='_blank'>Multi-Robot Pushing with Differential Drive Dynamics in Cluttered Scenes</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Tilman Burghoff, Christoph Scherer, Marc Toussaint, Wolfgang Hönig</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 16:40:23</h6>
+<p class='card-text'>Non-prehensile mobile manipulation is challenging, especially with non-holonomic robots. We plan motions for a team of differential drive robots to push an object in environments cluttered with obstacles. A central insight is that for fixed robot positions, the system kinematically behaves like a swerve-steering car, where each robot acts as a wheel and the robots' headings determine the center of rotation. Unlike a car, however, the robots can reposition themselves around the object. While this costs time, it enables sharper turns. A planner therefore has to decide when to push using an existing configuration and when to reconfigure. We propose an optimization-based planner that plans a sequence of arcs and reconfigurations. We propose constraints that avoid fixed time discretization and use a closed-form collision formulation, which enables long-horizon planning and pushing through narrow gaps. We show probabilistic completeness and that, empirically, our planner significantly outperforms the current state-of-the-art for holonomic robots and can compute effective solutions efficiently for the non-holonomic case. Additionally, we demonstrate that our model assumptions transfer successfully to the real world.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29091v1' target='_blank'>An AI-Based Simulator for Radiotherapy Plan Review Training: Development and International Validation Study</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Skylar S. Gay, Tucker J. Netherton, Angela Giselvania, J. Garin D. L. Linggo, Kartika Erida Brohet, Jeannete Parkes, Henriette Burger, Christoph Trauernicht, Nanette Joubert, Zhiqian H. Yu, Anuja Jhingran, Beth M. Beadle, Brent Parker, Chelsea Pinnix, Sanjay Shete, Carlos E. Cardenas, Planning Quality Consortium, Laurence E. Court</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 16:37:40</h6>
+<p class='card-text'>Purpose: Rising global demand for radiotherapy requires substantially more trained clinicians. However, traditional clinic-based education is difficult to scale because it relies on one-to-one supervision and coordinating busy clinical schedules, and may offer limited case diversity and delayed feedback. To address these challenges, we developed and evaluated a web-based, artificial intelligence (AI)-driven simulator for interactive, deliberate practice in radiotherapy plan-quality review.
+  Methods and Materials: In a two-phase educational study, the platform dynamically simulated suboptimal head and neck (HN) and gynecological (GYN) radiotherapy plans, which users reviewed and iteratively improved using natural-language directives. Phase 1 evaluated 16 local clinical physicists and radiation therapists over one week. Phase 2 enrolled 61 international radiation oncology residents over one month. The primary educational outcome was paired change in plan-review assessment scores from baseline to follow-up. Secondary outcomes included self-reported confidence and usability.
+  Results: Among users who completed training, local participants' mean scores increased by 17.5 percentage points for GYN and 6.3 for HN plans; the ten international participants who completed the required training improved by 9.5 points for GYN and 13.3 for HN. Confidence in recognizing and addressing deficiencies increased across all survey items. Network performance and competing clinical responsibilities limited longitudinal international participation, contributing to attrition.
+  Conclusions: An interactive, AI-driven simulator can provide accessible, low-stakes, feedback-rich deliberate practice in radiotherapy plan review, improving learner assessment performance and confidence across multidisciplinary and international cohorts.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29059v1' target='_blank'>The User Is Gone, the System Remains: Post-User Security and Digital Governance After Death</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Supriya Khadka, Dhiman Goswami, Sanchari Das</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 16:19:51</h6>
+<p class='card-text'>Digital systems continue to govern accounts, devices, data, and recovery channels after the account holder dies, even though security and privacy mechanisms are usually designed around a user who can authenticate, consent, recover access, object, or clarify intent. We introduce post-user security to describe the security and privacy problems that emerge when digital systems continue operating after the user can no longer act. To examine these problems in practice, we conducted an empirical content analysis of 800 Reddit posts about post-mortem digital privacy and security. We coded posts across eight dimensions: digital asset, actor requesting access, desired action, privacy tension, access barrier, policy gap, emotional context, and risk type, and analyzed relationships using descriptive statistics and bias-corrected Cramer's $V$. Our findings show that post-mortem digital privacy extends beyond social media memorialization and digital inheritance: phones and devices were the most common digital asset category (29.9%), socially connected actors made most claims (70.6%), and data loss was the dominant risk (49.1%). Reported governance gaps also spanned multiple institutional layers, including device access, absent legacy planning, unclear platform processes, fraud response, and legal uncertainty. Based on these findings, we derive a Post-Mortem Digital Governance Framework and apply it to policy design, showing how post-mortem governance can move toward purpose-limited, asset-specific, actor-sensitive, and context-aware mechanisms.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29043v1' target='_blank'>Modelling Templates: an open, object-oriented modelling language for engineers and agents</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Mehdi Tarkian</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 16:14:40</h6>
+<p class='card-text'>Product development rests on model descriptions owned by proprietary files and reachable only through vendor interfaces. Knowledge-based engineering, design optimisation and product lifecycle management have built considerable automation on these descriptions, but every integration remains an adapter to a model it cannot fully read. Agent harnesses, in which language models carry out engineering tasks through tools, are likely to become the next integration layer, and on closed models they only add adapters. This paper argues that the model description must change and introduces Modelling Templates (.mt), an open, object-oriented modelling language for engineering models with declarative classes, inheritance and replaceable components, typed ports with units, class libraries and synchronised views of one textual source. User-defined classes receive the same guarantees as library classes, connections are explicit and typed, the structure of a model can be analysed without execution, and changes are structured operations verified before review. In LOOM (Lab for Object-Oriented Modeling), the environment implementing .mt, a declared class becomes part of a knowledge graph and available to agents through the harness's contract tools, without curation or automation scripts. Instead of following a procedure written for one task, an agent plans a route through this graph for each request, and LOOM verifies every proposal before an engineer reviews it. The language is applied first to exact geometry and demonstrated in four cases from aerospace, automotive production, robotics and architecture, whose case models were written with general-purpose coding agents. Controlled comparisons and multidisciplinary use are left to subsequent papers.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28994v1' target='_blank'>Multiscale Metric Optimal Transport (MuMOT): scalable computation with certified cost accuracy for intrinsically low-dimensional distributions</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Mauro Maggioni</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 15:55:35</h6>
+<p class='card-text'>We study unregularized optimal transport between discrete measures on metric spaces, with particular attention to point clouds concentrated near low-dimensional sets. We introduce Multiscale Metric Optimal Transport (MuMOT), which uses transport plans and dual potentials on successive partitions to select pairs of cells and certify the cost of a feasible plan on the original atoms. For cost $ρ^p$, where $ρ$ is a metric and $p\ge1$, we bound the difference between the $p$th roots of the plan cost and the optimum by the primal--dual gap on the complete cell problem in the same units plus twice the sum of the marginal $L^p$ quantization errors. At fixed requested accuracy, we give conditions under which the cascade stops before the finest level with $O(N\log^2(2N))$ work and $O(N)$ storage, where $N$ is the total number of atoms. For squared Euclidean cost and two-sided quadratic bounds on the population dual slack, the expected squared $W_2$ error relative to the population plan is of the order of the marginal sampling error once the expected certified cost gap is at most of that order; we also derive a score that selects the product refinement with least Kullback--Leibler divergence to the entropic optimizer among the plans saved at successive levels, therefore tying MuMOT multiscale approximations to regularized entropic optimizers. In comparisons with CPU and GPU solvers across problem sizes and requested accuracies, MuMOT accounts for much of the high-accuracy portion of the empirical time--accuracy Pareto frontiers at fixed problem size. On the S-surface to Swiss roll transport problem with $2^{30}$ points per cloud, MuMOT++ certifies a relative cost gap of $8.49\times10^{-3}$ in $2.5$ hours on an Apple M3 Ultra, using $311$ GiB of peak resident memory.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28975v1' target='_blank'>Near-optimal PAC Learning for Low-rank MDPs</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Ruiquan Huang, Jiawen Cheng</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 15:49:42</h6>
+<p class='card-text'>Low-rank Markov decision processes (MDPs) provide a general framework for reinforcement learning in large or continuous state spaces with unknown representations. However, whether near-optimal sample complexity can be achieved using only a maximum-likelihood estimation (MLE) oracle and polynomial additional computation remains unclear. In this work, we resolve this question for probably approximately correct (PAC) learning with known per-step rewards in $[0,1]$. We propose an uncertainty marking algorithm for both time-homogeneous and time-inhomogeneous MDPs. Its exploration bonus controls the model error over a whole trajectory using the probability of at least one uncertainty mark. The algorithm uses MLE as its only optimization oracle, with bonus estimation and optimistic planning implemented in polynomial time using fitted-model evaluations and samples. We show that, with probability at least $1-δ$, our algorithm returns an $\varepsilon$-optimal policy using $\widetilde O(H^3dA\log|Θ|/\varepsilon^2)$ episodes in the homogeneous setting and $\widetilde O(H^4dA\log|Θ|/\varepsilon^2)$ episodes in the inhomogeneous setting, where $H$ is the horizon, $d$ is the rank, $A$ is the number of actions, and $Θ$ is the common finite realizable kernel class with $|Θ|\ge2$. Moreover, we establish lower bounds that match these rates up to logarithmic factors, showing that our algorithm achieves near-optimal PAC sample complexity in both settings. Finally, we evaluate a neural implementation on a synthetic continuous-state block MDP and on CartPole-v1.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28887v1' target='_blank'>Teaching Artificial Intelligence through Physical Robot Path Planning without Prior ROS Knowledge</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Fabricio Jailson Barth, Diego Pavan Soler, Rafael Corsi Ferrão</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 15:12:37</h6>
+<p class='card-text'>Teaching search algorithms through physical robots can help students connect AI concepts to real-world applications, but introducing robotics middleware such as ROS 2 often shifts the learning focus from AI to software integration. This paper presents and evaluates a path-planning activity for undergraduate Artificial Intelligence courses that enables students to experience realistic robotic navigation while avoiding the complexity of robotics middleware. Students implement an $A^{*}$ based path planner through a single Python interface integrated with an instructor-maintained ROS 2 infrastructure, allowing them to address authentic path-planning challenges, including partial observability, obstacle clearance, replanning, and trajectory smoothing, without interacting directly with ROS 2. We describe the design of the activity and report student perceptions of learning, workload, and the educational value of abstracting the robotics infrastructure, based on a questionnaire completed by 26 of 40 students (65\%) in a single course offering at one institution. Respondents generally perceived the approach as allowing them to focus on AI concepts while still engaging with important constraints of physical robotic systems.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28879v1' target='_blank'>Native-RUA: Learning to Use Robots Beyond Action Policies</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zidong Wang, Bolun Wang, Zile Wang, Runjia Qian, Guanjie Chen, Fan Xie, Xiaoyang Tang, Yaokun Li, Yuhan Zhou, Xingyu Lai, Zeyu Lu, Xiangyuan Xue, Fan Wu, Yunyi Li, Zexiang Liu, Fei Kang, Mengyin An, Yaohui Wang, Wanli Ouyang, Yang Liu, Yangguang Li</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 15:07:48</h6>
+<p class='card-text'>Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present \textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes. We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT. Native-RUA-9B achieves 51.3\% success on RoboDojo, 55.6\% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4\% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus. Physical dual-arm demonstrations show the runtime operating on calibrated hardware.
+  Keywords: Robot-use-agent, Agentic embodied intelligence.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28852v1' target='_blank'>Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zhenyu Gao, Yuanchang Liu, Cunjia Liu, Yunda Yan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 14:56:37</h6>
+<p class='card-text'>Robots often need to complete tasks as quickly as possible while respecting physical constraints. Several variants of model predictive path integral (MPPI) control encourage faster task completion indirectly by rewarding progress over a fixed time horizon. To optimise the time horizon explicitly, we propose Time-Optimal MPPI (TO-MPPI), a flexible extension to existing MPPI methods that introduces only one additional continuous decision variable. By jointly sampling the control sequence and the prediction timestep, TO-MPPI allows rollouts within the same update to span different time horizons while keeping the number of prediction steps fixed. A variational inference formulation yields shared importance weights for updating both variables. When the optimised timestep is shorter than the system's control period, an execution alignment step adapts the resulting plan for execution. Across three case studies involving autonomous racing, rocket landing and mobile robot navigation, timestep sampling reduces mean task completion time by 19-52% for standard MPPI and 19-44% for MPPI with progress costs, with modest computational overhead.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28845v1' target='_blank'>The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Saleh Sadeghi Gougheri, Wei Sun</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 14:52:52</h6>
+<p class='card-text'>Foundation models (FMs) introduce a paradigm shift from task-specific learning toward reusable representations that can be adapted across tasks, domains, and operating conditions. This survey provides a comprehensive review of the evolution of FMs from cross-domain learning to grid-native intelligence. The first part establishes the technical foundations of modern FMs, covering input representations, embeddings, backbone architectures, pretraining, fine-tuning, and inference-time adaptation. The second part examines their application and specialization in power systems, organizing power- and energy-domain studies into five categories: general language and multimodal FMs, general time-series FMs, energy-domain FMs, grid foundation models, and FM-enabled systems. The reviewed models are analyzed in terms of their architectures, data representations, training strategies, capabilities, and limitations. Drawing on 183 references, including 68 FM-related studies in power and energy systems, the survey introduces a structured evidence-grading framework to assess the transferability, generalization, and operational validation of representative models. The findings indicate that forecasting and steady-state network analysis are the most developed applications, while real-time control, inverter-dominated dynamics, protection, restoration, planning, and integrated cyber-physical reasoning remain underexplored. Cross-task generalization, physical feasibility, and operational validation also remain significant challenges. Finally, this survey presents an evaluation framework and a research roadmap toward multimodal, topology-aware, physics-grounded, and trustworthy grid-native intelligence.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28817v1' target='_blank'>ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma, Zhongjie Lao, Hongzhan Lin, Enqiao Lu, Guangyang Wu, Zeyu Liang, Meng Luo, Jinchang Zhang, Yanlin Li, Jixian Liu, Run Liu, Bolong Feng, Yi Zhang, Chongbin Yu, Wangbo Zhao, Lei Wang, Jun Cheng, Pengfei Zhou</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 14:40:56</h6>
+<p class='card-text'>How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28804v1' target='_blank'>SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zinan Liu, Zhaolin Men, Chengbo Yan, Qiutian Li, Yawei Li, Cheston Tan, Lin Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 14:36:32</h6>
+<p class='card-text'>World-action models (WAMs) enable robots to anticipate action outcomes but typically process closed-loop feedback in independent steps. This necessitates repeated image encoding and trajectory optimization, making frequent correction computationally expensive. By contrast, biological sensorimotor control efficiently combines sensory coding with internal prediction for adaptive behavior. Inspired by this, we propose SpikeWAM, a novel spiking world-action model for efficient goal-reaching under tight computational budgets. Our key idea is a coupled spiking forward-inverse architecture, where a goal-conditioned inverse module proposes an initial action sequence and a recurrent forward predictor evaluates candidates via independent latent rollouts. To refine these proposals, we introduce Spike Population Search (SPS), which leverages first-spike sampling and comparison-driven membrane updates to reoptimize the unexecuted plan over a shrinking horizon with a constant search budget. To minimize overhead, a training-free sigma-delta conversion of the frozen visual encoder enables incremental perception by reusing computation across observations. On four LeWM goal-reaching tasks, SpikeWAM achieves 95.8% to 100% success, outperforming the default LeWM planner by 10.0 to 31.0 percentage points while reducing imagined transitions by 43.9x and modelled energy by 581x (13.4 mJ per episode). On the multi-object OGBench-Scene, it exceeds a retrained LeWM by 8.3 points on goal-changing states at 443x lower energy. Under a ten-step observation delay, it maintains 92.8% to 93.6% success on PushT and Reacher, versus at most 9.6% and 50.8% without a world model. Project page: https://empactlab.github.io/SpikeWAM</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28727v1' target='_blank'>A reference-guided dose prediction method modeling trade-off variation: proof-of-concept study in prostate volumetric-modulated arc therapy</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Lin Ma, Huan Amanda Liu, Pragalv Karki, Andrew Foong, Mingli Chen, Weiguo Lu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 14:07:06</h6>
+<p class='card-text'>Reference-guided dose-volume histogram prediction can model trade-off variation using historical plans, but extending this concept to spatial dose distributions requires learning trade-off information from anatomy and dose images. We developed DeepTuning, in which a prior encoder processes contours to generate anatomical features and a population-average trade-off representation, while a posterior encoder processes contours and dose to derive a dose-specific representation. Their difference defines a reference-derived trade-off displacement that guides dose prediction for a new patient. The two-dimensional model was trained and evaluated on 99 prostate volumetric-modulated arc therapy cases, each with pro-conformal and pro-sparing plans. Feature displacements from one reference case guided predictions for 31 test patients. Posterior reconstruction evaluated feature learning, direct application assessed trade-off guidance, surface fitting to ground truth measured prediction accuracy, and reference-patch translations tested positional sensitivity. Posterior reconstruction achieved cohort-mean 2 mm/2% gamma passing rates of 96.8% and 96.1%. Direct application produced mean in-field rectum doses of 43.5 and 34.6 Gy for pro-conformal and pro-sparing guidance. Surface fitting improved 2 mm/2% gamma passing rates by 5.3% and 7.6% over the population-average baseline and reduced mean absolute errors in mean rectum dose from 2.4 to 1.6 Gy and from 4.2 to 1.3 Gy. DeepTuning learned useful trade-off information from spatial dose examples and guided patient-specific predictions. Dependence on absolute patient position was reduced but not eliminated, while dependence on relative anatomy is expected and motivates geometry-based reference matching.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28675v1' target='_blank'>Panode: World Exploration via Incremental Panoramic Node Generation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yajiao Xiong, Youyu Luan, Xiaoyu Zhou, Dingwei Xian, Yongtao Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 13:35:38</h6>
+<p class='card-text'>Generating explorable worlds from a single image is a foundational capability for interactive content creation. Existing methods mostly expand the world through perspective video generation, leading to error accumulation over long-range exploration. To address this, we present Panode, which recasts world exploration as sparse panoramic node generation. Instead of densely sampling frames, we build up the world from a sequence of panoramic nodes, each producing a full 360 observation. At each node, a generative model jointly completes the panoramic RGB and depth, yielding a geometry-consistent omnidirectional observation. The new RGB-D panorama is then lifted into a 3D Gaussian scene and refined via sliding-window optimization over recent nodes. For efficient exploration, we further design an active trajectory planner that chooses the next node by balancing exploration value against motion feasibility. By tightly coupling generation, reconstruction, and planning, Panode progressively expands a single image into a coherent, explorable world. Experiments demonstrate that Panode achieves strong generation quality and exploration efficiency.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28594v1' target='_blank'>SnookerBench: From Visual Perception to Physical Prediction</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zongze Du, Tianhua Gong, Jiuhe Shu, Hao Zhong, Haokai Zhang, Yu Bo, Mingyu Liu, Ke Liu, Hao Chen, Chunhua Shen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 13:01:28</h6>
+<p class='card-text'>Broadcast sports footage links visual observations to action outcomes, but camera cuts and occlusions complicate stroke-level supervision. We present SnookerBench, which converts snooker broadcasts into pre-strike observations and event-annotated reference routes through camera recognition, stroke alignment, and trajectory reconstruction. The stroke data contain 6,398 training examples and 256 evaluation examples, accompanied by a single-match camera-classification study. The benchmark distinguishes planning target and position choices from predicting motion paths and physical consistency, while diagnosing models through joint route responses. Evaluation of current models shows that precise start localization coexists with substantial stopping-position error, with a best model stopping MAE of 118.19 pixels. Thinking-enabled chain-of-thought SFT of a 27B model improves first-contact reference agreement but leaves substantial stopping error, motivating separate assessment of target-contact planning and whole-route physical prediction.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28590v1' target='_blank'>RoboForcing: Streaming Action-Conditioned World Models across Embodiments</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Runjia Qian, Yunhan Zhou, Fan Wu, Jiaxing Li, Fan Xie, Zile Wang, Guanjie Chen, Kai Zou, Yaokun Li, Zidong Wang, Jihai Zhang, Yunyi Li, Xingyu Lai, Bolun Wang, Zexiang Liu, Yuzhong Wu, Fei Kang, Mengyin An, Hua Xue, Boyi Jiang, Yaohui Wang, Yang Liu, Yangguang Li</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 13:00:36</h6>
+<p class='card-text'>Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoints onto the image plane using per-frame camera poses. We train a mixture-of-experts (MoE) diffusion transformer with 30B total parameters and 2.9B active parameters per token on 7,227 hours of videos. To enable efficient streaming generation, we combine block-causal training with consistency distillation, and further optimize the generator on its own rollouts using a higher-fidelity bidirectional model as the target distribution. We evaluate video prediction across human and robot interactions and measure action controllability on an egocentric human video benchmark. Across 99 held-out cases spanning human and robot interactions, our distilled 4-step generator outperforms its 40-step causal teacher by a median of 0.45 dB in PSNR. On our benchmark for egocentric human video generation, RoboForcing outperforms Cosmos3 Nano and Super, reducing the median hand keypoint error by 67.4% and 69.4%, respectively.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28582v1' target='_blank'>Decoupled Latent Dynamics for Reconstruction-Free World Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jiahua Ma, Qibin Hu, Yiran Qin, Xuyang Li, Wangxin Liu, Yulan Guo, Ruimao Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 12:55:59</h6>
+<p class='card-text'>JEPA-based latent world models enable efficient planning by predicting compact future representations without pixel-level reconstruction. However, existing approaches typically apply a uniform next-latent-state prediction mechanism to predictive factors with different temporal properties. This tends to favor globally predictive features at the expense of fine-grained spatial information, producing rollouts that remain globally coherent but are inaccurate in local geometry and spatial configuration. We propose DeWM (Decoupled Latent World Model), a reconstruction-free world model designed to organize the predictive factors into functionally distinct latent components and separately model their transitions according to their respective temporal properties. Specifically, DeWM functionally decomposes the predictive latent state into a task-state component and a spatial-detail component. The former captures smooth macroscopic task progression, whereas the latter preserves local geometric relations and event-sensitive spatial changes. Subsequently, DeWM introduces a component-specialized predictor comprising two separate latent velocity-field branches. The Task-State Evolution Branch places greater emphasis on velocity matching to capture smooth task evolution, whereas the Spatial-Detail Transition Branch prioritizes the accuracy of the integrated next state to preserve fine-grained spatial transitions. During deployment, this functional decomposition further enables configurable Event--Evolution Planning Modes, through which we can manually specify task-dependent preferences between fine-grained spatial fidelity and coherent task evolution without retraining. Experiments across navigation, manipulation, and continuous-control benchmarks show that DeWM improves spatially sensitive planning while maintaining competitive performance on general dynamics tasks.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28568v1' target='_blank'>What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Keisuke Watanabe</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 12:46:23</h6>
+<p class='card-text'>Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answer that had opened our page arrived with the tag and no referrer (20 of 20; exact 95% interval 83% to 100%). The tag is part of the link's address: a link copied out of the answer kept it (10 of 10), as did the link on a shared-chat page in the owner's browser (3 of 3). When we pasted a full address into the chat and asked for it back, the returned link carried the tag in 5 of 5 asks in each of three arms (48% to 100% each): pages ChatGPT's agent had requested eight days earlier, pages with no matching request from ChatGPT-User, OAI-SearchBot or GPTBot in the available CDN logs, and addresses that answer 404. The same address in our own message carried no tag. So a tagged visit was not sufficient on its own to establish that ChatGPT cited the page or that its agent requested it; and since anyone can add the tag, it does not establish that ChatGPT displayed the link either. In the same setup, clicks from Claude's web app carried neither tag nor referrer (0 of 20 and 0 of 15 in two runs), and clicks from Perplexity (10) and Gemini (9) carried a referrer and no tag. All results are counts from one site, one account per assistant, one automated browser and a few days, and are descriptive.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28528v1' target='_blank'>A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jin Li, Yijun Shen, Mingxi Huang, Boyao Yang, Jingheng Ma, Zhiwei Yu, Sen Cui, Changshui Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 12:24:06</h6>
+<p class='card-text'>Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert's action is almost entirely determined by the state. We propose A$^2$-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert's commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions during training, keeping the representation sensitive to them. Across seven Meta-World tasks, A$^2$-JEPA raises success on goals beyond expert trajectories from 23.9% to 71.9%, and its excitation strategy generalizes to other planners and world models.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28519v1' target='_blank'>CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Xin Wen, Jiahua Ma, Wangxin Liu, Ruimao Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 12:18:45</h6>
+<p class='card-text'>JEPA-based world models have emerged as a promising approach to visual planning by learning environment dynamics in latent space. However, translating predicted dynamics into control actions often relies on computationally expensive online planning, such as Model Predictive Control (MPC), limiting their applicability on resource-constrained platforms. In this work, we propose CoWM, a lightweight action-coherent world model that enables budget-adaptive planning by replacing iterative proposal-distribution optimization with learned action proposal generation and parallel future evaluation. CoWM integrates a flow-matching-based Action Head and an action-conditioned Latent Head within a shared diffusion transformer (DiT), promoting compatibility between generated actions and their predicted futures through shared representations and estimated-action inputs during training. To accommodate varying computational budgets, CoWM introduces a budget-adaptive inference framework with three modes, namely CoWM-Prediction for direct action execution, CoWM-Selection for parallel proposal evaluation and selection, and CoWM-Refinement for bounded gradient-based refinement. This framework enables flexible latency-quality trade-offs without retraining. We evaluate CoWM on eight visual-control tasks across four computing platforms. On the standard benchmark, CoWM-Selection achieves a mean success rate of 98.25% with only 10.65M parameters, while delivering a 2.87-9.23x speedup over LeFlow in decision latency across all four platforms.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28513v1' target='_blank'>Politics in Control Design: Elections, Courts, and a Bill of Rights for Redundant Feedback Loops</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Mehdi Heydari Shahna, Soyi Jung, Soohyun Park, Joongheon Kim, Jouni Mattila</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 12:14:51</h6>
+<p class='card-text'>Redundant controllers supply several candidate commands at every sample, and an arbitration rule decides which one is applied. This paper treats the rule as a form of government. An autocracy lets one controller command, a direct democracy takes a vote, a meritocracy weights the votes, and a constitutional form adds two institutions: a court, to which one losing command can appeal on a model of the plant, and a bill of rights, a certified admission check that keeps every ruler within the position and velocity limits. Three simulation studies with analysis plans fixed in advance compare these forms on a servo axis and a flexible drive with five controllers of different design. A court halves the tracking error of a direct democracy when its evidence is sound, and it becomes the largest source of error when a sensor fault corrupts the measurements that it shares with the controllers. A constitution with rules of evidence, which repair the velocity measurement, and with disqualification of faulty controllers is then compared with the best standalone controller of each of ten test conditions, selected in hindsight. The prespecified criterion, at least 5% less error in each of the eight conditions with faults and at most 5% more in the two without, both with 95\% confidence, is not met: it holds in five of the eight and in one of the two. Pooled over the conditions with faults, the constitution has 13\% less error than that controller; the gain is 24--26% on the flexible drive and 5--11% on the rigid servo under controller-output or velocity-sensor faults, and the loss is 5--6% on the rigid servo without faults or with an encoder offset. Replacing the election by a fixed incumbent with voting fallback under the same court costs 4%. The paper states which form of government is better under which conditions and when a single disturbance-observer controller is the simpler answer.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.28474v1' target='_blank'>Exact Input Coupling with Bounded Drift Residuals: Koopman Modeling and Control of Quadrotors</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chandan Kumar Sah, Jishnu Keshavan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 12:03:50</h6>
+<p class='card-text'>Koopman methods enable linear control of nonlinear robotic systems. However, exact finite-dimensional models remain rare, and the existing analytical quadrotor lift (KQ-LMPC~\cite{rajkumar2025real}) relies on a truncated expansion valid only at small body rates. We prove that no finite-dimensional observable space containing an attitude entry is invariant under the rigid-body drift. In contrast, the thrust and torque input generators admit exact finite-dimensional bilinear representations with constant input matrices that are valid at arbitrary attitudes. This distinction motivates a construction that captures the input coupling exactly while confining approximation to the drift. We construct a $109$-dimensional bilinear Koopman model that closes the complete quadratic dictionary on SE(3), and prove that exactly $15$ additional spin-two observables are necessary and sufficient for thrust closure. The resulting drift residual is input-independent, vanishes on the physical coordinates, and admits an explicit bound in terms of body rate and translational speed. This bound yields a tracking guarantee for any controller that is input-to-state stable with respect to the lifted model. When expressed relative to a planned maneuver, the same model has a residual that depends only on deviations from the plan. In simulation, bilinear MPC tracks six aggressive trajectories (up to $4.5\,\mathrm{m/s}$, $59^\circ$ tilt, and $5\,\mathrm{rad/s}$) with errors within $0.61\,\mathrm{cm}$ of those obtained using nonlinear MPC with the exact plant, whereas an existing analytical Koopman MPC degrades or diverges. Hardware experiments demonstrate onboard operation at $100\,\mathrm{Hz}$ with tracking performance comparable to nonlinear MPC, while the maneuver-relative model enables a $360^\circ$ flip at $18\,\mathrm{rad/s}$.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js'></script>
+</body>
+</html>
