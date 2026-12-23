@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>multi-agent - 2026-12-23</title>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css' rel='stylesheet'>
+<link href='https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap' rel='stylesheet'>
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'>
+<style>
+body {
+font-family: 'Roboto', sans-serif;
+background-color: #f5f7fa;
+padding: 20px;
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.card-title {
+    font-weight: 700;
+}
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease-in-out;
+}
+</style>
+</head>
+<body>
+<div class='container'>
+<h1 class='text-center my-4'><i class='fas fa-book'></i>multi-agent - 2026-12-23</h1>
+<div class='row'>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.37736v1' target='_blank'>Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Robin Courant, Vicky Kalogeiton, Iasonas Kokkinos</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-22 18:58:03</h6>
+<p class='card-text'>Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both agents operate in this space, which is learned from single-human motion data. The same representation enables us to generate synthetic interaction demonstrations through centralized trajectory optimization in the joint latent action space of the two agents, and use these demonstrations to bootstrap online RL. Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.36191v1' target='_blank'>SwarmZoo: A Diagnostic Benchmark for Multi-Agent HPC Job Scheduling</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Hongwei Jin, Krishnan Raghavan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-22 03:19:54</h6>
+<p class='card-text'>Several dispatchers can shorten a job's turnaround time by choosing what to run, where to run it, or how to avoid competing for the same job. An aggregate score cannot distinguish these effects. We introduce SwarmZoo, nine PettingZoo environments that add one mechanism at a time: job ordering, heterogeneous routing, simultaneous dispatch, owned and shared clusters, failures, partial visibility, and self-interested job ownership. The environments share a simulation core with a configurable conflict resolver. Tests compare rewards when failures are disabled and observations and masks when full visibility is restored under matched settings. SwarmZoo-Bench compares heuristics, a decentralized coordination protocol, multi-agent reinforcement learning (MARL), and zero-shot large language model (LLM) agents. It records what each method can observe and replays time-limited solver schedules as references. Identical deterministic dispatchers can lose to random choice because they keep claiming the same job, both on synthetic workloads and on three replayed Parallel Workloads Archive traces. Arbitration accounts for most of the protocol's gain on four shared clusters at moderate load. Under congestion, how agents rank job--cluster pairs also matters. Whether hiding part of the queue helps an uncoordinated rule depends on how correlated its agents' choices are. On all seven multi-agent workloads, two PPO variants have mean turnaround within about 0.6 ticks of random choice. Five times as much training on two workloads does not lower their final sampled means. Three locally served LLMs have higher turnaround than random on both workloads tested and take 0.2--7.6 seconds per tick in a separate latency test. SwarmZoo is a reproducible testbed for locating which mechanism drives a scheduling gain and where learning could add value.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.35837v1' target='_blank'>MARVEL: Safe and Resilient Multi-Agent Reinforcement Learning under Actuator-Side Attacks</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Keshawn Smith, Mohamadamin Rajabinezhad, Shan Zuo</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-21 20:51:34</h6>
+<p class='card-text'>Multi-agent reinforcement learning (MARL) enables cooperative decision-making in connected autonomous vehicles (CAVs), yet ensuring safety under actuator-side corruptions remains challenging. While recent advances in safe reinforcement learning integrate control barrier function (CBF)-based safety filtering and reward shaping to encourage policies to internalize safety constraints, extending this paradigm to address resilience against actuator-side attacks remains largely unexplored. We propose MARVEL, a unified framework for resilience-aware cooperative learning and control that integrates attack-resilient control barrier functions (AR-CBFs) into MARL training. MARVEL combines attack-resilient safety filtering with resilience-aware reward shaping to minimize corrective interventions and preserve future maneuver feasibility, encouraging policies to internalize both safety and resilience objectives. Preliminary CARLA highway experiments using only a nominal CBF-QP at runtime suggest that MARVEL reduces collision rates under attack from 18% to 4% and recovery time by 65% compared with filter-only training, while reducing training-time filter interventions from 28.4% to 11.3%. Physical validation on cooperative F1TENTH vehicles is planned.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.34458v1' target='_blank'>Scaling SDN Control Planes with Multi-Agent Reinforcement Learning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Deepali Bhanushali, Aakansha Nagwani, Annie Rathore, Sri Krishna Aditya Mopidevi</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-21 10:16:47</h6>
+<p class='card-text'>Modern Wide-Area Software-Defined Networks (WAN-SDNs) face critical challenges regarding scalability, control-plane propagation latency, and single-points-of-failure due to their reliance on centralized control architectures. While logically distributed SDN controllers mitigate structural vulnerabilities, existing static or heuristic-based controller load-balancing and inter-domain routing protocols cannot adapt to highly dynamic, asymmetric traffic demands. This paper presents an Intelligent, Distributed Control Plane framework driven by Multi-Agent Reinforcement Learning (MARL). In the proposed architecture, each distributed SDN controller operates as an autonomous deep Q-learning agent that continuously monitors local domain topologies and dynamically optimizes flow-rule allocations with neighboring controllers. To mitigate inter-controller communication overhead and control-channel flooding, we implement an Independent Double Deep Q-Network (IDDQN) variant augmented with a spatially discounted global reward function, explicitly preventing localized routing loops and policy divergence. We emulate our architecture on the Mininet platform utilizing the standard Internet2 topology. Empirical results demonstrate that our MARL-driven framework reduces average flow-setup latency by up to 28\%, enhances network throughput by 19\%, and accelerates fault-recovery times by 41\% compared to legacy centralized control models, static distributed routing benchmarks, and standard MARL baselines, presenting a resilient, self-optimizing control topology for next-generation distributed networks.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.32893v1' target='_blank'>SwiftDSR: Large Language Model Policy Learning for Efficient Distribution System Service Restoration</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chenghao Yang, Heqing Huang, Yuzhang Lin, Sai Qian Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-20 05:45:05</h6>
+<p class='card-text'>Post-disaster distribution system restoration (DSR) requires coordinated repair crew (RC) dispatch, mobile power source (MPS) deployment, and network switching. Multi-period mixed-integer linear programming (MILP) captures these coupled decisions, but its computational cost limits timely dispatch on larger feeders. To address this challenge, SwiftDSR, an optimization-guided large language model (LLM) policy for multi-resource restoration, is proposed in this paper. Dispatch actions are generated through a unified structured command language. The policy is initialized by supervised fine-tuning (SFT) on offline MILP demonstrations and refined through closed-loop reinforcement learning (RL) with physical simulation feedback. At deployment, commands can be generated and validated at each decision period without solving an online mathematical program. Test results on the IEEE 13-, 33-, and 123-node feeders show that the proposed SwiftDSR can generate dispatch decisions within seconds to minutes, much faster than an MILP which often cannot find an optimal solution within hours. In addition, it is also shown that the SwiftDSR finds more effective restoration strategies than time-limited MILP and existing multi-agent reinforcement learning (MARL) frameworks, while maintaining a low voltage violation rate.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.32677v1' target='_blank'>IMP-act: JAX-Accelerated Multi-Agent Reinforcement Learning Benchmarks for Scaling Infrastructure Management Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Daniel Hettegger, Prateek Bhustali, Pablo G. Morato, Ziead Metwally, Daniel Koutas, Giacomo Arcieri, Nandar Hlaing, Ashmita Bhattacharya, Daniel Straub, Konstantinos G. Papakonstantinou, Charalampos P. Andriotis</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-20 00:08:47</h6>
+<p class='card-text'>Infrastructure management planning (IMP) poses significant challenges for multi-agent reinforcement learning (MARL) due to the complexity of system-level interactions among components, large-scale decision domains, and global signals in objectives and constraints. Existing MARL environments rarely capture all these aspects systematically at the scale necessary for real-world implementation. To address this gap, we introduce IMP-act, a suite of multi-agent environments that model the interaction between maintenance actions and traffic dynamics in multi-component transportation networks under global budget constraints. Implemented in JAX, our environments achieve up to 90x speedup in training time compared to their equivalent NumPy/PyTorch implementations, enabling efficient experimentation at scale. We leverage this computational efficiency to benchmark state-of-the-art MARL algorithms against expert-based heuristic baselines in environments with up to 178 agents. Our results show that MARL methods can outperform the heuristic baselines, especially when agents need to coordinate maintenance actions under finite budgets. However, as the environment size increases, MARL algorithms exhibit greater performance variability and sometimes converge to suboptimal policies. To further examine the limitations exhibited by MARL policies, we introduce a budget-aware action-selection strategy that prioritizes local maintenance actions when the cost of a proposed joint action exceeds the available global budget. This budget-aware policy generally results in higher expected returns compared to the evaluated MARL policies, underscoring remaining challenges and the need for methodological advances in multi-agent learning, particularly under global constraints and network-wide interdependencies. The IMP-act benchmark suite is publicly available at https://github.com/AI-for-Infrastructure-Management/imp-act.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.32670v1' target='_blank'>Multi-Agent Reinforcement Learning for MLIR Compiler Optimization</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Prakanth Thilakaraj, Gihan R. Mudalige</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-19 23:50:50</h6>
+<p class='card-text'>Machine learning-guided compiler optimization has gained increasing attention as an alternative to manually designed heuristics for exploring larger and hardware-dependent optimization spaces. While reinforcement learning (RL) has been explored for individual compiler optimization problems, existing approaches largely formulate optimization decisions independently or within a single optimization space. In this paper, we introduce MARLIR, a new cooperative multi-agent reinforcement learning (MARL) formulation of compiler auto-tuning for MLIR-based compiler pipelines. MARLIR represents the compiler intermediate representation as a graph that captures control-flow and data-flow and uses a GNN to extract its features, which is then used by reinforcement learning agents to predict compiler optimization configurations. Different agent policies can be used for different classes of optimization problems, while a shared critic uses information from the wider program to guide training. The predicted configurations are applied through the compiler's existing transformation mechanisms and then compiled and executed. The measured execution time then directs the reward for training agents. The formulation supports multiple sequential optimization levels, specifically targeting MLIR's lowering pipeline. MARLIR is instantiated in the IREE compiler for tile-configuration prediction of contraction and convolution operations. Separate policies predict structure of the tiles for these operation classes, which are then materialized as IREE transform-dialect tuning specifications. Evaluation on machine learning workloads including AlexNet, VGG16, and ResNet18 demonstrates an end-to-end runtime improvement of up to 2.05x and 1.82x over IREE's baseline compiler configuration on CPUs and GPUs.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.31847v1' target='_blank'>Hierarchical Gradient-Informed Reinforcement Learning for Scalable and Partially Observable Dynamic Resource Allocation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yanchen Zhu, Qiongyan Wang, Songxin Lei, Fugee Tsung, Lei Li, Yuxuan Liang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-19 02:30:18</h6>
+<p class='card-text'>Dynamic resource allocation problems (DRAPs) arise in critical domains such as transportation and energy management, and pose significant challenges in scalability and partial observability when formulated as large-scale multi-agent decision-making tasks. We propose \textbf{Hierarchical Gradient-Informed Reinforcement Learning (HGRL)}, a unified framework that integrates hierarchical multi-agent reinforcement learning with a Global Demand Inference Network (GDI-Net). HGRL decomposes DRAPs into multi-scale subproblems to enable scalable coordination across large environments, while GDI-Net mitigates partial observability by inferring global demand patterns and gradient-informed decision signals from local observations. By jointly structuring both agent coordination and decision signals, HGRL achieves robust performance across different MARL backbones. Experiments on synthetic and real-world traffic and crowd flow datasets demonstrate that HGRL consistently outperforms strong baselines, with substantial improvements in demand coverage and transportation efficiency, and maintains stable performance as the number of agents and environment scale increase.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.30298v1' target='_blank'>Multi-Agent Tsallis Actor-Critic for Autonomous Vehicle Fleet Coordination on Road Graph Networks</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Geunje Cheon, Junseok Kim, Gunmin Lee, Subin Shin, Jeongho Park, Jaewon Lee, Hyeokjin Kwon, Songhwai Oh</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-18 08:31:23</h6>
+<p class='card-text'>We introduce the multi-vehicle road graph delivery problem, aimed at solving real-time delivery tasks using autonomous vehicle fleets. Our approach utilizes road graph representations to accurately capture the characteristics of urban road networks. To address this problem efficiently, we propose a multi-agent reinforcement learning (MARL) framework incorporating an attention-based state encoder, which effectively encodes the road network structure and package information. Our modified implementation of a multi-agent Tsallis actor-critic (MATAC) algorithm, combined with the state encoder, is trained to collaboratively minimize delivery makespan using individualized rewards that encourage cooperative vehicle routing behaviors. Experimental results on multiple benchmark maps demonstrate that our algorithm significantly reduces the makespan more than heuristic approaches, while achieving inference times much faster than an exact optimization method with competitive solution quality. These results highlight the applicability of our method for large-scale real-time delivery scenarios involving autonomous vehicles.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.29267v1' target='_blank'>MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chuye Hong, Qiayuan Liao, Koushil Sreenath</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-17 17:57:48</h6>
+<p class='card-text'>Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team's policies by backpropagation through time (BPTT) through the model's autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates' exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.26895v1' target='_blank'>Constrained Multi-Agent Reinforcement Learning for Airborne Separation Assurance in Free Flight</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Arsyi Aziz, Jan Groot, Alex Zongo, Peng Wei</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-16 16:25:22</h6>
+<p class='card-text'>Free flight can support more flexible and efficient aircraft trajectories, but requires aircraft to maintain safe separation in dense and dynamic airborne traffic. This paper investigates whether multi-agent reinforcement learning (MARL) can learn such behavior across diverse multi-aircraft encounters. To this end, we develop an end-to-end constrained MARL framework for three-dimensional decentralized autonomous flight. We formulate separation assurance as a constrained Markov decision process (CMDP) with soft constraints and train the policy using PPO-Lagrangian. A cross-attention network parameterizes the policy to generate heading, speed, and altitude advisories in a continuous action space. To promote generalization, training scenarios were randomized across traffic patterns, aircraft initial conditions, and conflict geometries. The learned policies were evaluated both within the training distribution and on a separate suite of 84 evaluation episodes. Across these environments, the conflict-constrained policies achieved high flight-completion rates and relatively low conflict rates. On the evaluation suite, these policies achieved lower conflict rates and lower or comparable loss-of-separation rates than the geometric Modified Voltage Potential (MVP) method. However, MVP maintained greater separation during loss-of-separation events, with shallower incursions. These results indicate that MARL can learn effective free-flight behavior, although further improvement in separation robustness is necessary before safety-critical deployment.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.25117v1' target='_blank'>World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Taoyuan Yu, Kui Wang, Jian Zhong, Zongdian Li, Tao Yu, Chen Chen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-15 18:52:45</h6>
+<p class='card-text'>Autonomous electric vehicles (AVs) offer zero dispatch delay for rapid critical load restoration during distribution outages. However, the dispatcher must operate under telemetry packet loss and delay while contending with reduced vehicle mobility from traffic signals darkened by outages and operational design domain (ODD) limits. We formulate AV dispatch on a coupled power, road, and fleet system as a partially observable Markov decision process (POMDP) and propose a world model planner grounded in network physics. A recurrent state-space model (RSSM) trained on logged episodes samples belief particles of the hidden system states from lossy telemetry. Candidate plans are scored across particles using a single step of network physics plus the continuation value from complete-information mixed-integer linear programming (MILP), while a trust region retains an expected-state MILP anchor unless most particles favor switching. On a coupled IEEE 33-bus and Sioux Falls testbed, the planner reduces weighted energy not served (wENS) by 52.9 kWh, or 14.7\%, compared with rolling MILP on stale telemetry, outperforms learned filtering and recurrent multi-agent reinforcement learning (MARL), closes 56\% of the gap to a complete-information oracle, and transfers to an IEEE 69-bus system without retuning. Further diagnostics confirm that physical plan scoring restores true decision rankings where purely neural value estimates rank nearly at random.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.25046v1' target='_blank'>Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Fabian Konstantinidis, Moritz Sackmann, Ulrich Hofmann, Christoph Stiller</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-15 18:25:18</h6>
+<p class='card-text'>Modeling the driving behavior of traffic participants in highly interactive traffic situations, such as roundabouts, poses a significant challenge due to the complex interactions and the variety of traffic situations. To address this task, we propose a combination of graph-based representations of the environment with MARL. By utilizing a graph-based representation of the local environment of each vehicle, our approach efficiently accounts for road structures and a varying number of surrounding vehicles interacting with each other. Building upon this representation, MARL enables us to learn a driving policy based on a minimal set of principles: drivers want to move along the road while avoiding collisions and maintaining comfortable accelerations. Sharing the learned policy among all agents allows us to leverage PPO, a policy gradient RL algorithm. To evaluate our proposed model, we conduct experiments in a roundabout scenario from the INTERACTION dataset and compare it to a model learned via BC. The results demonstrate that our proposed model is capable of maneuvering through dense traffic, indicating that our graph-based representation is well suitable for modeling and understanding complex road layouts and interactions between agents.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.25028v1' target='_blank'>Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in Roundabout Scenarios</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Fabian Konstantinidis, Moritz Sackmann, Oliver De Candido, Ulrich Hofmann, Jörn Thielecke, Wolfgang Utschick</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-15 18:16:01</h6>
+<p class='card-text'>Modeling other drivers' behavior in highly interactive traffic situations, such as roundabouts, is a challenging task. We address this task using a MARL approach that learns a driving policy based on a minimal set of assumptions: drivers want to move forward and avoid collisions while maintaining low accelerations. Each agent's actions depend only on his observation of the local environment; no explicit communication between agents is possible. In order to teach the agents to safely interact with each other, and for example, respect right-of-way rules, we use parameter sharing: During training all vehicles are controlled by the same policy and the aggregated experiences are used to improve the policy. Moreover, parameter sharing enables us to use the efficient SAC algorithm for training. The approach is evaluated in a roundabout setting with different traffic densities. Furthermore, the ability of the model to generalize is assessed in an untrained roundabout. In both settings, success rates above 97% demonstrate that a safe and transferable policy is learned.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.21466v1' target='_blank'>MARL-CD: Cooperative Multi-Agent Reinforcement Learning for Causal Discovery</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuan Le</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-14 04:28:41</h6>
+<p class='card-text'>Score-based causal discovery from observational data seeks a directed acyclic graph (DAG) minimizing a regularized goodness-of-fit score over a super-exponential search space. Existing single-agent reinforcement learning (RL) methods face sharp trade-offs: one-shot graph decoders (RL-BIC) suffer from $O(d^2)$ credit assignment and wasted cyclic evaluations; ordering-based policies (CORL) incur $O(d^3)$ autoregressive decoding over complete super-DAGs; and stateless continuous policy gradients (ALIAS) sacrifice data conditioning, node-level credit assignment, and matched-budget efficiency. We introduce MARL-CD, a cooperative multi-agent RL framework casting DAG discovery as a variable-level Markov game on the strict DAG manifold $\mathbb{D}_d$. Assigning one parameter-shared agent per variable with complete 1-step operators (Add, Delete, Reverse, No-Op), MARL-CD guarantees 100% acyclicity at every step via Two-Phase Conflict-Resolved DAG Coordination, replaces soft matrix-exponential penalties with exact reachability masking, and enables node-level credit assignment via exact/counterfactual BIC decomposition and potential-inspired shaping. A permutation-equivariant, shared-graph CTDE architecture combining observational priors, a Transformer encoder, and BidirectionalDynamicGCN is trained with MAPPO, Boltzmann elite warm-starts, topological macro-relocation (OrdElite), and GMM-rectified distillation. Across nine linear ($d=12,30$), nonlinear (QR/GPR), and Sachs benchmarks over 50 seeds against 13 baselines from six paradigms, MARL-CD cuts SHD by 4x-14x over RL-BIC (3.6x-9.2x in full-budget audits at ~20x fewer evals), matches or outperforms CORL-2 on 8/9 benchmarks (up to 7.2x fewer evals), beats 2026 foundation models on 8/9 benchmarks ($p<10^{-7}$) with 100% valid DAGs, and outperforms ALIAS on 6/6 10-12 node and Sachs tasks under matched budgets.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.18577v1' target='_blank'>Coordinating RL Agents through Scalable Inference-Time Search</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Daniel Rajaonarivonivelomanantsoa, Oussama Hidaoui, Refiloe Shabe, Noah De Nicola, Claude Formanek, Ruan de Kock, Sasha Abramowitz, Omayma Mahjoub, Arnol Fokam, Simon Du Toit, Asim Osman, Siddarth Singh, Ulrich Mbou Sob, Willie Brink, Arnu Pretorius, Felix Chalumeau</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-11 14:25:58</h6>
+<p class='card-text'>Multi-Agent Reinforcement Learning (MARL) is a powerful approach to large-scale systems control, such as power grids and traffic networks, where dozens to hundreds of agents must coordinate effectively. Furthermore, such systems often operate in digital or simulated settings, which allows for inference-time search to significantly improve upon zero-shot performance. A current leading approach in this setting is COMPASS, which builds a continuous family of policies conditioned on latent vectors that can be efficiently searched at test time, but requires all agents to share a single latent vector, limiting the space of reachable joint policies. We introduce ATLAS, a simple extension in which each agent conditions on its own latent vector while still optimising a joint objective. This expands the searchable policy space at negligible computational cost and requires no additional training. ATLAS consistently sets a new state-of-the-art on a benchmark of 14 scenarios across three environments, scaling to teams of up to 200 agents, widely out of distribution. Crucially, its lead sharpens with team size and compute, reaching up to a 45% performance gain at scale.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.17761v1' target='_blank'>Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Milad Farjadnasab, Shahin Sirouspour</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-10 23:05:36</h6>
+<p class='card-text'>Deploying heterogeneous multi-agent systems in dynamic, unknown environments poses significant coordination challenges, particularly when global state information is unavailable and communication is intermittent. Traditional map-based and synchronous coordination methods are inherently fragile in these settings, often failing when moving obstacles corrupt occupancy grids or variable task execution times disrupt step-by-step planning. To bridge this gap, we introduce the Memory-augmented Asynchronous Class-based Multi-Agent Transformer (MACMAT) framework, a decentralized architecture for mapless, target-driven navigation of heterogeneous robotic teams via multi-agent reinforcement learning (MARL). To balance sample efficiency with specialized behavior, MACMAT uses a hybrid parameter-sharing paradigm, pairing a shared neural network backbone for state estimation with class-specific action heads for heterogeneous decision-making. Agents achieve asynchronous coordination by learning to select high-level, temporally extended macro-actions (egocentric navigational waypoints) that advance the team objective. Within this framework, we investigate two primary MARL strategies: decentralized training, where agents act as independent learners optimizing local policies, and centralized training, which uses a transformer-based graph attention network to integrate peer state estimates. We also evaluate different memory architectures--Continuous-Time, Discrete-Time, and Mixed-Memory Recurrent Neural Networks (RNNs)--for handling the variable temporal gaps inherent in asynchronous execution. Evaluated in simulated search and rescue missions with severe communication loss, localization failures, and dynamic obstacles, our framework demonstrates high task reliability, temporal efficiency, and zero-shot adaptability to novel environment scales and team compositions.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.16236v1' target='_blank'>Zero-Shot Multi-Agent Graph Reinforcement Learning for Distributed Active Voltage Control</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chijioke Eze, Antonello Monti</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-10 06:57:36</h6>
+<p class='card-text'>Multi-agent reinforcement learning (MARL) has emerged as a promising approach to active voltage control in distribution networks, with controllable devices (e.g. photovoltaic inverters) treated as agents that keep voltages within limits. However, existing distributed policies are trained and evaluated on one network, so each new network needs its own simulator and training. A graph policy that observes only an agent's control zone could avoid this through zero-shot transfer, since it runs on any network. Yet running on a network does not mean controlling it. Through controlled experiments, we trace transfer failures not to the networks' structure but to quantities whose scale differs between them: the observations, the action range, and the loading relative to inverter capacity. To address these failures, we propose ZeMAG, an inductive graph policy that observes each zone relative to its own references and acts at its training action range. For transfers with excessive commands, which heavier loading can cause, we add a model-free self-calibrating action gain that scales commands down using online voltage feedback and improves every such transfer in our experiments. We evaluate ZeMAG on the 33-, 141-, and 322-bus networks, with 6 to 38 agents. It matches or exceeds state-of-the-art MARL methods on its training network and transfers zero-shot in all six directions. In both directions between the 141- and 322-bus networks, the transferred policy regulates voltage as well as or better than every baseline trained on the target network.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.15094v1' target='_blank'>A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Qi Xiang, Mingsheng Fu, Liwei Huang, Naizhuo Zeng, Hong Qu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 14:52:07</h6>
+<p class='card-text'>Parameter sharing (PS) is widely used in multi-agent reinforcement learning (MARL). However, PS couples different agent-wise optimization processes by forcing heterogeneous gradients to update the same parameters, which can induce conflicting optimization interference and suboptimal learning. In this paper, we analyze gradient conflicts in MARL and reveal key structural patterns: conflicts are localized across layers and tensors, conflict-prone regions dynamically change during training, and full-network aggregation can obscure fine-grained interference. Motivated by these observations, we propose AL-GCM-MARL, a general structure-aware gradient conflict mitigation framework that exploits conflict structures through adaptive layer localization and tensor-level conflict resolution. The framework is compatible with different conflict resolution operators, and applicable to both value-decomposition and policy-gradient MARL methods. Extensive experiments demonstrate that AL-GCM-MARL consistently improves cooperative performance across diverse MARL backbones, while preserving PS parameter efficiency without additional agent-specific parameters.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.14874v1' target='_blank'>ACES: Adaptive Cooperative Coevolution via Search Decomposition for Multi-Agent Reinforcement Learning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Haoxu Wang, Ming-Chu Yang, Feng-Feng Wei, Yingjie Wang, Wei-Neng Chen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 12:18:04</h6>
+<p class='card-text'>Integrating multi-agent reinforcement learning (MARL) with evolutionary algorithms (EAs) offers a promising approach to cooperative policy optimization. However, existing methods maintain a fixed full-team search scope throughout training, failing to leverage the value estimates from MARL to organize evolutionary search and overlooking nonuniform coupling among agent policies. This fixed setup entangles weakly coupled policies in redundant joint optimization, exacerbating evolutionary search inefficiency in the high-dimensional joint policy space. Meanwhile, coupling-unaware evolutionary updates under such a paradigm can disrupt established coordination among strongly coupled policies, hindering EAs from generating high-quality policies for MARL training. To address these issues, we propose Adaptive Cooperative Coevolution via Search Decomposition (ACES). By estimating dynamic search coupling among agent policies from the centralized critic, ACES adaptively decomposes full-team evolutionary search into coupling-aligned group-level subproblems, enabling more effective search in the high-dimensional joint policy space. Building on this decomposition, ACES casts each resulting group as the unit of cooperative coevolution, jointly evolving strongly coupled policies as coordinated units to support the preservation and refinement of their coordination and generate higher-quality policies for MARL training. Experiments on challenging continuous and discrete tasks demonstrate that ACES consistently improves multiple MARL backbones and outperforms state-of-the-art MARL and hybrid MARL-EA baselines.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.14873v1' target='_blank'>From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Kangze He, Yuanjun Li, Zhihao Chen, Mingchao Zhang, Kun Hu, Dapeng Li, Lingming Zeng, Bin Zhang, Zhiwei Xu, Zhumin Chen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 12:17:36</h6>
+<p class='card-text'>Effective coordination in cooperative multi-agent reinforcement learning (MARL) often depends on temporally extended behaviors, yet conventional exploration operates at single-step joint actions and fails to explicitly reuse valuable multi-step sequences. In this paper, we propose Temporal Skill Reuse (TSR), a training-time framework that dynamically extracts high-value joint-action fragments from online trajectories and reuses them as temporal skills to guide exploration. Unlike hierarchical methods, TSR introduces no separate high-level policy and preserves decentralized execution. Specifically, TSR trains an auxiliary multi-particle state-value network with a maximum mean discrepancy (MMD) objective to evaluate candidate fragments via a position-aware optimistic scoring heuristic, retaining the top-scoring fragments in a compact skill library. During training, stored skills are retrieved through relative state-feature similarity and fragment quality, and initiated according to an interest-weighted reuse probability that gradually anneals over training. TSR therefore provides temporary exploration guidance while leaving the backbone learner and evaluation policy unchanged. Experiments on multiple MARL scenarios show that TSR-enhanced algorithms improve sample efficiency and achieve competitive or superior performance against strong baselines.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.14359v1' target='_blank'>Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Sehyeok Kang, Se-Young Yun</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 05:20:15</h6>
+<p class='card-text'>In many reinforcement learning settings, observations are treated as fixed inputs provided by the environment. However, embodied agents can often control how they acquire information, requiring them to determine both how to act and what to observe. This challenge becomes more pronounced in multi-agent systems, where agents must adapt their sensing decisions to local situations and roles while coordinating toward a shared objective. To formalize active sensing in such cooperative settings, we introduce Sensing Control for Optimized Perception and Execution in MARL (SCOPE), a cooperative multi-agent active sensing formulation in which each agent selects a task action that affects the environment and a sensing action that determines its subsequent observation. In environments formulated under SCOPE, sensing influences task performance only indirectly through future observations, making credit assignment for sensing decisions challenging. We therefore propose Counterfactual Adaptive Sensing Assignment (CASA), which separates task and sensing policies and introduces a sensing-specific critic. CASA assigns sensing-specific credit by counterfactually comparing the selected sensing mode with alternative modes under the same local context. Experiments on SCOPE-formulated variants of cooperative MARL benchmarks show that CASA consistently outperforms fixed, random, and learned sensing baselines. Additional analyses and real-robot experiments show that the sensing policy adapts to task contexts and agent roles, demonstrating successful sim-to-real transfer.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.14348v2' target='_blank'>Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jiayi Zhao, Haitong He, Kangyu Huang, Pucheng Shao, Wenzheng Peng, Jianfeng Liao, Zhongyu Li, Zike Yan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-09 05:09:18</h6>
+<p class='card-text'>Multi-agent robot soccer is a challenging mixed cooperative-competitive game, combining long-horizon decision making, complex physical interactions, and complex coordination strategies. Such a setting exhibits substantial non-transitivity, making population-based training a promising approach for effective multi-agent reinforcement learning (MARL). Fictitious Cross-Play (FXP) combines continuous policy learning with counter-policy training to overcome suboptimal team strategies in methods based on self-play (SP) while alleviating the high cost of iteratively training best responses (BRs). However, in robot soccer, with its high-dimensional control and large joint action spaces, we observe that FXP can stagnate in overly conservative play, while growing populations incur increasing evaluation costs. We propose FXP*, a variant of FXP with balanced population evolution that combines empirical dominance pruning with an additive sampling floor to maintain exposure to moderately challenging opponents that can provide useful training signals while reducing payoff evaluation costs. We further introduce causal message aggregation (CMA) to leverage teammate information for better team performance. The framework is instantiated with a hierarchical policy that combines high-level teamplay with pretrained low-level skills. We evaluate the proposed method in wheeled robot soccer, where it outperforms all compared methods in direct competition, with ablation studies supporting the contribution of each component. We further demonstrate teamplay with mid-sized and small-sized humanoids up to 3v3 matches, where the learned policies exhibit emergent coordination behaviours including passing, division of labour, and tactical off-ball movement. More complex teamplay behaviours are showcased on our project page: https://aplumcat.github.io/balanced-population-evolution-website/</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.04531v1' target='_blank'>ShatterNet: Progress-Dependent Parameter Sharing for Multi-Agent Reinforcement Learning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:William Stone, Jayanth Mani, Leo Kozachkov</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-02 19:07:39</h6>
+<p class='card-text'>Parameter sharing (PS) is widely used in multi-agent reinforcement learning (MARL) for its sample efficiency and stability, but a fully shared policy cannot express the per-agent specialization that the best joint behaviors require. Existing partial sharing schemes recover some specialization, but fix their sharing structure in advance, overlooking the temporal structure of the tradeoff: sharing pays off most early, when learning is volatile and non-stationarity most acute, while specialization matters most late, once a shared policy nears the limits of what it can learn. To capitalize upon this, we propose \shatternet, a progress-dependent PS strategy that starts fully shared and gradually shatters into independent per-agent networks. A convergence signal, derived from how quickly the shared network is still changing, decides when neurons may split into per-agent copies; a per-agent gradient-conflict signal decides which split first. Splits are permanent, so sharing decreases monotonically as training proceeds. Across a range of PS strategies on MaMuJoCo continuous control benchmarks, \shatternet matches or exceeds every baseline, with its clearest gains in environments of intermediate agent heterogeneity.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.00471v1' target='_blank'>TERIM: Curriculum-Induced Compositional Specialists for Auditable Cooperative Multi-Agent Reinforcement Learning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Kanat Ozgen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-30 22:29:15</h6>
+<p class='card-text'>We study whether cooperative multi-agent reinforcement learning (MARL) policies can be decomposed into named, reusable compositional primitives, and whether such a decomposition can be made interpretable at deployment. We introduce \TERIM, a multi-head cooperative MARL architecture in which $K=4$ specialist policy decoders are bootstrapped through a reward-shaped curriculum and then dynamically composed by a hierarchical selector, with the active head recorded at each timestep. Each specialist is named by construction, the composition trace is discrete and human-readable, and the trained policy is structurally amenable to inspection by a general-purpose language model. On SMACv2 Protoss 5v5, the full model had a higher mean win rate than the no-curriculum and shared-decoder variants in a 12-condition ablation suite, with substantial variation across seeds. A MAPPO baseline trained with the same interaction budget reaches $0.463\pm0.057$ versus $0.433\pm0.074$ for \TERIM{}, under the same interaction budget. The three-seed comparison does not establish performance equivalence or a reliable difference. Forced-head behavioral diagnostics indicate that the learned specialists retain spatial and targeting signatures partially aligned with their intended behaviors. An LLM-mediated case study illustrates how the recorded routing decisions can be inspected alongside actions and positions in ten episodes from one checkpoint. Code and seed-level results for the ablation study are available at https://github.com/koezgen/terim</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.39193v1' target='_blank'>Integrated Coherent Ising Machine Based on Spiking Dynamics of Photonic Bose-Hubbard Dimers With Applications in Multi-Agent Reinforcement Learning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Mahmood Hasani, Masiha Rabeie, Atena Shircharandabi, Mehrdad Ghasemi, Mobin Motaharifar, Mike Banad, Sarah Sharif</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-29 00:53:38</h6>
+<p class='card-text'>Coherent Ising machines (CIMs) are non-von Neumann optical neural networks (ONNs) for NP-hard combinatorial optimization. Conventional CIMs based on degenerate optical parametric oscillators (DOPOs) or standard bistable cavities often become trapped in high-energy local minima when solving dense, geometrically frustrated spin problems. This limitation arises from amplitude inhomogeneity and the lack of non-adiabatic barrier-crossing mechanisms in passive pitchfork bifurcations. We propose and demonstrate an ONN that connects driven-dissipative photonic Bose-Hubbard dimers. The network uses their established non-equilibrium spiking dynamics to escape local traps deterministically and accelerate ground-state discovery. Each node is a photonic dimer of two evanescently coupled nonlinear Kerr microcavities. By operating near a global homoclinic (or saddle-node on invariant circle) bifurcation, frustrated nodes autonomously generate giant optical intensity spikes accompanied by quantized topological $2π$ phase slips, inverting trapped spins across high energy barriers. A nonlinear feedback error correction (FEC) loop operates alongside the faster spiking dynamics. It equalizes modal amplitudes and stabilizes newly inverted spins in global minimum basins. Numerical benchmarks across frustrated Möbius ladders and spin-glass instances ($N=20, 50, 100$) show an increase in ground-state success probability (from $10.35\%$ in baseline dimers to $100\%$ in our hybrid spiking-FEC framework) alongside an order-of-magnitude reduction in Time-to-Solution (TTS). In a 16-agent cooperative multi-agent reinforcement learning (MARL) task on a frustrated Möbius interaction topology, Spike + FEC achieves a mean team reward of 20.93 after 60 training episodes, close to the theoretical maximum of 21.60 and outperforming classical simulated annealing (16.80) and the baseline photonic dimer CIM (11.38).</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.34818v1' target='_blank'>Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Thiago de Souza Lamenza, Bruno José Olivieri de Souza, Markus Endler</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-25 18:03:00</h6>
+<p class='card-text'>Collecting data from wireless sensors can be challenging when limited communication infrastructure prevents them from offloading their measurements. In such settings, unmanned aerial vehicles (UAVs) can exploit their mobility to harvest data locally, while coordinated UAV teams can provide efficient and redundant coverage of remote areas. Multi-agent reinforcement learning (MARL) enables such teams to learn decentralized coordination policies. However, training separate policies for different team and sensor populations is costly, and fixed-population policies may be vulnerable to agent failures. This work proposes F-MADDPG, a flexible variant of Multi-Agent Deep Deterministic Policy Gradient (MADDPG) that supports data harvesting with varying numbers of wireless sensors and UAVs. The framework also accommodates unexpected catastrophic failures that permanently remove agents during a mission. We compare F-MADDPG with a MADDPG baseline that uses multilayer perceptrons (MLPs) and evaluate training strategies based on team-size sampling and exposure to agent terminations. The results show that F-MADDPG learns across the evaluated population sizes, completes missions faster than the baseline on average, benefits from inverse-cardinality team-size sampling compared with uniform sampling, remains effective after permanent agent losses, and gains no consistent benefit from exposure to failures during training.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.34536v1' target='_blank'>Kant-Q: A Q-Learning Algorithm for Kantian Equilibrium in Symmetric Markov Games</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Rishi Bharadwaj, Sujit Gujar, Yadati Narahari</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-25 15:19:10</h6>
+<p class='card-text'>AI agents increasingly interact with one another, and many of these interactions are mixed-motive games, which have posed a persistent challenge for learning algorithms. Most multi-agent reinforcement learning (MARL) algorithms are designed to reach Nash equilibria, yet in many such games these equilibria are Pareto-inefficient. We instead study Kantian equilibria, an economic solution concept in which each agent plays the action it would want all agents to adopt. In symmetric games, this corresponds to an optimal common policy. We propose Kant-Q, a Q-learning algorithm in which each agent learns action profiles where all agents play the same action. Each update is then a sample from a single-agent MDP, so Kant-Q inherits the convergence guarantees of standard Q-learning. We show that every symmetric Markov game has a pure Kantian equilibrium. We also prove that all agents' Q-tables converge to the same limit, whose greedy policy is such an equilibrium, and that greedy play converges whenever the optimal common action is unique at every state. We further show that in a subclass of symmetric monotone games, the Kantian equilibrium is Pareto-efficient among pure strategy profiles and strictly individually rational. Empirically, on the iterated Prisoner's Dilemma and the GovSim fishery with up to 200 agents, Kant-Q learns the Kantian equilibrium, while the baselines underperform. Since copies of the same AI system naturally face one another in symmetric games, these results suggest universalization as a design principle for cooperative AI-AI interaction.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.31880v1' target='_blank'>Multi Agent Reinforcement Learning enhanced Federated Learning for Predicting Remaining Useful Lifetime</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Rajarshi Chattopadhyay, Chen-Khong Tham</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-24 03:39:05</h6>
+<p class='card-text'>Remaining useful life (RUL) prediction is central to Prognostics and Health Management (PHM). The growth of industrial IoT has unlocked large multivariate sensor streams and enabled deep models - especially Transformers - for long-horizon sequence learning. However, transformers are parameter-heavy and data-hungry, while operational datasets are often siloed and privacy-sensitive. Federated Learning (FL) addresses this by training across clients without raw data sharing, but in practice many clients connect over lossy wireless links where UDP is preferred for low latency, making model exchange vulnerable to packet drops. We present a cooperative multi-agent reinforcement learning (MARL) framework that adapts FL to lossy channels by selecting per-client layer subsets to transmit and capping retransmissions. This framework is trained with QMIX value-function factorization for scalability. We instantiate the approach with a Graph Convolution Position-Aware Transformer (GCPATr) for RUL forecasting. On the CMAPSS dataset, our MARL-enhanced FL (RL-FL) consistently improves mean square error over standard FL, with the largest gains at high packet loss (e.g., up to 18% improvement on FD003 at 50% loss). These results show that MARL is an effective countermeasure to wireless degradation in FL-based RUL prediction.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2611.30200v2' target='_blank'>Adopting AI Technologies without Traps: A Multi-Agent Reinforcement Learning Framework</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jitong Yang, Avinash Reddy Mudireddy, Ziqing Lu, Huan Cai, Weiyu Xu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-11-23 07:41:07</h6>
+<p class='card-text'>AI technologies and AI agents play increasingly important roles in human society, including in education, economics, and research. Adopting AI technologies can bring immediate, and sometimes tremendous, rewards such as through productivity boost, but they can also bring negative effects including but not limited to losses of job and training opportunities, and cognitive capability declines. Thus, it is important to investigate the optimal ways of adopting AI technologies without different traps. In this paper, we develop a general multi-agent Markov decision process (MDP) based reinforcement learning (RL or MARL) modeling framework for determining and analyzing optimal adoption of AI technologies. This framework can model the long-term dynamic effects of AI adoption, and lead to finding the optimal AI adoption strategies. In our modeling framework, the negative effects of AI adoption are modeled by undesirable state transitions or negative rewards in the MDPs. The proposed multi-agent RL MDPs incorporate both human agents and AI agents. The key idea of our models is that incorporating AI technologies may not only increase the immediate rewards for AI agents but also alter the states of the involved human and AI agents. In particular, we apply this framework to analyzing AI offloading leading to skill erosion, to analyzing optimal human resource structures for a firm adopting AI, and to analyzing the economic equilibria in the trading/employment among human and AI agents. Since the multi-agent MDP based RL technique is from control, machine learning and AI, this research is essentially using an AI technique to determine the optimal ways of adopting or co-existing with AI without traps.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js'></script>
+</body>
+</html>
