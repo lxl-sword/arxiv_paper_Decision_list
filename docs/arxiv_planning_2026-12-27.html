@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>planning - 2026-12-27</title>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css' rel='stylesheet'>
+<link href='https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap' rel='stylesheet'>
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'>
+<style>
+body {
+font-family: 'Roboto', sans-serif;
+background-color: #f5f7fa;
+padding: 20px;
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.card-title {
+    font-weight: 700;
+}
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease-in-out;
+}
+</style>
+</head>
+<body>
+<div class='container'>
+<h1 class='text-center my-4'><i class='fas fa-book'></i>planning - 2026-12-27</h1>
+<div class='row'>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41457v1' target='_blank'>Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, Hao Fei</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 18:59:57</h6>
+<p class='card-text'>Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41447v1' target='_blank'>Strongly Language-Centric Causal World Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen, Boyang Deng, Ceyuan Yang, Zhengzhong Liu, Lvmin Zhang, Maneesh Agrawala, Leonidas Guibas, Gordon Wetzstein</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 18:59:21</h6>
+<p class='card-text'>World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41434v1' target='_blank'>ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Sooyoung Kim, Nicolas Dickenmann, Sai Haneesh Allu, Daniel Wu, Jack Xu, Ankit Goyal</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 18:57:01</h6>
+<p class='card-text'>Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi uses a robot model, camera calibration and basic motion-checking tools to write and test its own code for perception, motion planning and grasping. During a task, it plans each second of motion for all 57 joints of the Proception 1 robot from camera images and joint measurements, and then observes the result. To study such agents under controlled conditions, we introduce RoboLab-Dex, which places a simulated Proception 1 in the 120 tasks of the RoboLab-120 benchmark. ProDigi solves 110 of these tasks (91.7%), and 113 (94.2%) with scoring corrections, compared with 89.2% for the best published result on RoboLab-120, which uses the original single-arm robot with a parallel-jaw gripper. Ablation studies show that preparation and a movable waist contribute most to this result, and that a newer model helps more than additional reasoning. On the physical robot, ProDigi succeeds zero-shot in 12 of 15 trials across five tasks, including sorting waste and stacking bowls.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41410v1' target='_blank'>GeoPlan: Geometric Foundation Model as a Planner</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zanming Huang, Zixun Huang, Cho-Ying Wu, Jinsu Yoo, Hengyuan Zhang, Zheda Mai, Xinyu Huang, Wei-Lun Chao, Liu Ren</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 18:44:36</h6>
+<p class='card-text'>We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabilities, GeoPlan generates future trajectories without an additional planning head. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling the GFM to predict the corresponding camera poses, which form a planned trajectory after scale recovery and coordinate transformation. Architectural compatibility with the original GFM further enables privileged self-distillation from its reconstructions of future frames, improving planning and enabling pre-training on unposed in-the-wild driving videos. Experiments on both open-loop and closed-loop benchmarks demonstrate competitive planning performance, strong label efficiency, and favorable scaling with video pre-training data across trajectory-label budgets.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41375v1' target='_blank'>Compressed Planning for In-Place Interval Relocation: Unit Write Amplification and Bounded-Scratch Parallelism</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Naoki Shibata</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 18:26:32</h6>
+<p class='card-text'>Relocating overlapping intervals in place requires linear payload movement, but planning a parallel relocation need not incur a corresponding unit-by-unit dependency analysis. Direct traversal performs volume-proportional work and follows sequential dependency chains, whereas conventional pointer jumping exchanges these long chains for repeated parallel accesses to volume-sized metadata. We present a compressed planner for arbitrary lists of contiguous buffer relocations with overlapping source and destination layouts. It retains the minimum logical write amplification of 1.0 attained by classical cycle execution, while constructing an address-executable representation without enumerating individual transfer units. For R input moves of maximum length L, adapting accelerated interval-exchange induction gives a plan of size P = O(R^2 log(1+L)) in O(R log(1+R)+P) time. The plan supports access to any dependency-path position in O(R log(1+L)) time. Virtual edges allow the same representation to describe both open paths and closed cycles. Staging Q boundary values for V moved units gives amplification 1+Q/V. Given scratch and amplification limits, we determine the minimum possible maximum segment length in a one-round boundary-staging model in O(P log(1+C_*)) time, where C_* is the longest real component, and locate individual cut addresses without traversing the preceding edges. A threaded many-core memory model separates the work, span, and memory-transaction costs of the alternative planning methods, showing how compressed preparation removes volume-sized dependency metadata and its repeated accesses without eliminating the necessary payload movement.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41367v1' target='_blank'>Public Transport Accessibility Levels (PTAL) in Beirut and the Implications of Using Different AI-Derived Population Datasets</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:N. Sari Aslam, N. Tzivanakis, A. Agarwal, M. T. Kurbucz, C. Zhong</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 18:21:41</h6>
+<p class='card-text'>Many Global South cities rely on AI-derived population data for planning when census information is outdated or spatially coarse. These datasets differ in how they allocate people, which may affect planning decisions, particularly in Lebanon, where no census has been conducted since 1932. This chapter uses public transport accessibility levels (PTAL) and AI-derived population data to assess how dataset choice affects the estimated share of residents in the least- and best-served areas. First, PTAL values are calculated for Beirut's formal bus network on a 100 m grid. Second, four AI-derived population datasets, namely WorldPop 2020 (unconstrained), WorldPop 2025 (constrained), Meta's High Resolution Settlement Layer (HRSL) 2020 and the Global Human Settlement Population Grid (GHS-POP) 2020, are allocated to the same grid. Third, comparisons are conducted at two levels: (i) cell-level agreement, measured using pairwise Jaccard similarity for the most populated cells across different thresholds and (ii) neighbourhood-level comparisons of population shares in varying numbers of the least- and best-served neighbourhoods, ranked by their mean Access Index. At the cell level, spatial agreement is limited, although Meta HRSL and GHS-POP exhibit the highest Jaccard similarity at every threshold examined. At the neighbourhood level, estimated population shares differ less across datasets in the best-served neighbourhoods (Amlieh, Qobayat and Hôtel Dieu) than in the least-served (Horch, Tariq El-Jdideh and Mar Elias). Despite these differences, neighbourhood-level population patterns are more consistent across datasets. Cell-level planning decisions should therefore be checked against multiple datasets or local evidence.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41342v1' target='_blank'>The Operational Value of Learned Traffic Information in Electric Vehicle Routing and Recharging</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Golman Rahmanifar, Mostafa Mohammadi, Tom Van Woensel, Magnus Stalhane, Natalia Isaenko, Gaetano Fusco, Chiara Colombaroni</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 18:00:17</h6>
+<p class='card-text'>Traffic uncertainty poses a particular challenge for electric vehicle routing, where travel-time fluctuations interact with customer time windows, battery constraints, and recharging operations. Historical traffic data can improve routing reliability, but richer traffic representations do not necessarily lead to better operational decisions. This paper investigates which characteristics of traffic uncertainty are worth learning and how their operational value depends on the flexibility of routing decisions and the stage at which traffic information is incorporated into the planning process. Using floating-car data from a real urban road network, we learn time-dependent travel-time patterns, their variability, and correlations between travel-time fluctuations across roads. We incorporate this information into a learning-enhanced adaptive large neighborhood search (ALNS) that optimizes vehicle routes, charging-station visits, and departure times, and further investigate physical path selection between consecutive stops. Reliability is assessed through customer lateness and route infeasibility. Out-of-sample evaluation on seven unseen traffic days shows that learned uncertainty reduces the infeasible-route rate from 9.56% to 2.02%, compared with mean-based planning with optimized departure times. When vehicle routes are held fixed, selecting road-network paths between consecutive stops independently based on historical mean costs reduces travel costs but increases battery-related route infeasibility. In contrast, route-aware path selection reduces penalized operational loss by 4.8% relative to the free-flow shortest-path baseline. Additional same-day traffic information provides only limited further improvements. The results highlight that the operational value of traffic learning depends not only on what is learned, but also on how that information is used in routing decisions.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41301v1' target='_blank'>MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Kefei Yan, Ziyi Yang, Hanlong Liu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 17:33:01</h6>
+<p class='card-text'>Can an agent solve the same logic puzzle from a floor plan and from a written description of it? MurdokuBench pairs these views on 1,000 puzzles and includes 60 larger text puzzles. Agents can inspect and edit the board and run code. They must place every person correctly and identify the culprit. Three models solved 98.1-98.7% of the paired puzzles in a text interface and 47.3-71.0% in a screenshot interface. On 160 medium and hard puzzles, adding an accurate description to the first screenshot raised solve rates by 33-59 percentage points. Adding the model's own transcription changed solve rates by +3.75 points for Qwen3.8 and -2.50 for Qwen4. Both 95% paired intervals included zero. In a retrospective audit, a solver checked whether each transcribed board still had the same unique solution. Relative to the original screenshot runs, Qwen3.8 solved 18 more puzzles when its transcription preserved the original solution and 12 fewer when it did not. For Qwen4 the differences were +9 and -13. When no usable board could be built, we reused the screenshot result. Qwen3.8 showed a similar split against padding of comparable length.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41181v1' target='_blank'>When Should Robot-Use Agents Forget?</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yi Zhang, Linseng Zhang, Xiqiao Xiong, Xiang Fan, Hongwei Du</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 16:02:48</h6>
+<p class='card-text'>Robot-use agents rely on dialogue history to track task progress, yet when the physical state changes mid-task, outdated dialogue contradicts reality and can hurt execution. Using grasp validity as a clean testbed to isolate when dialogue helps or hurts, we introduce counterfactual post-grasp branching, comparing retained versus cleared dialogue from identical states and fresh cameras when a grasp holds or slips. On a balanced mix of physics-driven slips and intact holds for our primary robot-use policy, clearing dialogue changes overall success by just 1.15 percentage points, masking a 44.3-point gain after slips and a 42.0-point loss on intact grasps. Across model scales and agent families, clearing stale dialogue improves pooled slip recovery for each evaluated policy, while its cost on intact grasps varies widely. Diagnostics reveal three mechanisms: retained dialogue keeps agents following stale plans instead of restarting from fresh views, biases visual checks toward holding despite informative frozen vision, and drains step budgets when clearing is delayed. Guided by these findings, Anchor Preemption uses frozen vision to halt motion and clear stale dialogue mid-move, raising closed-loop task success on scheduled slip episodes from 12.1% to 64.3%. Its Pure-Visual variant transfers zero-shot across larger model scales and distinct agent families without policy retraining. Auditing toolkit: https://github.com/yikise/RUA-Forget.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41175v1' target='_blank'>Strategic UAV Traffic Management For Inter-Operator Systems</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yan-Wei Chen, Li-Hsing Yen, K. I. Wong</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 16:00:10</h6>
+<p class='card-text'>The growing low-altitude economy makes unmanned aerial vehicle (UAV) operations pivotal to urban mobility, yet sharing airspace among competing operators poses a challenge to commercial privacy. While centralized strategic management ensures flight safety, a single cost model cannot satisfy operators' distinct commercial preferences. This study proposes a two-tier decentralized strategic management aligned with the FAA's concept of operations. Operators plan locally via a cooperative heuristic shaped by their own commercial preferences, while a service provider arbitrates cross-operator conflicts through a rule-based protocol without observing those preferences. In a city-scale simulation with three heterogeneous operators, no uniformly imposed weight profile under centralized management can satisfy all operators, whereas the decentralized one satisfies each. To our knowledge, this is among the first frameworks in which operators generate trajectories under their undisclosed commercial objectives while cross-operator conflicts are blindly arbitrated, thereby bridging engineering feasibility and commercial viability for future UAV traffic management.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41156v1' target='_blank'>Spatial World Model: Spatially Structured Latent Dynamics and Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chi-Yao Huang, Xiangrui Liu, Sangmin Jung, Aayush Atul Verma, Shlok Mohanty, Duo Lu, Yezhou Yang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 15:47:29</h6>
+<p class='card-text'>Latent world models have emerged as a compelling approach to learning environment dynamics through reward-free representation learning. However, their latent dynamics often remain entangled and geometrically unstructured, limiting their interpretability and utility for downstream planning. In this paper, we introduce Spatial World Model (SWM), a framework for learning spatially structured latent dynamics. SWM structures the latent space through two complementary geometric properties: orthogonality and directional ordering. Orthogonality enforces mutually orthogonal latent directions, while directional ordering arranges each latent-transition projection according to its corresponding state-transition component. These properties yield a spatially structured latent space that reflects the spatial organization of the environment. Building on this structure, we construct a goal-directed latent heuristic by projecting the current-to-goal latent displacement onto the learned directions. We incorporate this heuristic into Spatial-Aware Latent Planning (SLP), which guides search over a latent roadmap and composes local world-model predictions into long-horizon plans. Experiments on OGBench PointMaze validate the spatial structure learned by SWM and show that SLP outperforms comparison methods at larger goal offsets and longer execution horizons.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41074v1' target='_blank'>ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Bohao Liao, Boyu Deng, Qipeng Song, Jin Cao, Jieling Wang, Jingchao Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 14:47:46</h6>
+<p class='card-text'>Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards often overlook the distinct relationships among modalities that determine each risk. Predictions based on fixed action sequences also miss how agents respond to future observations. We introduce ForeGuard, a task-grounded framework for predictive multimodal safety. ForeGuard combines two complementary views of text, action-conditioned spatial queries, and goal-guided visual matching to assess prompt injection, task conflict, collision, and incorrect stopping. To anticipate the consequences of a proposed action, ForeGuard alternates between a world model that predicts observations and a copy of the agent's own policy that chooses subsequent actions. Current observations determine which actions may proceed. Predictive warnings let the agent reconsider its plan. Across four agents on UAV-ON, ForeGuard detects some hazards in advance, reduces mean collision and incorrect stopping rates under attack, and improves mean task success both with and without attacks.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.41068v1' target='_blank'>Plan Where You Can Predict: Continuous Visual Semantics for Video Generation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Ye Tian, Chao Tang, Qingyu Shi, Wanggui He, Mushui Liu, Aixi Zhang, Jason Li, Hao Jiang, Yunhai Tong</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 14:43:31</h6>
+<p class='card-text'>Text-to-video diffusion models rely on prompts that often leave scene layout and motion underspecified. We propose Prax, a framework where a multimodal large language model (MLLM) autoregressively predicts continuous visual tokens as direct conditioning for a video diffusion transformer. This direct interface avoids both quantization error and secondary MLLM re-encoding. Our key observation is that high-dimensional vision features provide strong oracle guidance, yet lose much of that benefit when predicted from text. We therefore learn a compact channel bottleneck to trade minimal oracle fidelity for much stronger predictability. Within this space, teacher forcing trains on reference histories, whereas inference relies on sampled predictions. Perturbing training histories narrows this gap, but fixed reference targets may conflict with valid choices in the altered history. We therefore introduce History-Adaptive Supervision (HAS), which shifts the next-group target by the preceding group's feature residual, preserving the local reference increment. We further introduce Temporal Semantic Alignment (TSA) to couple sampling noise across groups and inject temporal positions into cross-attention, and post-train the predictor with rewards on synthesized videos. With a 5B synthesizer, Prax reaches 82.83 Semantic Score and 27.93 Overall Consistency on VBench. It also extends naturally to instruction-guided video editing, achieving 3.26 on OpenVE-Bench and remaining competitive with several larger unified models.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40976v1' target='_blank'>$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yifei Zhang, Zezheng Huai, Jinhao Wu, Yitong Chen, Yubang Wang, Yang Wang, Changyi Li, Yuhao Xu, Haocheng Xu, Jiahao Lu, Shicheng Fang, Sixian Li, Haozhe Zhang, Xuyang Ge, Lei Xiao, Pengfang Qian, Qiming Fan, Yikang Zhou, Jingjing Gong, Yang Gao, Jing Huo, Jie Tang, Hechang Chen, Yuxin Wang, Kai Lv, Xipeng Qiu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 13:37:56</h6>
+<p class='card-text'>We introduce $η_0$ (ETA0), a 27B agentic model for robot use. In the ETA System, $η_0$ controls simulated and physical robots through a shared interface called OpenETA. Given a goal, the model decides what to measure and how to move the robot, then uses the result of each motion to revise its plan. To study which capabilities emerge from simulated experience alone, we fine-tune the base model directly on 2,083 successful trajectories from 38 LIBERO tasks. This raises success on 24 RoboCasa kitchen tasks from 25.0% to 50.4%. On a physical Franka arm, the simulation-only variant finds a block moved mid-reach and places it in the tray in all five trials. After two passes over the recorded trajectories, this variant reaches 85.5% on LIBERO, close to the full model's 88.5%. Trained on both real and simulated data, $η_0$ completes 29 of 30 Franka trials and coordinates two arms on a Piper platform unseen during training. On LIBERO-Pro, $η_0$ succeeds in 81.0% of trials where the task changes, compared with published rates of 0.0-0.8% for three vision-language-action (VLA) models. We also observe one-shot skill transfer. After seeing the arm write the digit 2 once, $η_0$ writes ETA on a whiteboard without further training.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40964v1' target='_blank'>MoRA-World: A World Robots Can Practice In</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Ye Fang, Shuai Yang, Xin Ma, Yixuan Li, Dongzhou Cheng, Gengxiong Zhuang, Weizhi Xue, Taoran Yi, Owen Cheng, Xingwu Zhang, Maoke Yang, Weizhi Chen, Yuxi Wei, Fan Feng, Xiruo Wang, Yikai Kang, Biyin Feng, Yao Li, Chufeng Tang, Jiaxing Huang, Jie Gui, Wenyao Jin, Siyuan Dong, Tianwei Lin, Xiaoqing Ye, Tai Wang, Qingqiu Huang, Tong Wu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 13:25:18</h6>
+<p class='card-text'>Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Given this guidance and initial images, a video model built on MiniMax H3 predicts how objects in the scene respond to the robot's actions and renders synchronized head and wrist views. A shared action space for cross-embodiment control lets us pretrain MoRA-World on over 5,000 hours of manipulation video spanning seven robot platforms and human hands. A 3D viewpoint memory helps preserve scene details across revisits. We adapt the pretrained model for causal autoregressive generation and distill it to four denoising steps per video chunk, enabling live VR teleoperation at 24 fps. In closed-loop evaluation, a policy acts on the rendered views, and a physics engine updates the scene in response. For policy learning, we introduce One $\rightarrow$ Many $\rightarrow$ Photorealistic (OMP). A coding agent translates a single demonstration into a task program that plans motions for new layouts and replans after failures. OMP pairs each trajectory verified in simulation with observations rendered by MoRA-World. Across three tabletop and two mobile tasks, mean real-robot success rose from 18% for the baseline policies to 66% for policies trained or fine-tuned with OMP data. We hope this hybrid approach paves the way for robot learning at scale, turning limited real-world experience into a rich diversity of simulated interactions for policy learning and evaluation.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40914v1' target='_blank'>AGyS: A Two-Stage Method for Ancient Glyph Instance Search</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Haiwen Xie, Lan Lin</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 12:40:13</h6>
+<p class='card-text'>To assess another scholar's proposed interpretation of a character on a bamboo or wooden slip (jiandu), readers need to examine the cited glyph in context. Given only a crop from an article, how can readers quickly find the source scan in a large digital archive and locate the glyph on it? We call this task glyph instance search. Our method, Ancient Glyph Search (AGyS), keeps low-confidence detections when indexing scans to avoid losing the source. Using crops from multiple detectors, we train a Transformer encoder to match different views of one instance and distinguish it from other instances of the same character. AGyS ranks candidates by cosine similarity between query and candidate embeddings. On DeepJiandu, AGyS achieves a Top-1 hit rate of 98.06% and a Top-5 hit rate of 98.88%. To make this search method widely available to paleographers, we developed Jiandu Reader, a desktop application based on AGyS. We plan to distribute it free of charge to the academic community. For the AGyS code, see https://github.com/H-xie/AGyS.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40879v1' target='_blank'>Applications of world models in autonomous driving</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zhengxian Chen, Pengyi Xiao, Boqi Li, Jiwei Yang, Lechen Hu, Wenfeng Guo, Jiapeng Li, Qizhang Wu, Yikai Zhang, Yanbiao Ma, Xiaoshuai Hao, Chaosheng Huang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 12:18:03</h6>
+<p class='card-text'>World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning. The requirements for these applications vary considerably. A simulated driving sequence may provide useful training data yet offer little insight into how surrounding traffic would respond to an alternative manoeuvre. In this Review, we examine driving world models in terms of their future-state representations, rollout mechanisms and roles in the driving system. The choice between sensor observations, structured scene states and latent states affects which prediction errors are observable and how readily they can be assessed. How these errors accumulate depends in part on the rollout mechanism, whereas their consequences depend on the intended application. We examine the evidence for action-conditioned prediction and recursive rollout, two capabilities that require separate evaluation. Existing benchmarks reveal discrepancies between visual fidelity, trajectory adherence and closed-loop performance. To assess how long predictions remain useful for a particular task, we propose reporting the credible rollout horizon. We also consider how computational constraints and prediction reliability affect the use of world models in real-time driving systems.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40783v1' target='_blank'>Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Weiyao Zhang, Guojin Zhong, Yue Han, Qirong Wen, Yunbo Tao, Shikun Yang, Conghan Yue, Xingsong Ye, Zhineng Chen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 11:10:34</h6>
+<p class='card-text'>Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records the goal, key observations, decision, actions, and verification outcome of each subtask, forwarding compact state cues instead of multi-image histories. After each episode, a retrospective review traces across these records to distill planning shortfalls into text lessons and guide a tool maker to consolidate or repair perception tools. Across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline. Once frozen, the evolved stores maintain robustness under camera and object shifts, transfer zero-shot to unseen visuotactile tasks, and raise Qwen3.8 Flash Next success by 60 percentage points on contact-rich insertion. Furthermore, structured Blackboard handoff reduces context input tokens by over 80% without losing failure-attribution or occluded-state accuracy. These findings indicate that coupling symbolic strategic memory with programmatic perception allows embodied agents to accumulate and generalize manipulation skills without parameter updates.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40754v1' target='_blank'>Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Sneha Deshmukh</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 10:54:38</h6>
+<p class='card-text'>Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many requests. Kinetics, a recent scaling law of this kind, notes that its conclusions may not hold for local use, where weight reads can dominate. We test this on Apple Silicon laptops. Across 11 configurations of Qwen3 and DeepSeek-R1-Distill (0.6B-14B parameters) on hard MATH problems, eight parallel samples cost 2.7-6.1x one sample rather than 8x. Yet for Qwen3, majority voting remains the weakest use of time: on the full MATH-500 and GPQA-Diamond, at equal wall-clock time, a larger model or longer reasoning answers more questions. To plan for a specific machine, we fit a three-term per-step cost model and transfer it with a two-minute hardware probe. Under rules fixed before data collection, the probe predicts decoding speed on three unseen Macs with 7.5-18.8% mean error, two to four times better than a bandwidth roofline. In a pre-registered test on held-out problems on an unseen 8 GB laptop, the planner's choices met every time limit on average, while choices from a Kinetics-style cost model overran the two main limits by 44-49%. Predicted times matched measured totals within 1.5%, partly because an over-prediction of decoding time (13-17%) offset the time for reading the prompt and forcing the answer, which the model omits.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40732v1' target='_blank'>LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Sihai Liu, Jiangliu Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 10:29:30</h6>
+<p class='card-text'>Joint-Embedding Predictive Architecture (JEPA) offers a promising route to model-based control by predicting future latent dynamics. Current approaches mainly adopt one-step prediction objectives, which fail to capture the long-term latent transitions for action recovery. In this work, we introduce LS-JEPA, an end-to-end latent world model that jointly learns forward and inverse dynamics across Long Short-term temporal scales. Specifically, LS-JEPA combines one-step prediction with fixed-horizon autoregressive rollout, while an endpoint-conditioned action decoder reconstructs both individual actions and multi-step action sequences from latent displacements. These complementary objectives encourage predictive, action-relevant representations and directly connect latent transitions to control. Furthermore, the learned one-step and multi-step inverse mappings can be naturally used for fast latent planning during the inference time. We propose a Test-Time Replanning (TTR) strategy in which a goal-directed action sequence is decoded and then a one-step correction from a fresh observation is applied to refine the action. Extensive experiments are conducted to validate our proposed approach. The results show that LS-JEPA achieves the state-of-the-art results with 96.00%, 100.00%, 99.67%, and 100.00% on Push-T, OGBench-Cube, Reacher, and Two-Room, respectively, yielding a macro-average of 98.92% with only 11ms of planning time per decision. These results suggest that jointly learning Long Short-Term forward and inverse dynamics with our proposed TTR strategy enjoys both the accuracy and efficiency for latent planning.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40664v1' target='_blank'>Scalar-Induced Gravitational Waves from the Reheating of Multimodal, Spinning Primordial Black Holes</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Y. Ouchhaine, T. Toghrai, A. Daassou, R. Benbrik</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 09:31:11</h6>
+<p class='card-text'>Primordial black holes (PBHs), formed from gravitational collapse of large density perturbations, can arise through several mechanisms during the postinflationary expansion, so that a realistic population combines a multimodal mass function with a broad, merger-driven spin distribution. We study the scalar-induced gravitational-wave (SIGW) background produced when such a population comes to dominate the energy density of the early universe and reheats it through evaporation, resonantly amplifying the induced spectrum through the poltergeist mechanism. Within a Friedmann-Boltzmann framework, we extend existing single-channel, nonrotating calculations in three directions: a multimodal mixture of four formation channels (log-normal, power-law, critical-collapse and metric-preheating) combined with weights fixed by an independent inflationary embedding; an explicit, widthdependent transition scale for each channel; and two benchmark spin distributions, a merger-driven profile and a near-extremal one. We find that the high-frequency tail of the mixture is controlled by whichever channel has the broadest mass support, while its overall suppression relative to a monochromatic population depends on the weighting scheme. The resulting backgrounds remain consistent with current and forecast bounds on the effective number of relativistic species throughout, but only the narrow, near-monochromatic limit of the mass distribution reaches the sensitivity of planned detectors such as DECIGO, BBO and the Einstein Telescope: the realistic multimodal mixture, our central result, peaks several orders of magnitude lower in frequency and amplitude and remains out of reach of any planned detector, making the mass- and spin-dependence established here a challenging target for the coming decade.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40661v1' target='_blank'>Complexity of Clearance-Constrained Geometric Matching</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Damir Hasić, Adis Alihodžić, Damir Hasanspahić</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 09:28:51</h6>
+<p class='card-text'>Here we study the complexity of the problem of finding a clearance-constrained matching in geometric graphs. Clearance-constrained means that every two edges of the matching must be at a distance greater than a given constant. The motivation for this problem comes from various applications in air traffic management, agent and UAV path planning, and robotics, where objects at every moment must maintain a minimum distance in order to avoid collisions. We prove that deciding if there is a clearance-constrained perfect matching for various types of graphs is NP-complete. Parameterized by the size k of the matching, we obtain W[1]-complete and NP-complete problems. For the maximum cardinality version, we give a quasi-polynomial-time approximation scheme (QPTAS) in the plane. If every edge has length at most a constant multiple of the clearance, then there is a polynomial-time approximation scheme (PTAS) in $R^d$ , for a constant $d\ge 2$.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40651v1' target='_blank'>IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Saurav Dosi, Itay Kadosh, Yu Xiang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 09:18:39</h6>
+<p class='card-text'>Autonomous exploration requires a robot to decide where to move next based on what it has observed so far. Classical frontier methods only use the geometry of the occupancy grid and commit to targets that yield little new coverage at the cost of longer traversal. Recent learned methods instead complete the unseen map with a generative model, which synthesizes geometry the planner never consumes and risks hallucinating structure. In this paper, we show that exploration needs only an estimate of how much new area a candidate goal would reveal. We propose IntelX, a framework that learns this estimate with a single lightweight U-Net, regressing coverage gain densely over a robot-frame occupancy image under supervision from a simulation oracle that measures the coverage actually obtained from every reachable nearby goal. The network returns the field over a 20 m window in 8.1 ms, and because its input is an occupancy image it can potentially adapt to other sensor configurations. We show that the same field also exposes topological structure, with junctions appearing as multi-peaked angular mass. The IntelX planner commits to their branches weakest-first, clearing terminating branches before corridors that stay reachable later. Our experiments on three held-out floor-plans and three out-of-distribution corpora show that IntelX reaches the 99% coverage target over paths up to 20% shorter than the closest baselines on the held-out and out-of-distribution maps, achieving the highest area covered per meter and per second on the two larger floor-plans and all three corpora. The code, video and live demo are available at https://irvlutd.github.io/IntelX/.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40640v1' target='_blank'>ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Junmin Gong, Junyan Jiang, Shengyuan Xu, Sen Wang, Yulin Song, Wenxiao Zhao, Jing Guo, Ruibin Yuan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 09:12:56</h6>
+<p class='card-text'>We present ACE Music v1 Flash, a text-to-song model that (1) stays small enough for consumer devices without giving up model depth, and (2) streams audio long before the full song is generated. To achieve (1), we use a looped Transformer that, given a user prompt, writes a song plan, an optional ABC score (melody and chords in text notation) and 25 Hz semantic music tokens. By reusing its eight middle layers, a Transformer with only 1.95B parameters executes 32 layers per token at its default depth, and training over a learned distribution of loop counts lets one checkpoint run at one, two or three loops. To our knowledge, this is the first looped Transformer for song generation. For (2), a flow-matching diffusion Transformer trained only on whole songs renders overlapping windows of the token stream as it arrives, and a speculative drafter shortens the wait for the first window. On WildSongBench, ACE Music v1 Flash outperforms the strongest open baseline in song quality, and it begins streaming audio within about seven seconds of a request on consumer hardware such as an RTX 3080 Ti or an M5 Max laptop. The code, the model weights and the demo are available at https://acemusic.ai/acemusic-v1-flash/.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40608v1' target='_blank'>Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Chengcheng Wang, Yuheng Shi, Jinjing Zhao, Yutong Wang, Siyu Xu, Chenghao Xia, Yuechuan Ma, Wenbo Wang, Yanxiang Ma, Zijian Wang, Minjing Dong, Xiu Su, Yunke Wang, Chengbin Du, Tao Huang, Jianyuan Guo, Chang Xu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 08:52:35</h6>
+<p class='card-text'>Generalist bimanual manipulation faces a sharp trade-off between deliberative vision-language planners, which verify long-horizon plans and millimeter tolerances at high prefill cost, and reactive action models (spanning vision-language-action, world action, and visuomotor policies), which execute compliant contact fluently yet drift across tight clearances and sequential stages. We extend the Auriga harness into a four-layer hierarchical control architecture that composes frozen System 2 planners with frozen System 1 action models through three weight-decoupled interfaces: structured conditioning with epoch memory, runtime supervision with idle-arm clamping and calibrated confidence gating, and parameter-free boundary trajectory refinement. We instantiate this stack in simulation with Auriga-Atom, a bimanual atomic action model paired with a closed-form Trajectory Refiner and a read-only confidence Judge, alongside RoboAtomic, a six-dimensional benchmark of 12 action models where Auriga-Atom ranks first (45.97 vs. 38.95 for WALL-OSS). Across 16 active RoboDojo manipulation tasks (800 aligned episodes per system), Auriga + Auriga-Atom achieves 52.3% completion (418/800, Score 58.04) versus 49.5% (396/800, Score 55.51) for System 2 alone while cutting total tokens by 14.1% and uncached input tokens by 15.5%, outperforming four unscored external action models under the same conditioning and supervision harness (47.3%-49.1%). Five operating presets over frozen weights span 22.5% (0k tokens, N=800) to 52.3% (N=800), and in an independent gate-disabled probe (N=45) substituting a stronger frozen planner lifts coupled completion from 53.3% to 88.9% (vs. 80.0% for the upgraded planner alone) without retraining Auriga-Atom.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40572v1' target='_blank'>An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Trong-An Bui, Wei-Ming Chen, Shu-Hung Chou, Fang-Hao Hsu, Tien-Yu Chang, Hsin-Piao Lin, Yang-Lang Chang, Shih-Hsuan Yang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 08:30:35</h6>
+<p class='card-text'>Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries. This paper reports the deployment of a five-stage onboard processing chain on flight-representative hardware: the processing module of a 1U CubeSat remote-sensing instrument, a Zynq UltraScale+ XCZU4EV device with two physically separate INT8 deep-learning processor unit (DPU) cores. The chain is intended for the next CubeSat mission of the authors' institute, planned for launch in February 2028. Its stages are scene screening, detection and multi-object tracking, learned and reference-guided compression, rule-based downlink gating, and restoration of cloud-covered optical imagery guided by a synthetic-aperture-radar (SAR) image supplied to the module as an input. All results are measurements on the hardware. First, a two-part admission test for fixed-operator accelerators is established: a model is admitted only if it compiles to a single DPU subgraph counted on the device and its device output agrees with the quantizer's bit-level simulation. The second part follows from a fault found in this work, in which a graph that passes every upstream check executes incorrectly on the device; it is traced to an up-sampled tensor with two consumers and removed by a bit-exact workaround. Second, new measurements on the module are reported: two workloads on the two cores each retain at least 98.7% of their stand-alone throughput, and a complete tracking pipeline reaches a tracking accuracy (MOTA) of 74.07 at 1.74 frames/s with the DPU taking one fifth of each frame. Third, a deployment-maturity table and an operator-compatibility matrix record what is measured, compiled only, or cited. The second core provides separation and not speed, and the items still to be characterized before flight are listed.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40565v1' target='_blank'>MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Li Wang, Yi Gao, Yasin Yazicioglu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 08:22:09</h6>
+<p class='card-text'>Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation framework that repurposes Chain-of-Thought (CoT) reasoning traces as an inter-agent communication channel, consisting of a negation-aware CoT Parser that extracts structured five-field messages (location, explored areas, observed objects, target status, and navigational intent) and a Coordinator that periodically injects these messages into the partner agent's prompt --- requiring no model retraining, shared maps, or centralized planning. Evaluation on 13 HM3D indoor scenes using Qwen2-VL-2B-Instruct with Habitat-Sim shows that adding a second agent improves success rate from 73.3\% to 90.0\% and reduces exploration overlap by 38.3\%, though at the cost of lower path efficiency (SPL drops from 0.733 to 0.282) and increased steps to success (33.8 vs 19.0 for independent agents) due to communication overhead, with ablation studies identifying sync frequency $N{=}5$ as optimal and demonstrating that concise messages consistently outperform verbose ones. Our findings reveal that lightweight, structured communication protocols are preferable for VLM-based multi-agent coordination, as excessive communication frequency and message verbosity both degrade navigation performance.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40545v1' target='_blank'>The Xu-TGR Criteria for Artificial General Intelligence: From the Concept of Generality to a Minimal Benchmark Design for Quasi-AGI</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuanfu Xu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 08:04:49</h6>
+<p class='card-text'>What should an AI system satisfy to qualify as artificial general intelligence (AGI), and how can those requirements be tested in real work? Using conceptual engineering, this paper starts from existing uses of "general" and combines the goals and outputs of AI systems with the conditions for reliable fulfilment. It proposes three criteria for classification as AGI: Scenario Generality, Population Generality, and Normative Generality. Under the operational definition adopted here, each is necessary and together they are sufficient within the stated scope. Normative Generality sets the level of fulfilment a system must reach in serving different populations in different settings. Whether industry adopts it uniformly is a separate question.
+  On the conditions needed to realise these requirements, the paper distinguishes three stages. For Quasi-AGI it examines whether a general-purpose core can fulfil assignments reliably, while considering the adaptive demands of the Shallow-AGI stage. It derives four dimensions of observation: abstraction and transfer, task planning and coordination, execution proficiency, and integrity. It presents a minimal benchmark design through household tasks over an eight-hour period. One continuous trial was run, with one model identifier and one configuration. It ended at repair, leaving the other four tasks unobserved. Recalculation from the necessary operations shows that even before the first alignment, the remaining time was already insufficient to satisfy both continuous water supply and repair by the deadline. Four separate diagnostics each began in a new session, and eleven scripted trajectories were checked item by item. These records show how fulfilment can be verified and failure located. The study did not measure service availability across populations or test reliability or between-model discrimination.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40468v1' target='_blank'>Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuzhe Sun, Zhe Dong, Haochen Jiang, Yuchen Ma, Tianzhu Liu, Yanfeng Gu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 07:19:20</h6>
+<p class='card-text'>Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and framework that reformulates open-map quality assessment as object-level verification of geographic claims against co-registered overhead imagery, decoupling visible physical agreement from unobservable change timing. Across 19 regions in nine countries, OpenMapTrust pairs 49,786 human-audited OpenStreetMap claims in 2,576 scenes (buildings, omissions, road segments, and junctions) with national aerial and sub-decimeter drone orthophotos, recording verdicts, 30 physical failure causes, certainty, and review effort. Benchmarking 13 frozen foundation models across five paradigms via parameter-free spatial probing over each object and its 12-meter neighborhood reveals a clear cross-domain reversal: fine-stride aerial reconstruction and dense map supervision lead on matched national aerial imagery, open-world multi-scale self-distillation generalizes best across international aerial and drone surveys, and vision-language alignment maintains the most reliable cross-domain calibration. Guided by calibrated uncertainty, selective verification exceeds 91% in-domain and 84% zero-shot accuracy on decidable claims at half coverage while accelerating defect discovery nearly fivefold in-domain and threefold abroad. Project page and demo: https://hityzsun.github.io/OpenMapTrust/</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.40455v1' target='_blank'>Duo-Branch Fuzzy System via DDPG with Shared Rewards for Batch and Neighbor Decisions in Motion Planning</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Liding Zhang, Jiawen Hu, Teng Sun, Fan Wu, Zhenshan Bing, Jian Huang, Zhonghua Miao, Alois Knoll</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-24 07:11:29</h6>
+<p class='card-text'>Robot motion planning often involves searching high-dimensional, continuous configuration spaces. Popular informed planners such as Batch Informed Trees (BIT*) build graphs from batches of sampled states to prioritize candidate connections. However, valid states are hard to sample in narrow passages, and standard rules for batch size and neighbor count ignore where samples lie in obstacles, even though those samples provide problem-specific information about obstacles. This article introduces Fuzzy Learning Informed Trees (FLIT*), which uses a duo-branch Takagi--Sugeno--Kang fuzzy system to adapt the batch size and neighbor count from global and local invalid-sample ratios and a clipped proxy for the informed set's Lebesgue measure. Moreover, FLIT* trains both actors with deep deterministic policy gradient (DDPG), using separate critics and shared path-cost rewards discounted from each actor's decision time. This design helps the search find feasible paths sooner and refine them within the planning budget while maintaining high success rates in confined environments. Through simulations and real-world experiments, we show that FLIT* achieves the lowest median time to the initial path and the lowest median final path cost among the tested planners on 12 tasks in dimensions ranging from $\mathbb{R}^4$ to $\mathbb{R}^{16}$. We also validate FLIT* on two real-world robot manipulation tasks. A website showcasing our method and experimental results is available at: https://robotzld-lab.github.io/FLIT-DuoFuzzy/</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js'></script>
+</body>
+</html>
