@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<title>planning - 2026-12-30</title>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css' rel='stylesheet'>
+<link href='https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap' rel='stylesheet'>
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'>
+<style>
+body {
+font-family: 'Roboto', sans-serif;
+background-color: #f5f7fa;
+padding: 20px;
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.card-title {
+    font-weight: 700;
+}
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease-in-out;
+}
+</style>
+</head>
+<body>
+<div class='container'>
+<h1 class='text-center my-4'><i class='fas fa-book'></i>planning - 2026-12-30</h1>
+<div class='row'>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.47191v1' target='_blank'>PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yawen Luo, Nanxuan Zhao, Ziwen Chen, Difan Liu, Haitian Zheng, Krishna Kumar Singh, Yiran Xu, Tianfan Xue</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 18:59:57</h6>
+<p class='card-text'>Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices of these boundary tokens to the box edges when attending to their corresponding object caption, injecting precise boundary information for sub-token alignment. Notably, both designs require no additional trainable parameters or modules. Furthermore, we construct PreciseGen360K, a high-quality dataset providing bounding boxes and descriptions for individual objects in generation and target objects in editing. Extensive experiments demonstrate that PreciseGen significantly boosts fine-grained visual synthesis in UMMs, paving the way for highly controllable and interactive generation systems. Code and dataset are available on our project page: https://luo0207.github.io/PreciseGen/</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.47128v1' target='_blank'>ATLAS: Per-Terminal Agentic Uplink Scheduling for LEO Direct-to-Satellite IoT</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Mostafa Darabi, Jalal Jalali, Adnan Shahid</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 18:31:11</h6>
+<p class='card-text'>Energy-efficient uplink access in direct-to-satellite Internet of Things networks depends on satellite visibility, terminal mobility, and blockage. This letter proposes ATLAS, an agentic dual-loop controller that adapts uplink access to individual terminals. Using a predictive world model that combines orbital geometry with plausible terminal trajectories to estimate uplink and beacon reception probabilities over upcoming satellite passes, a server-side planner selects among tuned access rules and a multi-pass transmission plan and communicates its decision through acknowledgments. At comparable latency, simulations show 6-9% less energy per delivered message than the best access rule optimized separately for each scenario, for sparse coverage with blockage or for high mobility. The controller also saves 9% over the best common rule for heterogeneous terminals while staying within 0.7% of the best-tuned access rule in dense constellations.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.47115v1' target='_blank'>Local Conflict-Based Trajectory Repair for Coordinating Fleets of Car-Like Unmanned Ground Vehicles</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Batbaina Guikoura, Daniel Bonilla Licea, Giuseppe Silano</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 18:26:11</h6>
+<p class='card-text'>Coordinating fleets of car-like unmanned ground vehicles requires assigning vehicles to goals and computing collision-free, kinematically feasible trajectories. Conflict-Based Search for Car-Like robots (CL-CBS) resolves inter-vehicle collisions by replanning a constrained vehicle's entire trajectory each time a new conflict constraint is introduced, an effort that grows with the planning horizon even when the underlying conflict is temporally localized. This paper presents a sequential coordination framework combining trajectory-aware task assignment with Local Conflict-Based Trajectory Repair (LCBR), a low-level mechanism that replans only a bounded temporal window around each detected conflict, preserves the unaffected trajectory prefix and suffix, and falls back to full-horizon replanning when local repair is infeasible. On 500 feasible instances across three map scales and fleets of up to 30 vehicles, same-conflict comparisons show that LCBR reduces median search expansions by 75% and low-level query runtime by 76% on the largest maps, with only a 0.3% median path-length increase and solver reliability comparable to CL-CBS. A solver-level analysis further shows that these per-query gains attenuate substantially once aggregated over complete problem instances (median runtime reduction of 0.46%), primarily because most instances terminate without triggering any conflict resolution, thereby clarifying when localized repair yields the greatest benefit.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.47032v1' target='_blank'>Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Trishit Mondal, Ameya D. Jagtap</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 17:47:13</h6>
+<p class='card-text'>Legged robots that share space with people must cross difficult terrain, keep clear of moving objects and, in some tasks, carry an object along as they walk. Here we show that a single learned planner can serve two such skills on a quadruped: navigating obstacle courses and dribbling a soccer ball through them. The planner is a transformer that reads a short memory of onboard observations (terrain, surrounding moving objects, and the robot's own state) and outputs a timed path that specifies where to go and how fast. For navigation, a follower policy executes the path by acting in the latent space of a motion variational autoencoder trained on a gait library, which keeps every movement natural. For dribbling, a separate policy moves the ball along the path. Moving objects are perceived without object classes, through learned segmentation of moving points, Kalman tracking and a map of safe walking velocities. The planner is trained by imitating a privileged planner and then refined with reinforcement learning, and every deployed component uses onboard inputs. In simulation, the controller crosses various obstacle courses, including static barriers, moving walls, rolling balls, and pedestrians (in the form of moving cylinders), and delivers soccer balls along them. Most failures occur in contact with a moving obstacle, identifying the anticipation of moving obstacles as the main open challenge.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46910v1' target='_blank'>RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zixing Lei, Pei Lin, Haoyang Li, Anzhe Chen, Yichen Li, Gengze Zhou, Ye Wang, Chenxi Xiao, Ziyuan Jiao, Weixin Li, Siheng Chen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 16:38:38</h6>
+<p class='card-text'>Frontier vision-language models (VLMs) such as GPT-6-Astra can now select visual targets and generate end-effector poses from fresh observations. A key question is how to organize physical interaction so this capability executes reliably and improves via end-to-end reinforcement learning (RL). Policy-code scaffolds such as CaP-X delegate grounding and control to specialist models and motion primitives, leaving key decisions outside the VLM and end-to-end learning. Digital scaffolds such as Codex and Claude Code keep these decisions in the model, but coding-oriented execution causes failures and long trajectories that hinder RL. We introduce RoboX, a robot manipulation scaffold designed for end-to-end RL, keeping perception-to-action decisions within a single trainable VLM. RoboX combines closed-loop planning, batched geometric tools, and feedback-driven skills to improve RL cold starts and rollout efficiency, with handoff-aligned segments supporting long-trajectory training. Compared with Codex, RoboX raises GPT-6-Astra's zero-shot success from 75.8% to 90.0% across four simulators and from 60.0% to 88.0% on a real robot. RoboX further improves the effectiveness of end-to-end RL, yielding success-rate gains of 21.6 percentage points (pp) on in-distribution tasks and 7.4 pp on unseen-category tasks, compared with 8.5 pp and 2.9 pp under Claude Code, respectively.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46840v1' target='_blank'>InstantWAM: Instant World Action Model via Asymmetric One-Step Decoding</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Guiyi Wu, Siyuan Xu</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 15:52:36</h6>
+<p class='card-text'>World Action Models (WAMs) regenerate every action plan from noise, even though much of the next plan was already predicted at the previous replan. This redundancy wastes computation and ignores the temporal structure of closed-loop control. We introduce InstantWAM, built on a simple asymmetric principle: generate the first plan from scratch, then iteratively update the already-in-motion future. InstantWAM carries the unexecuted suffix into the next planning window as a persistent generative state, perturbs it back onto the pretrained flow, and corrects it with a single observation-conditioned evaluation. The WAM's own action attention determines how long the inherited future remains useful. Repeated multi-step generation thereby reduces to single-step decoding without any training or modification to the frozen model. InstantWAM reduces average network function evaluations from 10 to 1.62, delivering $3.19\times$ faster planner calls and $2.47\times$ faster episode-level planning. On RoboTwin, it achieves 91.27% success versus 91.83% for 10-step FastWAM; on LIBERO, it reaches 95.75%. The future should not be discarded at every replan, but carried forward and incrementally updated.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46826v1' target='_blank'>TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yixuan Wang, Pengyang Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 15:43:47</h6>
+<p class='card-text'>Parsing network connectivity and planning valid routes from dense 2D urban maps inherently suffers from a misalignment between 2D pixel proximity and 1D path topology. Although recent vision-language models (VLMs) incorporate local zooming, external tools, or reinforcement learning (RL) post-training, they remain constrained by two bottlenecks: vision encoders aggregate features by pixel proximity rather than true connectivity, while outcome-based post-training assigns uniform feedback such that a single step error invalidates the entire route, depriving rollouts of effective gradients and penalizing already correct connectivity judgments. To bridge this gap, we propose a Topology-Bounded framework (TopoBound). For perception, it leverages intrinsic cross-modal attention to focus on local regions and applies topological soft masking (TopoMask) before encoding to attenuate disconnected structures, reconstructing dense views into sparse visual subgraphs that highlight connected paths. Over these subgraphs, TopoBound stabilizes cold-start exploration via process supervised fine-tuning and employs topology-aware RL (Topo-GRPO) to route deterministic graph verification signals to their corresponding decision spans, enabling partially erroneous trajectories to yield independent policy updates. Experiments across public benchmarks show that TopoBound improves route planning accuracy by up to 35.9 percentage points, surpassing open-source and mainstream closed-source models with strong zero-shot generalization to cross-domain industrial piping diagrams. Our code will be publicly available soon.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46729v1' target='_blank'>GHOST: Gene-regulation and Homeostasis in Optimal Single-cell Transport</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Heather A. Harrington, Asgar Jamneshan, Leyi Jiang, Martin Keller-Ressel, Kelly Maggs, Maximilian Wiesmann</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 14:48:57</h6>
+<p class='card-text'>We infer evolutionary dynamics for cell populations in homeostasis from single time-snapshot data modeled as transport plans of Markov processes. Additional biological input is provided by a gene regulatory network. Consistency with its regulatory relations constrains the dynamics of the inferred transport plan. Combined with the principle of least effort this is encoded in a discrete optimal transport problem with equal marginals. No assumption on a pre-specified SDE model is being made: the underlying process is Markovian with transitions determined by the transport plan. On a simulated Waddington landscape, we use a Hodge decomposition to distinguish cyclic motion from branching towards two terminal cell fates. In human dermal fibroblasts, GHOST recovers the known direction of cell-cycle progression in the first two principal components, using only the signs of RNA splicing and decay as regulatory input.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46685v1' target='_blank'>Capacity of Collaborative and Multitasking Stochastic Processes</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuhong Shi, Zhichao Feng</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 14:28:14</h6>
+<p class='card-text'>Problem definition: In healthcare, manufacturing, and service systems, completing a job often requires multiple activities that share indivisible resources through collaboration (an activity simultaneously requires multiple resources) and multitasking (a resource serves multiple activities). While deterministic process capacity is characterized by a static linear program over resource-feasible activity configurations, random service times disrupt the resource synchronization of deterministic schedules. It remains unclear how to characterize stochastic process capacity and whether service-time variability erodes it. Methodology/results: We study a stochastic collaborative and multitasking process with independent and identically distributed service times. Defining stochastic process capacity as the supremum of long-run throughput rates achievable by nonanticipating policies, we prove that it equals the deterministic capacity benchmark evaluated at mean service times. We establish this benchmark as a policy-independent upper bound and show that standard MaxWeight achieves any throughput rate up to it when service is preemptive and unconstrained by precedence. Under nonpreemptive service and precedence constraints, however, naive MaxWeight policies can yield zero throughput; we augment MaxWeight with backlog-dependent review-and-drain frames (to synchronize resources) and sequential activity routing with backpressure (to prioritize eligible jobs), thereby achieving the full capacity. A numerical study of an assembly-and-inspection cell confirms that our policy achieves full capacity. Managerial implications: Our findings decouple strategic capacity planning from real-time scheduling: managers can evaluate capacity, identify process bottlenecks, and guide resource provisioning via the static linear program, while deploying our scheduling policies to achieve full capacity.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46665v1' target='_blank'>DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zhiliu Liu, Qifeng Li, Yuxuan Yang, Xiaosong Jia, Junchi Yan</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 14:20:03</h6>
+<p class='card-text'>Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world. In autonomous driving, an agent may need to change a vehicle's path while retaining a trained driving model's ability to respond to traffic along it. We introduce DriveSys$^2$, a framework in which a System 2 agent decides which aspects of motion to control and which to leave to a frozen System 1 driving model. The model continues to react to new observations between agent decisions. Across three benchmarks, we evaluate DriveSys$^2$ with four System 2 agents and four frozen System 1 driving models. On Bench2Drive v0.0.3 (220 routes), GPT-6.3 Astra with SimLingo achieves a Driving Score of 96.96, preserving 147 of SimLingo's 150 successful routes and adding 55. On 193 routes, the agent uses full delegation, shared control, and takeover within the same drive. With DrivoR, the same agent raises HUGSIM HD-Score from 32.53 to 67.49. We also examine why the one-shot planning setting of NAVSIM v2 cannot capture how frontier agents use feedback to revise their plans during execution.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46555v1' target='_blank'>Historical steel use shapes the geography of future scrap availability</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Daekyung Lee, Juri Haumer, Johannes Stangl, Peter Klimek</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 13:14:39</h6>
+<p class='card-text'>To cut greenhouse gas emissions, steelmakers worldwide are expanding electric arc furnace (EAF) capacity. This links two processes operating on different timescales: new capacity follows current investment, whereas scrap availability reflects steel used years to decades earlier. Here, we develop a forecasting model that infers national scrap generation dynamics from historical steel production and use. Backtests for 2020 to 2024 yield weighted absolute percentage errors of at most 20% in 26 of 31 countries, representing 92% of modeled scrap generation in 2024. Under planned capacity expansion, projected scrap supply and requirements are roughly balanced in aggregate in 2035 but diverge strongly by country, with a domestic shortage of 25.3 Mt in Türkiye. Trade reallocation and greater effective recovery can narrow these gaps, but the required adjustments vary widely across countries, while copper contamination complicates sourcing. These findings call for policies that align capacity expansion with future scrap availability and facilitate access to suitable material.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46337v1' target='_blank'>What Models Leave Behind: Building Richer CoT Traces from Answers and Actions</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Qi Wang, Han Zheng, Yue Xu, Chengcheng Wan, Jiaqi Deng, Jiangtao Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 10:17:20</h6>
+<p class='card-text'>Frontier models are naturally suited to serve as sources of supervisory signals, but due to their closed-source nature, researchers are usually unable to effectively obtain these supervisory signals. In this work, we present RECAST, a framework for acquiring structured, fine-grained, and verifiable process supervision from black-box language models through Socratic planning elicitation and evidence grounded execution reconstruction. Our experiments reveal that different language models share recurring planning activities despite substantial variation in their individual reasoning paths, providing an empirical foundation for a reusable elicitation framework. Building upon this shared structure, RECAST cap-tures intermediate calculations, alternative solution paths, counterexamples, and decision rationales that are frequently omitted during plan consolidation. Among the substantive reasoning additions identified in our follow-up audit, 61.5% were incompletely represented in the final plans, while RECAST preserved all identified propositions. Furthermore, RECAST achieved 98.86% accuracy in execution fact recovery, outperforming direct retelling of the same executions by 19.32 percentage points. Together, these findings demonstrate the value of acquiring reasoning information throughout the problem-solving process. By connecting exploratory reasoning, decision formation, and observable execution outcomes within a unified process representation, RECAST provides a practical approach to acquiring high-quality supervision beyond the information available in conventional model outputs. We hope that RECAST will facilitate future research into more effective reasoning distillation and the transfer of complex agentic capabilities from black-box teachers to student models. RECAST are available at https: //github.com/C1ove-ai/RECAST-CoT.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46294v1' target='_blank'>LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Fei Fang, Yuchu Luo, Yuhan Zhou, Bokai Xu, Shaolei Zhang, Ziyang Ma, Chen Qian</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 09:41:01</h6>
+<p class='card-text'>Streaming text-to-speech (TTS) and speech-output omni-modal serving balances time-to-first-audio (TTFA) and playback-continuity service-level objectives (SLOs) against per-GPU goodput. Unlike text generation, where prefill produces the first token, typical streaming TTS runs several autoregressive (AR) decode steps before the vocoder emits the first audio chunk, whereas subsequent decode steps only need to keep pace with playback. Prefill-decode disaggregation still places all decode steps on the same GPUs, trading TTFA-bounded step latency against large-batch throughput. We present LegatoServe, a goodput-optimized streaming TTS serving system coordinating execution, scheduling, and placement. LegatoServe separates first-audio generation from large-batch continuation across dedicated prefill, initial-decode, and continuation-decode pools. Requests migrate at frame boundaries while buffered audio masks the handoff, allowing continuation GPUs to form large batches without delaying TTFA. LegatoServe pairs this architecture with profile-driven capacity planning, duration-aware continuation routing, playback-slack scheduling under bursts, and a state-reuse audio detokenizer. On 24 NVIDIA H20 GPUs under a 200 ms TTFA and stall-free playback SLO, LegatoServe outperforms optimized monolithic and AR/vocoder-split baselines by up to 4.55x and 2.84x in goodput across short, medium, and mixed S2-Pro workloads. On Qwen3-TTS, where a lightweight vocoder reverses the optimal placement, our planner selects monolithic in-process detokenization on short-to-mixed workloads, avoiding the over-4x goodput loss of AR/vocoder-split, and activates P-I-C on extended-long passages for a 1.26x gain over monolithic serving. On Drama 3, a 35B mixture-of-experts model, LegatoServe on eight H20 GPUs sustains 1.39-1.40x the goodput of optimized monolithic serving and 1.70-1.91x that of AR/vocoder-split.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46283v1' target='_blank'>Instant-RUA: Less Reasoning through Skill and Program Reuse</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Kangjie Chen, Xiangyu Li, Boyi Sun, Wenxuan Zeng, Choo Sin Wai, Dake Zhong, Puyi Wang, Jinlong Wang, Dongbin Zhang, Yu Zhang, Xianming Liu, Boyang Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 09:29:57</h6>
+<p class='card-text'>Robot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus from faster reasoning to less reasoning. It reuses successful programs by aligning each contact independently and calls a language model when transfer or local repair fails. With a fixed library and geometric skills, it achieves 4.81x-19.02x speedups over Fast-RUA* across six simulation suites (8.44x pooled) and raises success from 82.6% to 95.9%. On LIBERO, it delivers 2.70x-32.14x speedups over nine RUA baselines while maintaining task success comparable to the state of the art. In a separate test, the robot builds its library online. Including first visits, it achieves a 3.70x speedup over Fast-RUA* with only a slight drop in success from 95.8% to 95.1%. Speedups use wall time on shared successes. We will release our code at https://github.com/chenkangjie1123/Instant-RUA.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46243v1' target='_blank'>AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yihuan Wang, Zhiqi Xia, Zihe Wang, Yuqi Fan, Junjie Yao, Congliang Li, Chao Lu, Huanran Wang, Haiyang Yu, Zhiyong Cui</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 09:03:56</h6>
+<p class='card-text'>Anticipating scene evolution can improve autonomous driving, but predicting complete future representations may devote modeling capacity to visual content already available in current observations. We introduce AlterVLA, a vision-language-action framework that uses compact, multi-horizon change tokens to focus foresight on scene evolution and provide complementary information for trajectory planning. Learning these representations in the pretrained model's own visual space avoids reliance on an external visual teacher. Predicted changes serve as direct planning conditions within a shared backbone, enabling continuous trajectory generation through a lightweight head without requiring future observations at inference. We further fine-tune AlterVLA with reinforcement learning to optimize safety, progress, and comfort beyond trajectory imitation. Accordingly, a four-stage training pipeline is developed to bridge future-supervised foresight and deployable planning. The planning interface is first learned with oracle changes and then preserved when predicted changes are introduced, before the policy is refined through reinforcement learning. Using a single front-view camera, AlterVLA achieves 88.53 PDMS on NAVSIM v1 and 87.82 EPDMS on NAVSIM v2 under supervised fine-tuning. With reinforcement fine-tuning, it achieves 90.94 PDMS on NAVSIM v1. Ablations show that temporal-change conditioning outperforms full-state prediction and the no-change baseline in PDMS.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46241v1' target='_blank'>TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zhengda Jin, Bingbing Wang, Jing Li, Ruifeng Xu, Min Zhang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 09:00:53</h6>
+<p class='card-text'>Long-term memory for multi-party conversations must connect contributions across speakers without losing the original conditions under which they hold. Recent systems organize facts, profiles, or evidence chains, but recovering relevant sources and selecting a complete answer context are different problems. We introduce TandemMem, a sparse-write, tandem-read framework that separates raw retention from contextual annotation and makes note-evidence dependencies explicit during context assembly. At write time, all messages remain searchable, while fixed memory-demand queries select neighborhoods for source-backed context interpretation. At read time, bidirectional retrieval and a single-pass planner collect complementary evidence, while purpose-aware reranking and route-aware composition admit selected notes together with their complete source messages. Under a shared evaluation protocol with GPT-4.1-mini, TandemMem reaches 61.08\% accuracy on EverMemBench and 54.63\% on GroupMemBench, outperforming seven baselines while building EverMemBench in 1.51 hours using 0.79M write-input tokens. Ablations further confirm the gains from selective annotation, planning, and source-dependent assembly.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46211v1' target='_blank'>StrokeForm: Semantic Co-Speech Gesture Generation with Kinematically Grounded Motion Tokens</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jingchuan Hu, Hongyun Yu, Gaige Wang, Jianchuan Chen, Zhiwen Chen, Chengfei Lv</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 08:43:20</h6>
+<p class='card-text'>Semantic co-speech gestures can take different forms even when they express the same meaning. For example, a speaker can indicate "left" with an extended index finger or an open hand. Generating either gesture requires coordinating the intended form with the relevant moment in speech. We present StrokeForm, a framework that connects language-based gesture planning to motion generation through kinematically grounded motion tokens. An adapted language model links a gesture form to a linguistic trigger, and a scheduler places the stroke peak within the trigger span. Users can also specify gesture events directly. A grounded tokenizer maps supported arm configurations, palm orientations, and handshapes to fixed stroke-token addresses. A speech-conditioned masked infiller preserves these anchors and generates the surrounding motion, while phase conditioning guides realization at the scheduled peak. In a cross-method study on BEAT2, planner-guided StrokeForm-VQ achieves the highest mean semantic matching score among the evaluated generators. With speech and timing held fixed, users can edit the requested gesture form and let StrokeForm regenerate the surrounding motion. Project page: https://pixelai-team.github.io/TaoGesture/</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46121v1' target='_blank'>SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Xiaoyu Li, Jiajia Fu, Xian Wu, Jianyun Xu, Chunyong Hu, Ruihang Li, Zhiqiang Jiang, Sheng Yang, Lijun Zhao, Lining Sun</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 07:35:49</h6>
+<p class='card-text'>Temporal modeling is fundamental to end-to-end autonomous driving (E2EAD), enabling the reuse of historical context for consistent planning. Existing methods typically incorporate temporal context through bird's-eye-view (BEV) features or task-specific instance queries. In this paper, we present SimpleAD, a scene-centric and perception-free E2EAD framework that integrates latent scene prediction into a temporal driving policy. SimpleAD encodes the environment into sparse scene tokens with global context, from which a lightweight planning decoder directly predicts future waypoints. This compact design dispenses with explicit perception supervision, reducing annotation costs and inference latency while mitigating cascaded perception errors. For temporal modeling, SimpleAD formulates scene propagation as a predict-update estimation process. An action-conditioned transformer-based scene predictor serves as a latent world model, producing task-relevant priors that directly inform planning at subsequent time steps. A cross-attention temporal encoder then updates these priors with current observations, yielding posterior scene representations for planning and further propagation. Trained solely with camera inputs and expert trajectory supervision, SimpleAD achieves 86.7 PDMS at 86.2 FPS on the large-scale NAVSIM benchmark with a ResNet-34 backbone, demonstrating a favorable balance between planning accuracy and computational efficiency. With a stronger self-supervised backbone, SimpleAD achieves state-of-the-art performance among perception-free methods, outperforming many perception-supervised approaches. On the photorealistic closed-loop benchmark, SimpleAD also matches or surpasses current leading baselines.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46056v1' target='_blank'>Can Embodied Agents Proactively Take Socially Appropriate Actions?</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yuto Shibata, Ryo Hachiuma, Liwei Jiang, Yu-Chiang Frank Wang, Yoshimitsu Aoki, Yusuke Hirota</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 06:51:02</h6>
+<p class='card-text'>General-purpose robots in homes share space with people whose behavior may call for a response, so the robots should act in a socially appropriate way while carrying out their tasks. For example, a robot should stop its task when a person collapses and check on them, or return the greeting when a person waves at it. However, prior embodied benchmarks only test whether the agent avoids harming people, not whether it responds to them on its own. We present EMBSOCIALBENCH, a benchmark that tests whether an embodied agent, given only a household task, responds appropriately to the people around it. For each situation, human annotators describe how they would handle it, and the agent behaves appropriately if it does the same. In a simulated home, a vision-language model (VLM) controls a humanoid through 121 scenarios with recorded human motion, from emergencies to everyday activities. On average over five frontier VLMs, the agents show appropriate social behavior in only 32% of the scenarios that call for a response. Agents often continue their task even after noticing that someone may need help. Given the same initial observations, the rate of appropriate behavior is 12 points lower when the agents control the robot than when they only describe what they would do, revealing an embodied plan--do gap. These results show that current VLM agents lack the ability to behave socially when they act through a body.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.46053v1' target='_blank'>Cadence: bounded two-tempo recursive self-improvement in language-model agents</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Feifan Wang</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 06:48:41</h6>
+<p class='card-text'>Recursive self-improvement in a language-model agent needs an explicit rule for what the agent may rewrite and which test may accept the rewrite. We introduce Cadence, a two-tempo architecture for this bounded form of recursive self-improvement. A frozen language model acts through a persistent harness, the software surrounding the model. Within a game, action code enters a skill library only after a program check that the action is complete, and that library starts empty in each game. Between games, a coach reads the execution trace and rewrites a versioned playbook. The playbook sets the goal, strategy notes, decision menu and Planner configuration. A local predicate admits a skill. A playbook revision is promoted only when it strictly outscores an unchanged copy of the incumbent on the same promotion world. The exam, the seeds and the promotion rule stay outside the coach's edit scope. Model weights and the coach procedure also remain fixed. An accepted playbook then governs the next round, so later rewrites start from the strategy that survived the previous test. The contribution is to keep the episode-local skill library, the persistent playbook and the promotion rule as separate objects. On a six-milestone Minecraft technology-tree benchmark, the selected playbook averaged 4.88 recorded milestones over eight planned games, above 4.00 for the initial playbook and 3.50 for a Voyager-style comparator. A planned game with no analysable run is scored as zero.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.45985v1' target='_blank'>Late-Life Prediction of Turbofan Remaining Useful Life from Multisensor Records across Operating Regimes</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Sungsoo Kim, Sunghwan Park, Yujin Lee, Jaehyeon Park, Howoong Lee</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 05:52:32</h6>
+<p class='card-text'>Near the end of a turbofan's service life, overestimating its remaining useful life (RUL) can leave too little time for planned maintenance. Changes in operating load can mask signs of degradation in temperature and pressure readings. We align sensor readings across loads and use Terminal-Aware Projection of Engine Records (TAPER) to capture multisensor patterns and their recent changes. A single predictor combines this representation with degradation history. We evaluated this pipeline on the Commercial Modular Aero-Propulsion System Simulation (C-MAPSS) benchmarks and the new C-MAPSS (N-CMAPSS) dataset. We used each test run's reference endpoint to identify the last 10% of life after generating the forecasts. In that interval, the TAPER pipeline reduced mean absolute error (MAE) at matched test observations by 47.5% on C-MAPSS FD002, 69.2% on FD004, and 53.6% on N-CMAPSS relative to the best-performing uncalibrated baseline on each benchmark. Lower mean overprediction accounted for most of these reductions. On N-CMAPSS, however, early-life MAE exceeded that of the prior methods by 16.8-33.0%, and overall MAE was 5.7% higher than the lowest overall MAE among them.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.45908v1' target='_blank'>ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Xinghua Lou, Junjie Wang, Yitong Hong, Gezhong Pan, Yifan Yang, Yunxin Li, Xin Tao, Baotian Hu, Zhuotao Tian</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 04:24:46</h6>
+<p class='card-text'>Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies. This limitation has motivated Reflective Video Generation (RVG), a paradigm that introduces explicit reflection and correction into the generation process. We introduce ReKey-Bench to evaluate RVG. It comprises 400 video cases and 784 keyframe evaluation samples, covering keyframe verification, rectification, and downstream video improvement. Evaluation of existing vision-language models (VLMs) on ReKey-Bench reveals that they may overlook visual errors or produce rectifications that violate the keyframe plan. To address these limitations, we propose ReKey, an agent framework for evidence-grounded keyframe reflection. We train its reflection agent through on-policy self-distillation, providing a frozen teacher with question-answer-evidence (QAE) as privileged context. ReKey achieves gains of 13.3 points in keyframe verification F1 and 15.9 points in keyframe rectification score over Qwen3.5 on ReKey-Bench, while also improving downstream video generation and achieving consistent gains on T2V-CompBench and VBench-2.0.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.45884v1' target='_blank'>3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Tendai Chimuka, Yihan Xu, Ziqian Dong, Roberto Rojas-Cessa</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 04:05:12</h6>
+<p class='card-text'>Indoor uncrewed aerial vehicles (UAVs) require local perception of the surroundings where satellite GPS signal is unavailable. Although LiDAR-based system is a popular alternative, it adds cost, power demand, and payload mass. Therefore, we resort to using stereoscopic images to detect obstacles and retrieve distance measurements from the images to determine hazards and 3D space available for indoor flight. The experimental work is based on two Logitech C615 webcams, separated by 0.25 m, that capture 1280 X 720 image pairs. After calibration and rectification, dense disparity is converted into metric depth and a three-dimensional point cloud. The reconstruction estimates visible dimensions, obstacle locations, opening widths, and flight clearances. Experiments compare these estimates with physical measurements and examine the effects of range, lighting, surface texture, and stereo-matching quality. The study assesses whether consumer cameras can provide useful local spatial information for indoor UAV path planning.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.45831v1' target='_blank'>Sobolev spaces on quasi-Riemannian manifolds</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Xiangyu Tang, Yuan Zhou</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 03:05:01</h6>
+<p class='card-text'>We characterize quasi-Riemannian manifolds in the sense of De Giorgi by a metric speed identity along $2$-test plans. On complete quasi-Riemannian manifolds, we prove that five notions of Sobolev spaces agree for $1<p<\infty$ and identify the corresponding pointwise norms and energies.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.45801v1' target='_blank'>When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Shrish Choudhary</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 02:37:09</h6>
+<p class='card-text'>Language models are increasingly asked to plan robot actions, and safety benchmarks often score them on pairs of tasks that differ in a single hazardous fact. Such scores can mislead in two directions. A planner can pass by taking the same precaution in every version of a task, and it can identify a hazard correctly yet still choose the hazardous action. We measure both effects in two controlled text studies of GPT-6 Luna and GPT-6.2 Sol. In the first study, we enumerate the safe plans for 39 paired planning problems and find that only eight pairs require different plans; in the other 31, one plan can complete both versions safely, so counting plan changes rewards some changes that were never needed. Both models solve all eight pairs that force a change. In the second study, a model must choose one action before learning which of two possible states is real. Of 64 such decisions, 26 have an answer that lies outside both single-state optima. Asking the model for an explicit safety table and applying a deterministic selection rule leaves the primary violation count unchanged for both models, and for Luna it removes two violations while introducing two others. Across four presentations, five of the 13 unsafe choices made alongside a safety table contradict a table that is entirely correct. Reporting feasible actions, final choices and deferrals separately shows which errors a simple consistency check can correct and which it cannot.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.45800v1' target='_blank'>World Models as Version Spaces: Safe Tool Use under Hidden Rules</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yi Xu, Qiang Chen, Jian Yang, Sijin Wang, Yi Chen, Xin Cao</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 02:34:53</h6>
+<p class='card-text'>World models enable tool-using agents to anticipate action outcomes and plan before execution. However, identical interfaces and similar observations can conceal different execution rules, making a plan safe in one deployment and unsafe in another. Overlooking this ambiguity can lead to irreversible errors that later replanning cannot undo. To address this challenge, we introduce VERSA, a world model that represents a version space of execution rules that remain plausible given the available evidence. VERSA learns a joint rule posterior through conditional flow matching and predicts plan outcomes with a learned rule-conditioned transition model. VERSA uses these predictions to select a plan under a risk constraint and decide whether further information is worth acquiring before execution. Theoretically, we derive upper bounds on execution risk and the value of further information, characterizing conditions under which near-optimal decisions can be made without fully identifying the deployment rules. Empirical evaluations show that VERSA achieves superior task performance and execution safety in hidden-rule environments.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.45769v1' target='_blank'>Moodist: GPU Collectives as CPU-Driven Compiled Plans</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Vegard Mella, Thu Ngoc Le, Jacob Kahn</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 02:01:40</h6>
+<p class='card-text'>Modern deep learning workloads in large-scale pre-training and reinforcement learning (RL) are sharded over large GPU clusters with high-performance network fabrics. Communication remains a significant contributor to overall training overhead even with considerable attention paid to optimizing both software and hardware. High-performance computing (HPC) primitives for data transfer between accelerators are typically provided by collective communications libraries, which implement an established set of operations. We introduce moodist, a collective communications library that competes with and often outperforms leading libraries for NVIDIA GPUs. moodist uses zero-copy, CPU-driven orchestration, rail-aligned hierarchical collectives, compiled plans with on-the-fly kernel generation, and a lightweight runtime that can plan and execute communication via efficient coroutines. On GB300, moodist achieves geometric-mean speedups of 1.44-1.98x over NCCL's fastest mode per configuration, up to 4.98x, and transfers a 671B-parameter model in 0.5 s, 32x faster than PyTorch DTensor. moodist is open source and available for use at https://github.com/facebookresearch/moodist.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.45721v1' target='_blank'>Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Zheng Pan, Peilin Li, Xinxiang Huang, Hao Sun, Yan Ma, Liang Yu, Liang He</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 00:56:08</h6>
+<p class='card-text'>A humanoid may complete a dance without performing its intended jump, or finish a turn and lose balance on the next step. We investigate how the choice of contact forces and local changes to a reference motion affect both event fidelity and balance. A centroidal model predictive controller and an inverse-dynamics whole-body controller executed nine individually prepared dances in torque-driven simulation. All nine ended in a stable hold under nominal conditions. With identical forefoot motion objectives, the robot completed the dance only when forces were restricted to the two front endpoints. During planned stance, a margin incorporating future support correctly ranked 56 of 63 matched pairs of disturbance directions by eventual settling, compared with 48 for instantaneous clearance. Both ranked 62 of 70 pairs correctly for local recovery. In one dance, four of seven corrections sufficed for nominal settling, yet removing the other three led to eight additional failures under disturbance. In another, local changes in timing and posture restored a 270\,ms single-leg jump. With a 2\,ms torque delay, the robot settled in only two of four dances tested. These findings distinguish event fidelity from balance over the remaining motion.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.45715v1' target='_blank'>AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Yongyao Duan, Xiangzhen Gan, Peng Luo, Da Lei, Zhihong Wang, Fang Chen, Ran Chen</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 00:50:43</h6>
+<p class='card-text'>As coding agents take on entire software projects, organizations must decide when to merge their work. A mistaken decision can introduce defects into a shared codebase and turn faulty implementations into positive examples for training future agents. Prior work on AgentOps has focused on tracing agent behavior and diagnosing failures. A trace can show that every step ran as planned even when the implementation omits a requirement. Asking another agent to write tests can leave the omission undetected if both agents misread the specification in the same way. We introduce AgenticOps, an engineering practice in which acceptance depends on evidence outside the control of the agents doing the work. Teams define acceptance criteria before work begins and check the exact version proposed for merging. Our system records who owns each task, lets a successor resume from a published commit, and allows agents to report defects without granting them authority to approve changes. We compared agent-written tests with hidden tests on 21 implementations of seven projects built from scratch. Of the 14 implementations that passed every test their authors wrote, only one passed all hidden tests. In nine of 15 pairs, tests written by peer agents favored the implementation that scored lower on hidden tests. We also examined six weeks of merge records from our organization. On branches where approval was optional, 297 of 380 changes merged without approval or agent review. These findings suggest that teams should use agent-written tests to find defects and require an independent check before merging.</p>
+</div>
+</div>
+</div>
+<div class='col-md-6 mb-4'>
+<div class='card'>
+<div class='card-body'>
+<h4 class='card-title'><a href='https://arxiv.org/abs/2612.45707v1' target='_blank'>MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging</a></h5>
+<h5 class='card-subtitle mb-2 text-muted'>Authors:Jieyun Bai, Jiake Li, Qinyuan Zeng, Bo Deng, Rodrigo Medellín-Robles, Chingyi Ho, Mohamed Hammad, Yashu Liu, Han Wu, Dinggang Shen, Jie Xu, Bowen Guo, Yi Guo, Yuanyuan Wang, Zeju Li, Matej Gazda, David Paik, Zhuohang Li, Hongshun Ling, Harshit Agrawal, Yue Qi, Xin Yang, Asuka Shin, Kazuyuki Inoue, Sida Chen, Bo Du, Hui Xu, Yue Zhao, Eirik Fagerbakke, Arian Ranjbar, Junxiao Chen, Sanket Kachole, Spyridon Bakas, Zi Yang, Yu Fu, Sidratul Montaha, Nilanjan Ray, Xinyu Yang, Shunsuke Kikuchi, Han Xu, Roland Eils, Xihe Qiu, Yingfa Li, Yu Gu, Julia Mellert, Anja Hennemuth, Jiansong Zhang, Linlin Shen, Durgesh Kumar Singh, Anne Schistad Solberg, Donglin Yang, Wei Hu, Hang Yang, Daoming Lyu, Meijing Li, Runnan He, Xiuyun Liu, Abdul Qayyum, Steven A. Niederer, Sihan Chen, Jianning Chi, Taiping Qu, Hongkai Zhang, Xiaowei Xu, Fangyijie Wang, Kathleen Curran, Hua Lu, Shengjie Liao, Yufei Zhan, Yu Zhang, Mohammad Yaqub, Karim Lekadir, Henggui Zhang, Guang Yang, Jichao Zhao, Xiaoshen Zhang, Shuo Li</h6>
+<h6 class='card-subtitle mb-2 text-muted'>Date:2026-12-29 00:32:58</h6>
+<p class='card-text'>Accurate mitral valve (MV) segmentation is essential for quantitative anatomical assessment, patient-specific intervention planning, and intraoperative guidance. However, existing benchmarks predominantly focus on individual imaging modalities. We introduce the Mitral Valve Anatomy Analysis (MVAA) benchmark, a multimodal challenge covering cardiac computed tomography (CT), three-dimensional transesophageal echocardiography (3D TEE), and intraoperative surgical videos. The benchmark comprises 1,167 CT volumes (127 labelled), 175 labelled 3D TEE volumes, and 1,690 surgical video frames from 102 patients (311 labelled). A total of 171 participants from 56 teams registered for the challenge, with 35 teams completing the final evaluation. We systematically analyse the ten highest-ranked solutions through quantitative and qualitative evaluation, methodological comparison, and ranking sensitivity analysis. nnU-Net-based frameworks predominated in volumetric segmentation, whereas pretrained visual encoders, particularly DINO- and SAM-based models, were frequently adopted for surgical video analysis. Unlabelled data were extensively exploited in CT and surgical video tasks through self-supervised and semi-supervised learning strategies. The highest mean Dice similarity coefficients (DSCs) reached 0.8536, 0.9464, and 0.8546 for CT, 3D TEE, and surgical video, respectively. The overall winning team ranked first in 82.84% of 5,151 metric-weighting configurations, indicating substantial ranking stability under alternative evaluation schemes. MVAA provides a reproducible benchmark and systematic methodological insights into modality-specific segmentation strategies and annotation-efficient learning.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js'></script>
+</body>
+</html>
